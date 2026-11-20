@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-06T14:49:36.519070-07:00",
- "generated_mt": "Fri Nov 6 2026, 2:49pm MT",
+ "generated_at": "2026-11-20T07:29:18.951341-07:00",
+ "generated_mt": "Fri Nov 20 2026, 7:29am MT",
  "market_open": false,
  "watchlist": [
   {
@@ -16,42 +16,42 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 690.0,
-   "chg_pct": 5.120429,
-   "chg": 33.609985,
+   "price": 690.44,
+   "chg_pct": -2.10274,
+   "chg": -14.83,
    "lo52": 192.59,
    "hi52": 1255.0,
-   "mcap": 780682002432,
-   "pe": 9.2829275,
-   "fpe": 3.321132,
-   "post": 692.22,
-   "post_pct": 0.32173488,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 676.0006,
-   "day_hi": 724.8,
-   "next_earnings": "Wed Dec 23, 2026 (est.)",
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "mcap": 781179879424,
+   "pe": 9.288847,
+   "fpe": 3.3232498,
+   "post": null,
+   "post_pct": null,
+   "pre": 667.51,
+   "pre_pct": -3.3210695,
+   "day_lo": 689.279,
+   "day_hi": 760.0,
+   "next_earnings": "Thu Dec 17, 2026",
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "Micron vs. Nvidia: Which AI Stock Is a Better Buy for 2027?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-nvidia-ai-stock-211242383.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:12pm MT"
+     "title": "Nvidia stock extends 6-day losing streak, as AMD, Broadcom lead chip sector lower",
+     "link": "https://finance.yahoo.com/markets/article/nvidia-amd-and-broadcom-lead-chip-stocks-lower-133658985.html?.tsrc=rss",
+     "when": "Fri Nov 20, 6:36am MT"
     },
     {
-     "title": "SK Hynix Just Announced Huge News for Micron Shareholders",
-     "link": "https://www.fool.com/investing/2026/11/06/sk-hynix-just-announced-huge-news-for-micron-share/?.tsrc=rss",
-     "when": "Fri Nov 6, 1:05pm MT"
+     "title": "SanDisk Tumbles 8% as TrendForce Turns Bearish on 2027 NAND Prices; Micron Falls 5%, SK Hynix Slides 4%",
+     "link": "https://247wallst.com/investing/2026/11/20/sandisk-tumbles-8-as-trendforce-turns-bearish-on-2027-nand-prices-micron-falls-5-sk-hynix-slides-4/?.tsrc=rss",
+     "when": "Fri Nov 20, 7:09am MT"
     },
     {
-     "title": "Micron Stock Is the Cheapest Right Now -- Here's Why",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-cheapest-now-heres-191642844.html?.tsrc=rss",
-     "when": "Fri Nov 6, 12:16pm MT"
+     "title": "Micron\u2019s President Says Memory Has Been Tight \u201cAcross Really Multiple Years.\u201d TrendForce Sees DRAM Prices Rising Through 2027",
+     "link": "https://www.tikr.com/blog/microns-president-says-memory-has-been-tight-across-really-multiple-years-trendforce-sees-dram-prices-rising-through-2027?ref=yahoofinance&tlnk=yf-261120-c72c5gfg&.tsrc=rss",
+     "when": "Fri Nov 20, 6:45am MT"
     },
     {
-     "title": "Why Micron Stock Is Up Today",
-     "link": "https://www.fool.com/investing/2026/11/06/why-micron-stock-is-up-today/?.tsrc=rss",
-     "when": "Fri Nov 6, 11:39am MT"
+     "title": "Nvidia and Micron Can't Make AI Chips Without This Growth Stock. Here's Why It Could Soar.",
+     "link": "https://www.fool.com/investing/2026/11/20/nvidia-and-micron-cant-make-ai-chips-without-this-growth-stock-heres-why-it-could-soar/?.tsrc=rss",
+     "when": "Fri Nov 20, 6:20am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -67,41 +67,41 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 134.27,
-   "chg_pct": 8.615111,
-   "chg": 10.650002,
+   "price": 138.43,
+   "chg_pct": -3.53311,
+   "chg": -5.07001,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 1823529500672,
-   "pe": 583.7826,
-   "fpe": 52.353508,
-   "post": 135.1199,
-   "post_pct": 0.6329778,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 128.575,
-   "day_hi": 135.32,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "mcap": 1880026644480,
+   "pe": 601.8695,
+   "fpe": 50.47897,
+   "post": null,
+   "post_pct": null,
+   "pre": 131.84,
+   "pre_pct": -4.760526,
+   "day_lo": 135.5,
+   "day_hi": 147.29,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "SpaceX Land Deal, Tesla Merger Dealt Election Blow. Space Stocks Rebound.",
-     "link": "https://finance.yahoo.com/m/78896665-9396-36da-b57e-abaf23a742ac/spacex-land-deal%2C-tesla.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:21pm MT"
+     "title": "Anthropic just went public. Here's what SpaceX and Facebook IPOs tell us about where the stock goes next.",
+     "link": "https://finance.yahoo.com/markets/article/anthropic-just-went-public-heres-what-spacex-and-facebook-ipos-tell-us-about-where-the-stock-goes-next-135422687.html?.tsrc=rss",
+     "when": "Fri Nov 20, 6:54am MT"
     },
     {
-     "title": "Musk Says SpaceX Will Hit a Revenue Number That Not One of Its 37 Analysts Believes",
-     "link": "https://247wallst.com/investing/2026/11/06/musk-says-spacex-will-hit-a-revenue-number-that-not-one-of-its-37-analysts-believes/?.tsrc=rss",
-     "when": "Fri Nov 6, 1:26pm MT"
+     "title": "SpaceX Lenders Reportedly Do Not Want Musk\u2019s $40B AI Chips To Be Launched Into Orbit \u2013 SPCX Stock Falls Below IPO Price Pre-Market",
+     "link": "https://stocktwits.com/news-articles/markets/equity/spacex-lenders-dont-want-musk-40b-ai-chips-in-space-ft-report-spcx-stock-falls-below-ipo-price/cNbSSIeR9KU?.tsrc=rss",
+     "when": "Fri Nov 20, 7:15am MT"
     },
     {
-     "title": "Texas Gov.-Elect Gina Hinojosa Just Delivered Fantastic News for SpaceX Investors",
-     "link": "https://www.fool.com/investing/2026/11/06/texas-gov-elect-gina-hinojosa-just-delivered-fanta/?.tsrc=rss",
-     "when": "Fri Nov 6, 12:20pm MT"
+     "title": "Filings Show Trump Sold MCD and HD and Bought SpaceX Stock Instead",
+     "link": "https://247wallst.com/investing/2026/11/20/filings-show-trump-sold-mcd-and-hd-and-bought-spacex-stock-instead/?.tsrc=rss",
+     "when": "Fri Nov 20, 7:13am MT"
     },
     {
-     "title": "Why SpaceX Stock Is Up Today",
-     "link": "https://www.fool.com/investing/2026/11/06/why-spacex-stock-is-up-today/?.tsrc=rss",
-     "when": "Fri Nov 6, 12:18pm MT"
+     "title": "Zacks Investment Ideas feature highlights:  Anthropic, SpaceX, Amazon, Vertiv and Bloom Energy",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-131200144.html?.tsrc=rss",
+     "when": "Fri Nov 20, 6:12am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -118,42 +118,42 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 358.22,
-   "chg_pct": 4.2276464,
-   "chg": 14.529999,
+   "price": 374.41,
+   "chg_pct": -2.42625,
+   "chg": -9.31,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": 1415956922368,
-   "pe": 393.64835,
-   "fpe": 165.9025,
-   "post": 358.53,
-   "post_pct": 0.086538315,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 347.6,
-   "day_hi": 363.8398,
+   "mcap": 1479952171008,
+   "pe": 411.43954,
+   "fpe": 173.40059,
+   "post": null,
+   "post_pct": null,
+   "pre": 370.03,
+   "pre_pct": -1.1698419,
+   "day_lo": 370.81,
+   "day_hi": 393.598,
    "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "Tesla Jumped 4% the Morning Musk Killed the Cybertruck, and Investors Know What Replaces It",
-     "link": "https://247wallst.com/investing/2026/11/06/tesla-jumped-4-the-morning-musk-killed-the-cybertruck-and-investors-know-what-replaces-it/?.tsrc=rss",
-     "when": "Fri Nov 6, 2:27pm MT"
+     "title": "Can Tesla Revive China Sales While Ramping Up Shanghai Output?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-revive-china-sales-while-131500253.html?.tsrc=rss",
+     "when": "Fri Nov 20, 6:15am MT"
     },
     {
-     "title": "SpaceX Land Deal, Tesla Merger Dealt Election Blow. Space Stocks Rebound.",
-     "link": "https://finance.yahoo.com/m/78896665-9396-36da-b57e-abaf23a742ac/spacex-land-deal%2C-tesla.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:21pm MT"
+     "title": "Don\u2019t Sell Tesla Stock. A Merger Is Coming.",
+     "link": "https://finance.yahoo.com/m/d592b819-836f-3be7-8792-8c24d9e9a701/don%E2%80%99t-sell-tesla-stock.-a.html?.tsrc=rss",
+     "when": "Fri Nov 20, 5:24am MT"
     },
     {
-     "title": "Musk says Tesla will end Cybertruck production next year",
-     "link": "https://www.cbsnews.com/news/tesla-ending-cybertruck-production-next-year/?.tsrc=rss",
-     "when": "Fri Nov 6, 1:57pm MT"
+     "title": "HSBC upgrades Tesla, more than doubles target on SpaceX merger potential",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-upgrades-tesla-more-doubles-121007073.html?.tsrc=rss",
+     "when": "Fri Nov 20, 5:10am MT"
     },
     {
-     "title": "Elon Musk's longtime backer exits Tesla after 13-fold gain",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-longtime-backer-exits-192753973.html?.tsrc=rss",
-     "when": "Fri Nov 6, 12:27pm MT"
+     "title": "What State Street Consumer Discretionary SPDR (XLY) Bought: Amazon Leads on Nov. 18",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/state-street-consumer-discretionary-spdr-110457372.html?.tsrc=rss",
+     "when": "Fri Nov 20, 4:04am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -167,36 +167,41 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 39.55,
-   "chg_pct": -4.65285,
-   "chg": -1.93,
-   "lo52": 39.11,
+   "price": 38.22,
+   "chg_pct": -2.84697,
+   "chg": -1.12,
+   "lo52": 37.5,
    "hi52": 99.9,
-   "mcap": 3061036032,
+   "mcap": 2978148864,
    "pe": null,
-   "fpe": -45.45977,
-   "post": 39.67,
-   "post_pct": 0.3034107,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 39.11,
-   "day_hi": 41.88,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "fpe": -43.931034,
+   "post": null,
+   "post_pct": null,
+   "pre": 36.48,
+   "pre_pct": -4.577557,
+   "day_lo": 37.5,
+   "day_hi": 39.66,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "Lemonade (LMND) Q3 2026 Earnings Call Transcript",
-     "link": "https://www.fool.com/earnings/call-transcripts/2026/11/06/lemonade-lmnd-q3-2026-earnings-call-transcript/?.tsrc=rss",
-     "when": "Thu Nov 5, 11:31pm MT"
+     "title": "Lemonade vs. Root: Which Insurtech Stock Has an Edge Now?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/lemonade-vs-root-insurtech-stock-155400662.html?.tsrc=rss",
+     "when": "Thu Nov 19, 8:54am MT"
     },
     {
-     "title": "Lemonade Inc (LMND) (Q3 2026) Earnings Call Highlights: Record Premium Growth and a Clear Path ...",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/lemonade-inc-lmnd-q3-2026-232017276.html?.tsrc=rss",
-     "when": "Thu Nov 5, 4:20pm MT"
+     "title": "Lemonade Targets 2028 Profit as AI and Car Insurance Drive Growth Strategy",
+     "link": "https://www.marketbeat.com/instant-alerts/event-lemonade-targets-2028-profit-as-ai-and-car-insurance-drive-growth-strategy-2026-11-19/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "when": "Wed Nov 18, 11:12pm MT"
     },
     {
-     "title": "Here\u2019s Why AI Insurer Lemonade (LMND) May Skyrocket in 2027",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-ai-insurer-lemonade-lmnd-223259045.html?.tsrc=rss",
-     "when": "Thu Nov 5, 3:32pm MT"
+     "title": "Can Europe Expansion Become a Long-Term Growth Driver for Lemonade?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/europe-expansion-become-long-term-165600915.html?.tsrc=rss",
+     "when": "Tue Nov 17, 9:56am MT"
+    },
+    {
+     "title": "Prediction: This Growth Stock Will Double by the End of 2027",
+     "link": "https://www.fool.com/investing/2026/11/17/prediction-growth-stock-will-double-end-2027/?.tsrc=rss",
+     "when": "Tue Nov 17, 9:22am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/LMND"
@@ -211,41 +216,41 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 21.89,
-   "chg_pct": -1.1291779,
-   "chg": -0.25,
-   "lo52": 20.595,
+   "price": 17.0,
+   "chg_pct": -5.7127,
+   "chg": -1.03,
+   "lo52": 16.935,
    "hi52": 52.1,
-   "mcap": 2165110528,
-   "pe": 35.885242,
-   "fpe": 6.0581236,
-   "post": 21.91,
-   "post_pct": 0.09136801,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 21.55,
-   "day_hi": 22.91,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "mcap": 1681447168,
+   "pe": 27.868853,
+   "fpe": 5.782313,
+   "post": null,
+   "post_pct": null,
+   "pre": 16.59,
+   "pre_pct": -2.411764,
+   "day_lo": 16.935,
+   "day_hi": 18.22,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "Upstart Stock Jumps On Earnings Beat As Full Year Outlook Is Cut",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-stock-jumps-earnings-beat-081324610.html?.tsrc=rss",
-     "when": "Thu Nov 5, 1:13am MT"
+     "title": "Exclusive: Upstart CEO sees path to high growth as business transforms",
+     "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-upstart-ceo-sees-path-182412576.html?.tsrc=rss",
+     "when": "Thu Nov 19, 11:24am MT"
     },
     {
-     "title": "Is Upstart Holdings (UPST) Stock Reasonable After Record Contribution Profit?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-upst-stock-reasonable-211736787.html?.tsrc=rss",
-     "when": "Wed Nov 4, 2:17pm MT"
+     "title": "Upstart Holdings (UPST) Stock Could Trade At A Premium Following Its 91% Slide",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-upst-stock-could-121158253.html?.tsrc=rss",
+     "when": "Thu Nov 19, 5:11am MT"
     },
     {
-     "title": "Upstart Is Still Down 46% This Year: Did Today Just Mark the Bottom for UPST Stock?",
-     "link": "https://247wallst.com/investing/2026/11/04/upstart-is-still-down-46-this-year-did-today-just-mark-the-bottom-for-upst-stock/?.tsrc=rss",
-     "when": "Wed Nov 4, 1:02pm MT"
+     "title": "Upstart Holdings (UPST) Faces An Accounting Change As Undervalued Narrative Holds",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/upstart-holdings-upst-faces-accounting-101947151.html?.tsrc=rss",
+     "when": "Thu Nov 19, 3:19am MT"
     },
     {
-     "title": "83% Upside for Upstart? B. Riley Thinks So, and Here\u2019s How",
-     "link": "https://www.tikr.com/blog/83-upside-for-upstart-b-riley-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261104-5f7g7w67&.tsrc=rss",
-     "when": "Wed Nov 4, 10:52am MT"
+     "title": "Squeezed by rising costs, Gen Z is still buying wellness and lip gloss",
+     "link": "https://finance.yahoo.com/small-business/articles/squeezed-rising-costs-gen-z-194538551.html?.tsrc=rss",
+     "when": "Wed Nov 18, 12:45pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/UPST"
@@ -259,41 +264,41 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 11.9,
-   "chg_pct": 10.8007,
-   "chg": 1.16,
+   "price": 10.15,
+   "chg_pct": 5.61915,
+   "chg": 0.54,
    "lo52": 7.245,
    "hi52": 34.926,
-   "mcap": 615807296,
+   "mcap": 526903776,
    "pe": null,
-   "fpe": -54.090908,
-   "post": 11.9,
-   "post_pct": 0.0,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 10.17,
-   "day_hi": 11.95,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "fpe": -137.16216,
+   "post": null,
+   "post_pct": null,
+   "pre": 9.91,
+   "pre_pct": -2.46063,
+   "day_lo": 9.75,
+   "day_hi": 11.078,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "Unusual Machines: 3 Key Takeaways for Long-Term Investors",
-     "link": "https://www.fool.com/earnings/takeaways/2026/11/06/unusual-machines-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-     "when": "Fri Nov 6, 9:40am MT"
+     "title": "Unusual Machines Rallies 7% on Oppenheimer\u2019s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
+     "link": "https://247wallst.com/investing/2026/11/19/unusual-machines-rallies-7-on-oppenheimers-30-target-red-cat-falls-7-in-extended-post-earnings-rout-ondas-holds-steady/?.tsrc=rss",
+     "when": "Thu Nov 19, 8:55am MT"
     },
     {
-     "title": "Unusual Machines (UMAC) Q3 2026 Earnings Call Transcript",
-     "link": "https://www.fool.com/earnings/call-transcripts/2026/11/06/unusual-machines-umac-q3-2026-earnings-call-transcript/?.tsrc=rss",
-     "when": "Fri Nov 6, 8:04am MT"
+     "title": "Ondas Drops 5% as Drone Stocks Slide; Unusual Machines Falls 6%, Red Cat Declines 4%",
+     "link": "https://247wallst.com/investing/2026/11/13/ondas-drops-5-as-drone-stocks-slide-unusual-machines-falls-6-red-cat-declines-4/?.tsrc=rss",
+     "when": "Fri Nov 13, 9:51am MT"
     },
     {
-     "title": "Unusual Machines, Inc. (UMAC) Reports Q3 Loss, Beats Revenue Estimates",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/unusual-machines-inc-umac-reports-214504295.html?.tsrc=rss",
-     "when": "Thu Nov 5, 2:45pm MT"
+     "title": "Unusual Machines Q3 Earnings Call Highlights",
+     "link": "https://www.marketbeat.com/instant-alerts/transcript-unusual-machines-q3-earnings-call-highlights-2026-11-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "when": "Sun Nov 8, 5:14am MT"
     },
     {
-     "title": "Unusual Machines Third Quarter 2026 Shareholder Letter",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/unusual-machines-third-quarter-2026-210100036.html?.tsrc=rss",
-     "when": "Thu Nov 5, 2:01pm MT"
+     "title": "Does Unusual Machines (UMAC) Look Above Fair Value After The Drop?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/does-unusual-machines-umac-look-151402591.html?.tsrc=rss",
+     "when": "Sat Nov 7, 8:14am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/UMAC"
@@ -307,36 +312,41 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 8.27,
-   "chg_pct": 8.959161,
-   "chg": 0.6800003,
+   "price": 7.27,
+   "chg_pct": 4.15473,
+   "chg": 0.29,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 522664032,
+   "mcap": 459464000,
    "pe": null,
-   "fpe": 33.08,
-   "post": 8.27,
-   "post_pct": 0.0,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 7.81,
-   "day_hi": 8.34,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "fpe": 23.451612,
+   "post": null,
+   "post_pct": null,
+   "pre": 7.01,
+   "pre_pct": -3.5763378,
+   "day_lo": 7.11,
+   "day_hi": 7.6607,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
+    {
+     "title": "Is the Options Market Predicting a Spike in Backblaze Stock?",
+     "link": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-backblaze-115100510.html?.tsrc=rss",
+     "when": "Mon Nov 16, 4:51am MT"
+    },
+    {
+     "title": "BLZE- A Cloud Storage Play to Scoop Up on the Cheap",
+     "link": "https://finance.yahoo.com/technology/articles/blze-cloud-storage-play-scoop-050100509.html?.tsrc=rss",
+     "when": "Sun Nov 15, 10:01pm MT"
+    },
+    {
+     "title": "Is Backblaze (BLZE) Stock Outpacing Its Computer and Technology Peers This Year?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-stock-outpacing-computer-134002604.html?.tsrc=rss",
+     "when": "Fri Nov 13, 6:40am MT"
+    },
     {
      "title": "Backblaze Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
      "link": "https://finance.yahoo.com/technology/ai/articles/backblaze-announces-inducement-grant-under-032800607.html?.tsrc=rss",
      "when": "Wed Nov 4, 8:28pm MT"
-    },
-    {
-     "title": "Backblaze Inc (BLZE) (Q3 2026) Earnings Call Highlights: B2 Cloud Storage Surges 47% as AI ...",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/backblaze-inc-blze-q3-2026-050502455.html?.tsrc=rss",
-     "when": "Mon Nov 2, 10:05pm MT"
-    },
-    {
-     "title": "Backblaze (BLZE) Q3 2026 Earnings Call Transcript",
-     "link": "https://www.fool.com/earnings/call-transcripts/2026/11/02/backblaze-blze-q3-2026-earnings-call-transcript/?.tsrc=rss",
-     "when": "Mon Nov 2, 9:28pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BLZE"
@@ -351,41 +361,41 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 30.65,
-   "chg_pct": -7.62508,
-   "chg": -2.53,
+   "price": 26.17,
+   "chg_pct": -5.07798,
+   "chg": -1.4,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 9459969024,
-   "pe": 13.622222,
-   "fpe": 13.800462,
-   "post": 30.7,
-   "post_pct": 0.16313587,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": 30.06,
-   "day_hi": 33.6444,
-   "as_of": "Fri Nov 6, 2:00pm MT",
+   "mcap": 8130653184,
+   "pe": 11.631111,
+   "fpe": 10.679366,
+   "post": null,
+   "post_pct": null,
+   "pre": 26.09,
+   "pre_pct": -0.38182658,
+   "day_lo": 25.91,
+   "day_hi": 28.145,
+   "as_of": "Thu Nov 19, 2:00pm MT",
    "news": [
     {
-     "title": "What Oscar Health Holders Bought Into Before A 122% Run",
-     "link": "https://finance.yahoo.com/healthcare/articles/oscar-health-holders-bought-122-181611195.html?.tsrc=rss",
-     "when": "Fri Nov 6, 11:16am MT"
+     "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/oscar-health-oscr-stock-may-032620051.html?.tsrc=rss",
+     "when": "Wed Nov 18, 8:26pm MT"
     },
     {
-     "title": "Oscar Health Seen on Positive Path After Better-Than-Expected Q3, UBS Says",
-     "link": "https://finance.yahoo.com/healthcare/articles/oscar-health-seen-positive-path-180127120.html?.tsrc=rss",
-     "when": "Fri Nov 6, 11:01am MT"
+     "title": "Hy-Vee Health with Oscar Expands Across Iowa, Into Kansas City and Omaha for 2027 Open Enrollment",
+     "link": "https://finance.yahoo.com/healthcare/articles/hy-vee-health-oscar-expands-230300904.html?.tsrc=rss",
+     "when": "Wed Nov 18, 4:03pm MT"
     },
     {
-     "title": "Oscar Health (OSCR) Could Be 94% Undervalued Following Its Profit And Outlook Lift",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/oscar-health-oscr-could-94-171705455.html?.tsrc=rss",
-     "when": "Fri Nov 6, 10:17am MT"
+     "title": "Oscar Highlights Tailored New Health Products in Florida for 2027 Open Enrollment",
+     "link": "https://finance.yahoo.com/healthcare/articles/oscar-highlights-tailored-health-products-230600721.html?.tsrc=rss",
+     "when": "Tue Nov 17, 4:06pm MT"
     },
     {
-     "title": "OSCR Q3 Earnings Call Highlights Strong Outlook and Margin Gains",
-     "link": "https://finance.yahoo.com/healthcare/articles/oscr-q3-earnings-call-highlights-122400735.html?.tsrc=rss",
-     "when": "Fri Nov 6, 5:24am MT"
+     "title": "Oscar Highlights Tailored New Health Products in Texas for 2027 Open Enrollment",
+     "link": "https://finance.yahoo.com/healthcare/articles/oscar-highlights-tailored-health-products-230500663.html?.tsrc=rss",
+     "when": "Tue Nov 17, 4:05pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/OSCR"
@@ -399,41 +409,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 75698.86,
-   "chg_pct": -0.013930733,
-   "chg": -10.546875,
+   "price": 62050.94,
+   "chg_pct": -2.2524703,
+   "chg": -1429.8867,
    "lo52": 57747.766,
-   "hi52": 107428.26,
-   "mcap": 1522497093632,
+   "hi52": 97860.6,
+   "mcap": 1248809058304,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 75067.125,
-   "day_hi": 76282.4,
-   "as_of": "Fri Nov 6, 2:49pm MT",
+   "day_lo": 61294.883,
+   "day_hi": 62437.695,
+   "as_of": "Fri Nov 20, 7:29am MT",
    "news": [
     {
-     "title": "Bitcoin Tumbles On ETF Flows, Liquidations. IREN Leads Miner Rebound Attempt.",
-     "link": "https://finance.yahoo.com/m/1bb59cf7-9dbb-3c72-aa16-34a903263558/bitcoin-tumbles-on-etf-flows%2C.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:30pm MT"
+     "title": "Stock Market Today: Tech Futures Sell Off As Anthropic Plunges 10% After IPO (Live Coverage)",
+     "link": "https://finance.yahoo.com/m/4b546235-124e-3fa4-b951-41a067ff7bf2/stock-market-today%3A-tech.html?.tsrc=rss",
+     "when": "Fri Nov 20, 7:05am MT"
     },
     {
-     "title": "Bitcoin Price Prediction: Where Will BTC Be by 2028?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/11/06/bitcoin-price-prediction-where-will-btc-be-by-2028/?.tsrc=rss",
-     "when": "Fri Nov 6, 2:23pm MT"
+     "title": "Exchange-Traded Funds, Equity Futures Fall Pre-Bell Friday Amid Continued AI Stock Selloff",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140012643.html?.tsrc=rss",
+     "when": "Fri Nov 20, 7:00am MT"
     },
     {
-     "title": "Keel Infrastructure (KEEL) Could Be 73% Undervalued After Third Quarter Results",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/keel-infrastructure-keel-could-73-211131958.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:11pm MT"
+     "title": "Circle Stock At $52: What Would It Take To Get To $90?",
+     "link": "https://www.trefis.com/stock/crcl/articles/626496/circle-stock-at-52-what-would-it-take-to-get-to-90/2026-11-20?.tsrc=rss",
+     "when": "Fri Nov 20, 6:33am MT"
     },
     {
-     "title": "Sector Update: Financial Stocks Decline Friday",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-friday-210442308.html?.tsrc=rss",
-     "when": "Fri Nov 6, 2:04pm MT"
+     "title": "Institutional Holdings in US Spot Bitcoin ETPs Hit Record $29.8 Billion in Q3",
+     "link": "https://www.ccn.com/news/crypto/us-spot-bitcoin-etp-institutional-holdings-q3-2026/?.tsrc=rss",
+     "when": "Fri Nov 20, 5:42am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -441,78 +451,78 @@
  ],
  "macro": {
   "SMH": {
-   "price": 463.96,
-   "chg_pct": 3.624948,
-   "chg": 16.22998,
-   "as_of": "Fri Nov 6, 2:00pm MT"
+   "price": 447.48,
+   "chg_pct": -2.62436,
+   "chg": -12.06,
+   "as_of": "Thu Nov 19, 2:00pm MT"
   },
   "^TNX": {
-   "price": 4.859,
-   "chg_pct": 0.45483384,
-   "chg": 0.022000313,
-   "as_of": "Fri Nov 6, 12:59pm MT"
+   "price": 4.988,
+   "chg_pct": -1.2668276,
+   "chg": -0.06400013,
+   "as_of": "Fri Nov 20, 7:14am MT"
   },
   "^TYX": {
-   "price": 5.2599998,
-   "chg_pct": 0.17139259,
-   "chg": 0.0089998245,
-   "as_of": "Fri Nov 6, 12:59pm MT"
+   "price": 5.364,
+   "chg_pct": -0.68506163,
+   "chg": -0.03700018,
+   "as_of": "Fri Nov 20, 7:14am MT"
   },
   "^FVX": {
-   "price": 4.648,
-   "chg_pct": 0.8680443,
-   "chg": 0.039999485,
-   "as_of": "Fri Nov 6, 12:59pm MT"
+   "price": 4.7869997,
+   "chg_pct": -1.6235198,
+   "chg": -0.07900047,
+   "as_of": "Fri Nov 20, 7:14am MT"
   },
   "^IRX": {
-   "price": 4.0,
-   "chg_pct": 0.32605997,
-   "chg": 0.013000011,
-   "as_of": "Fri Nov 6, 12:59pm MT"
+   "price": 4.145,
+   "chg_pct": -0.048235632,
+   "chg": -0.0020003319,
+   "as_of": "Fri Nov 20, 7:14am MT"
   },
   "^VIX": {
-   "price": 25.64,
-   "chg_pct": -9.013488,
-   "chg": -2.540001,
-   "as_of": "Fri Nov 6, 2:15pm MT"
+   "price": 29.78,
+   "chg_pct": 4.7083635,
+   "chg": 1.3400002,
+   "as_of": "Fri Nov 20, 7:14am MT"
   },
   "DX-Y.NYB": {
-   "price": 102.299,
-   "chg_pct": 0.7405502,
-   "chg": 0.75200653,
-   "as_of": "Fri Nov 6, 2:39pm MT"
+   "price": 103.706,
+   "chg_pct": -0.18190822,
+   "chg": -0.18899536,
+   "as_of": "Fri Nov 20, 7:19am MT"
   },
   "^GSPC": {
-   "price": 7376.86,
-   "chg_pct": 0.31453267,
-   "chg": 23.129883,
-   "as_of": "Fri Nov 6, 2:37pm MT"
+   "price": 7175.83,
+   "chg_pct": -2.0181222,
+   "chg": -147.7998,
+   "as_of": "Thu Nov 19, 2:59pm MT"
   },
   "^NDX": {
-   "price": 26989.992,
-   "chg_pct": 1.3525579,
-   "chg": 360.1836,
-   "as_of": "Fri Nov 6, 2:49pm MT"
+   "price": 26517.05,
+   "chg_pct": -2.2097704,
+   "chg": -599.20703,
+   "as_of": "Thu Nov 19, 3:15pm MT"
   }
  },
  "errors": [],
  "treasury": {
-  "date": "11/06/2026",
-  "3 Mo": 4.19,
-  "2 Yr": 4.51,
-  "5 Yr": 4.64,
-  "10 Yr": 4.86,
-  "30 Yr": 5.26,
+  "date": "11/19/2026",
+  "3 Mo": 4.34,
+  "2 Yr": 4.76,
+  "5 Yr": 4.86,
+  "10 Yr": 5.04,
+  "30 Yr": 5.4,
   "prev": {
-   "2 Yr": 4.46,
-   "10 Yr": 4.84,
-   "30 Yr": 5.25
+   "2 Yr": 4.8,
+   "10 Yr": 5.07,
+   "30 Yr": 5.41
   }
  },
  "tips": {
-  "date": "11/06/2026",
-  "10 YR": 2.63,
-  "prev10": 2.6
+  "date": "11/19/2026",
+  "10 YR": 2.88,
+  "prev10": 2.88
  },
  "watches": {
   "mu": {
@@ -535,47 +545,19 @@
    "runs_logged": 61
   },
   "tsla": {
-   "polymarket_2026": 9.5,
-   "polymarket_2027": 68.5,
+   "polymarket_2026": 16,
+   "polymarket_2027": 86.5,
    "seen": [
-    "2026-11-05-reuters-cnbc-yahoo-musk-cos-extend-losses-merger-datacenter-outlook",
-    "2026-11-05-ives-tougher-regulatory-roadmap-2027-merger-blue-wave",
-    "2026-11-05-forbes-india-change-of-control-pay-clause-analysis-speculative",
-    "2026-11-05-no-new-edgar-tsla-spcx-pm",
-    "2026-11-05-polymarket-2026-9-to-9.5-2027-71-to-68.5",
-    "2026-11-05-musk-x-no-merger-process-politics-starlink-grok",
-    "2026-11-05-dallas-cybercab-still-november-no-launch",
-    "Fri Nov 6 7:16am MT run: ALERT rule 4 GLJ Research (TipRanks/TheFly) Democratic sweep makes merger 'slower, costlier and less likely', implied deal prob down ~12pts in two sessions, keeps Sell. Also Fortune Nov 6 Musk net worth -$113B 2 days; Moneywise Nov 6 control/pay angle (speculative). TSLA premarket 350.66 (+2.0% vs 343.69). Polymarket unchanged 9.5/68.5 (6/30/27 58). No new TSLA EDGAR (last DEFA14A Nov 2)."
+    "2026-11-20-no-new-edgar-am-spcx-last-13ga-nov16",
+    "2026-11-20-polymarket-2026-16-jan27-44.5-feb27-57.5-jun27-71.5-dec27-86.5",
+    "2026-11-20-tsla-premarket-365.8-down-2.3pct-spcx-130.2-down-5.9pct-32b-bonds-8pct-yields-lenders-chips-on-earth",
+    "2026-11-20-italy-mit-provisional-approval-tesla-assisted-driving-supervised-99eur",
+    "2026-11-20-dallas-cybercab-launch-coverage-rehash",
+    "2026-11-19-musk-iconnections-optimus-dishes-12-18mo-fremont-20k-week",
+    "2026-11-20-musk-x-overnight-shanghai-diablo-boring-nashville-no-merger-process",
+    "2026-11-20-cameron-county-abatement-musk-skydance-rockstar-rumor-not-merger"
    ],
    "robotaxi_price_log": [
-    {
-     "date": "2026-10-10",
-     "event": "Robotaxi account: 300+ Cybercabs serving Austin (8x in 30 days); Elluswamy: Dallas soon",
-     "tsla_same_day": "weekend (no US session)",
-     "tsla_next_session": "2026-10-12 early ~379.22 vs Fri close 382.70 (\u22120.9%)",
-     "note": "No clear positive tape reaction in first minutes of next session"
-    },
-    {
-     "date": "2026-10-12",
-     "event": "NHTSA ODI opened DP26010 defect-petition review on ~1000 MY2026 Robotaxis (school-zone speeding; 4 incidents, no crashes)",
-     "tsla_same_day": "378.03 close (\u22121.22% vs Fri 382.70); also FSD Europe rebrand + soft Nasdaq",
-     "tsla_next_session": "2026-10-13 close $375.23 (\u22120.74% vs Mon $378.03; \u22121.95% vs Fri $382.70)",
-     "note": "Next session softer with broad risk-off; petition still not an isolated tape driver; Oct 13\u201314 press is rehash"
-    },
-    {
-     "date": "2026-10-21",
-     "event": "Q3 deck ~2M unsupervised miles; Robotaxi Safety Report 3.3M miles zero injuries; 4 'coming soon' cities (Las Vegas, Jacksonville, Phoenix, San Antonio)",
-     "tsla_same_day": "close 386.47 (+3.41%) - confounded by merger-committee news and Q3 beat",
-     "tsla_next_session": "2026-10-22 close 374.58 (-3.08%); intraday high 388.86 faded; confounded by capex/AI-spend selloff and merger-process noise",
-     "note": "Robotaxi news not isolable today"
-    },
-    {
-     "date": "2026-10-21",
-     "event": "Q3 call: Dallas Cybercab next month, more cities before YE, 24/7 by YE, customer unsupervised Q2 2027",
-     "tsla_same_day": "AH faded; call after close",
-     "tsla_next_session": "2026-10-22 close 374.58 (-3.08%); intraday high 388.86 faded; confounded by capex/AI-spend selloff and merger-process noise",
-     "note": "Confounded by capex/vehicle-target and macro selloff"
-    },
     {
      "date": "2026-10-26",
      "event": "Houston Robotaxi service area expanded across 610 Loop incl. Cybercabs; F1 weekend record Austin sightings (tracker, approx)",
@@ -596,10 +578,42 @@
      "tsla_same_day": "close 403.82 (+1.0%), intraday high 414.23 (+3.6%) faded; confounded by Europe Oct sales data",
      "tsla_next_session": "2026-11-03 premarket ~406.7 (+0.7%)",
      "note": "Not isolable"
+    },
+    {
+     "date": "2026-11-09",
+     "event": "San Antonio Robotaxi launch (~275 sq mi, 8th unsupervised city)",
+     "tsla_same_day": "close 378.05 (+5.54%), range 360.02-382.20; confounded by broad tech rebound and Musk Cybertruck-demand comment",
+     "tsla_next_session": "2026-11-10 close 379.78 (+0.46%); 2026-11-11 close 390.84 (+2.91%, confounded by chip rally/Finland FSD)",
+     "note": "Yahoo headline credits San Antonio Robotaxi; partly isolable at best"
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Cybercab opened to select personal buyers ($29,990 + $299/mo, Dec delivery); posted after close Fri",
+     "tsla_same_day": "close 390.22 (-1.82%), before the announcement",
+     "tsla_next_session": "2026-11-16 premarket ~386 (-1.1%)",
+     "note": "No positive reaction; Verge/fee fine-print criticism; weekend merger news also in the mix"
+    },
+    {
+     "date": "2026-11-16",
+     "news": "Berlin EUR3B Cybercab plant (1M/yr, 2029) + Cybercab personal sales follow-through; TX 1,306 robotaxis (JPM)",
+     "tsla_same_day": "-2.69% close 379.74",
+     "read": "confounded by Nasdaq ~-2% AI/chip selloff + capex worries"
+    },
+    {
+     "date": "2026-11-17",
+     "event": "TxDMV +200 Cybercabs to 773 (after close)",
+     "same_day": "+0.10% (news after 1pm PT close)",
+     "next_day": "pending"
+    },
+    {
+     "date": "2026-11-19",
+     "event": "Dallas Cybercab public launch (2nd Cybercab city, ~192 units) + Electrek NHTSA SGO 8 Cybercab crashes",
+     "tsla_same_day": "374.41 close (-2.43%) after +2.6% open high 393.60; Nasdaq -1.8%, NVDA -6.1% (tech selloff dominates)",
+     "tsla_next_session": "TBD"
     }
    ],
-   "last_logged_tsla": 343.69,
-   "last_run": "2026-11-05T15:11:00-07:00"
+   "last_logged_tsla": 374.41,
+   "last_run": "2026-11-20 7:20am MT (6:20am PT)"
   },
   "gavin": {
    "posts": [
@@ -646,36 +660,31 @@
     "io:MU"
    ],
    "market": "xyz:MU",
-   "mark": 692.86,
-   "oracle": 692.4,
-   "prev": 667.84,
-   "funding": 1.83501e-05,
-   "oi": 261023.844,
-   "oi_usd": 180852980.55384,
-   "vol": 298903466.15495974,
-   "rsi14": 45.41623183265518,
-   "ema20": 698.3096071303519,
-   "ema50": 725.4391980921824,
-   "hi24": 724.83,
-   "lo24": 649.18
+   "mark": 668.36,
+   "oracle": 667.8,
+   "prev": 740.34,
+   "funding": 3.13759e-05,
+   "oi": 223657.5519999999,
+   "oi_usd": 149483761.45471993,
+   "vol": 155623933.59483984,
+   "rsi14": 39.38473022688397,
+   "ema20": 676.8258872752206,
+   "ema50": 695.2116761772021,
+   "hi24": 760.03,
+   "lo24": 651.61
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 135.19,
-   "oracle": 135.12,
-   "prev": 123.5,
+   "mark": 131.85,
+   "oracle": 131.82,
+   "prev": 144.96,
    "funding": 6.25e-06,
-   "oi": 1198011.4,
-   "oi_usd": 161959161.16599998,
-   "vol": 204582853.38669997,
-   "rsi14": 67.9311959386715,
-   "ema20": 130.9041025239733,
-   "ema50": 130.84152593232517,
-   "hi24": 136.0,
-   "lo24": 121.77
+   "oi": 894934.1399999998,
+   "oi_usd": 117997066.35899997,
+   "vol": 151385921.9040999
   },
   "TSLA": {
    "stale": [
@@ -685,18 +694,18 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 358.49,
-   "oracle": 358.49,
-   "prev": 341.28,
+   "mark": 370.35,
+   "oracle": 370.21,
+   "prev": 389.92,
    "funding": 6.25e-06,
-   "oi": 98266.052,
-   "oi_usd": 35227396.98148,
-   "vol": 67499283.249,
-   "rsi14": 54.64572493736411,
-   "ema20": 355.3675372049109,
-   "ema50": 360.829848006777,
-   "hi24": 363.83,
-   "lo24": 335.43
+   "oi": 105111.946,
+   "oi_usd": 38928209.2011,
+   "vol": 42505374.97934002,
+   "rsi14": 44.82068143282267,
+   "ema20": 371.1369023591511,
+   "ema50": 376.24147448055476,
+   "hi24": 387.27,
+   "lo24": 362.59
   },
   "LMND": {
    "stale": []
@@ -720,346 +729,338 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 75805.0,
-   "oracle": 75812.4,
-   "prev": 75945.0,
-   "funding": 1.25e-05,
-   "oi": 42320.8862599999,
-   "oi_usd": 3208134782.9392924,
-   "vol": 2953902531.1510777,
-   "rsi14": 40.21109215773623,
-   "ema20": 76059.77256518486,
-   "ema50": 76876.4312417282,
-   "hi24": 76400.0,
-   "lo24": 74842.0
+   "mark": 62093.0,
+   "oracle": 62123.7,
+   "prev": 63897.0,
+   "funding": 1.3322e-06,
+   "oi": 39698.18552,
+   "oi_usd": 2464979433.49336,
+   "vol": 5393068936.070668,
+   "rsi14": 48.26761724097089,
+   "ema20": 62066.68744973014,
+   "ema50": 62675.84477353678,
+   "hi24": 63903.0,
+   "lo24": 61164.0
   },
-  "_at": 1794001783
+  "_at": 1795184963
  },
  "xdrivers": {
-  "generated_mt": "Fri Nov 6, 8:04am MT",
-  "window": "Nov 2 \u2013 Nov 6, 2026",
-  "method": "X search (relevancy, last ~3\u20135 days) + X news; explanations are likely, inferred, not confirmed. Friday morning refresh: stock moves are Friday Nov 6 open/live vs Thursday Nov 5 closes (5-day vs Oct 30) from Yahoo; Bitcoin is the last day and 5 days to Friday morning.",
+  "generated_mt": "Fri Nov 20, 7:40am MT",
+  "window": "Nov 16 \u2013 Nov 20, 2026",
+  "method": "X search (relevancy, last ~3\u20135 days) + X posts; explanations are likely, inferred, not confirmed. Friday morning refresh (premarket): stock moves are still Thursday Nov 19 closes vs Wednesday Nov 18, with 5-day changes vs Nov 12, from Yahoo; premarket indications (vs the Nov 19 close, ~7:26am MT) are noted in each explanation. Bitcoin is the last ~24h and ~5 days. Backdrop: after Thursday's -2% S&P reversal (a sixth straight loss), Nasdaq futures are about -1.9% and S&P futures about -1.1%, the VIX touched ~30, Anthropic is down ~10% premarket on day two, and Taiwan (-6%) and Korea (-5%) sold off overnight, per X recaps.",
   "tickers": {
    "MU": {
-    "explanation": "Likely: MU is bouncing about 9.5% Friday morning (~$719) after Thursday\u2019s ~17.5% crash in the AI/chip selloff, when X also highlighted Bloomberg\u2019s report that Micron paused its $3\u20134.5B Taoyuan Fab 11E over a labor dispute. Overnight and premarket posts flagged Micron among semis recovering with Nasdaq futures, and a hotter-than-expected jobs print was cited as fueling the Friday rebound.",
+    "explanation": "Likely: MU closed Thursday about -2.1% (~$690, about -13.5% over 5 days vs Nov 12) after a ~6% morning pop reversed with the market once Anthropic began trading. Premarket Friday it's about -3% (~$670 at ~7:26am MT vs the Nov 19 close), with X posts tying it to a broad chip selloff (Nvidia, AMD, Broadcom lower) after Taiwan and Korea sold off overnight; no MU-specific news surfaced (likely, inferred).",
     "sources": [
      {
-      "handle": "Sino_Market",
-      "mt": "Nov 5, 7:14pm MT",
-      "url": "https://x.com/Sino_Market/status/2118527528575082555",
-      "likes": 8,
-      "views": 8826,
-      "gist": "Nasdaq futures up about 1% overnight; Micron noted up about 5.5% after hours with other semis"
+      "handle": "hacken2006",
+      "mt": "Nov 20, 4:37am MT",
+      "url": "https://x.com/hacken2006/status/2123742589006336211",
+      "likes": 2,
+      "views": 261,
+      "gist": "MU down ~4.1% premarket near $662 after closing Thursday -2.1% at $690.44, part of the broad chip selloff"
      },
      {
-      "handle": "dnystedt",
-      "mt": "Nov 5, 6:01pm MT",
-      "url": "https://x.com/dnystedt/status/2118509043446902889",
-      "likes": 69,
-      "views": 14476,
-      "gist": "Micron freezing construction of the $4.5B Taoyuan Fab 11E amid a union profit-sharing dispute; Taiwan officials mediating"
+      "handle": "Schulz_Research",
+      "mt": "Nov 20, 6:32am MT",
+      "url": "https://x.com/Schulz_Research/status/2123771535198437436",
+      "likes": 5,
+      "views": 884,
+      "gist": "MU sliding toward $655 premarket, ~48% below its $1,255 peak, as Samsung and SK Hynix also slump"
      },
      {
-      "handle": "AIStockSavvy",
-      "mt": "Nov 5, 6:05am MT",
-      "url": "https://x.com/AIStockSavvy/status/2118328767424655742",
-      "likes": 21,
-      "views": 6458,
-      "gist": "Bloomberg update: Micron reportedly halted the $3\u20134.5B Taiwan AI memory plant over a labor dispute"
+      "handle": "marketsday",
+      "mt": "Nov 20, 5:57am MT",
+      "url": "https://x.com/marketsday/status/2123762638148796424",
+      "likes": 0,
+      "views": 408,
+      "gist": "Notable premarket decliners: Micron nearly -4% as memory stocks pull back"
      },
      {
-      "handle": "MrCatTrading",
-      "mt": "Nov 6, 7:03am MT",
-      "url": "https://x.com/MrCatTrading/status/2118705808342913313",
-      "likes": 1,
-      "views": 47,
-      "gist": "Jobs beat the morning after Nasdaq\u2019s correction day; Friday bounce underway after Thursday\u2019s worst session since April"
+      "handle": "WheelieInvestor",
+      "mt": "Nov 19, 1:15pm MT",
+      "url": "https://x.com/WheelieInvestor/status/2123510457113649191",
+      "likes": 36,
+      "views": 8371,
+      "gist": "Micron stock falls below $700 Thursday afternoon"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 9.47,
-     "d5_pct": -18.79
+     "last_date": "Nov 19",
+     "last_pct": -2.1,
+     "d5_pct": -13.53
     }
    },
    "SPCX": {
-    "explanation": "Likely: SPCX is rebounding about 5.9% Friday morning (~$131) after Thursday\u2019s ~9% slide under the $135 IPO price on the post-midterm Musk-linked selloff. X framed Friday\u2019s lift as buyers showing up overnight and into the open after a two-day washout that X tied to Democratic midterm scrutiny of Musk\u2019s companies.",
+    "explanation": "Likely: SPCX closed Thursday about -3.5% (~$138.4, about -1.1% over 5 days vs Nov 12), sliding from a $147 high as Anthropic's debut pulled money away. Premarket Friday it's about -6% (~$130), back below its $135 IPO price, as the AI/tech selloff deepens (Nasdaq futures about -1.9%) and Anthropic itself falls ~10%; X also notes SpaceX priced ~$32B of chip-financing debt. No other SpaceX-specific catalyst surfaced (likely, inferred).",
     "sources": [
      {
-      "handle": "MoodSpaceX",
-      "mt": "Nov 6, 7:10am MT",
-      "url": "https://x.com/MoodSpaceX/status/2118707637634113729",
-      "likes": 7,
-      "views": 298,
-      "gist": "SPCX near $129 premarket, up about 5% from Thursday\u2019s ~$123 close that took it under the IPO print"
+      "handle": "Backpack",
+      "mt": "Nov 20, 5:23am MT",
+      "url": "https://x.com/Backpack/status/2123754176127578516",
+      "likes": 73,
+      "views": 8534,
+      "gist": "SpaceX falls below its $135 IPO price premarket, more than 40% under its $225.64 post-IPO peak"
      },
      {
-      "handle": "gonta_southwood",
-      "mt": "Nov 6, 7:47am MT",
-      "url": "https://x.com/gonta_southwood/status/2118716844035244070",
-      "likes": 0,
-      "views": 46,
-      "gist": "SPCX up about 6.9% after the open, reclaiming nearly half of the two-day drop from ~$141"
+      "handle": "spcxGOD",
+      "mt": "Nov 19, 5:00pm MT",
+      "url": "https://x.com/spcxGOD/status/2123567005387346286",
+      "likes": 25,
+      "views": 2288,
+      "gist": "Closed $138.43 (-3.53%): opened $144.91, hit $147.29 at 9:34 ET, slid to $135.50 after Anthropic opened"
      },
      {
-      "handle": "Maximilius31",
-      "mt": "Nov 5, 6:39pm MT",
-      "url": "https://x.com/Maximilius31/status/2118518666996171101",
-      "likes": 2,
-      "views": 162,
-      "gist": "Overnight: SPCX about +2.5% after a brutal \u22129% close; still under the $135 IPO"
+      "handle": "spcxGOD",
+      "mt": "Nov 20, 6:32am MT",
+      "url": "https://x.com/spcxGOD/status/2123771389098307814",
+      "likes": 37,
+      "views": 2040,
+      "gist": "Premarket digest: SpaceX chip financing priced $32B of debt, ~80% of a $40B Nvidia chip package"
      },
      {
-      "handle": "TopStockAlerts1",
-      "mt": "Nov 5, 4:32pm MT",
-      "url": "https://x.com/TopStockAlerts1/status/2118486666289553512",
-      "likes": 0,
-      "views": 1827,
-      "gist": "Musk selloff note: Tesla and SpaceX lost hundreds of billions over two sessions after the midterms"
+      "handle": "RandyWKirk1",
+      "mt": "Nov 20, 6:59am MT",
+      "url": "https://x.com/RandyWKirk1/status/2123778199067000857",
+      "likes": 1,
+      "views": 343,
+      "gist": "Premarket: SpaceX -7% to $128, TSLA -3%; Nasdaq futures -1.9%, Nvidia -3.7%; 'AI selloff isn't done'"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 5.88,
-     "d5_pct": -2.84
+     "last_date": "Nov 19",
+     "last_pct": -3.53,
+     "d5_pct": -1.08
     }
    },
    "TSLA": {
-    "explanation": "Likely: TSLA is bouncing about 3.5% Friday morning (~$356) after Thursday\u2019s ~10.8% drop on the post-midterm Musk/AI selloff. Premarket posts described a rebound from the $343.69 close as Nasdaq futures recovered, while X still framed the prior two-day hit as political scrutiny of Musk plus the broad tech rout.",
+    "explanation": "Likely: TSLA closed Thursday about -2.4% (~$374.4, about -5.8% over 5 days vs Nov 12) with the market's afternoon reversal. Premarket Friday it's about -2% (~$367) alongside most of the Mag 7 (Nvidia about -2.8%, Meta -2%) as the AI/tech selloff continues; no Tesla-specific news surfaced on X (likely, inferred).",
     "sources": [
      {
-      "handle": "Perdu2You",
-      "mt": "Nov 6, 7:24am MT",
-      "url": "https://x.com/Perdu2You/status/2118711202381766744",
+      "handle": "zerohedge",
+      "mt": "Nov 20, 5:55am MT",
+      "url": "https://x.com/zerohedge/status/2123762184748449972",
+      "likes": 119,
+      "views": 58315,
+      "gist": "Premarket movers: Mag 7 mostly lower, Tesla -2%, Nvidia -2.8%; Anthropic -10% on day two"
+     },
+     {
+      "handle": "RandyWKirk1",
+      "mt": "Nov 20, 6:59am MT",
+      "url": "https://x.com/RandyWKirk1/status/2123778199067000857",
+      "likes": 1,
+      "views": 343,
+      "gist": "Premarket: TSLA -3% to $363, SpaceX -7%; Nasdaq futures -1.9%"
+     },
+     {
+      "handle": "BehaviorFin",
+      "mt": "Nov 19, 7:30pm MT",
+      "url": "https://x.com/BehaviorFin/status/2123604832577896838",
       "likes": 0,
-      "views": 34,
-      "gist": "TSLA premarket rebound near $349.50, about +1.7% from Thursday\u2019s $343.69 close after the ~10.8% selloff"
-     },
-     {
-      "handle": "DiplomaticTake",
-      "mt": "Nov 6, 7:24am MT",
-      "url": "https://x.com/DiplomaticTake/status/2118711042800746982",
-      "likes": 1,
-      "views": 23,
-      "gist": "TSLA around $353 premarket (~+2.8%) after Thursday\u2019s \u221210.77% washout to $343.69"
-     },
-     {
-      "handle": "Maximilius31",
-      "mt": "Nov 5, 6:39pm MT",
-      "url": "https://x.com/Maximilius31/status/2118518666996171101",
-      "likes": 2,
-      "views": 162,
-      "gist": "Overnight TSLA about +1% after the \u221210.8% close; CNBC-style tallies of a huge two-day Musk-empire wipeout"
-     },
-     {
-      "handle": "MatthewCStocks",
-      "mt": "Nov 5, 3:14pm MT",
-      "url": "https://x.com/MatthewCStocks/status/2118467125396570244",
-      "likes": 1,
-      "views": 319,
-      "gist": "Post-midterm note: Tesla and SpaceX lost more than $420B combined market value after Democratic wins"
+      "views": 565,
+      "gist": "Anthropic IPO sucked up liquidity; VIX 25, 10-year near 5%; TSLA among 'sell the news' names"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 3.48,
-     "d5_pct": -11.05
+     "last_date": "Nov 19",
+     "last_pct": -2.43,
+     "d5_pct": -5.8
     }
    },
    "LMND": {
-    "explanation": "Likely: LMND is soft about 2.6% Friday morning after a Q3 beat-and-raise on Thursday (revenue ~$336M, +73% YoY) that still faded into the broad risk-off tape. X noted strong fundamentals versus a weak price reaction on the same day the S&P had its worst session since April.",
+    "explanation": "Likely: LMND closed Thursday about -2.8% (~$38.2, about -11% over 5 days vs Nov 12), extending a slide since its Nov 17 Investor Day; X reactions were mixed, with bulls praising the AI-agent vision and cohort data while a skeptic flagged a 96% combined ratio and ~$93M of stock comp. Premarket Friday it's about -4.6% (~$36.5) in the risk-off tape; no new company news surfaced (likely, inferred).",
     "sources": [
      {
-      "handle": "wallstengine",
-      "mt": "Nov 5, 4:04am MT",
-      "url": "https://x.com/wallstengine/status/2118298384557576382",
-      "likes": 142,
-      "views": 25634,
-      "gist": "LMND Q3: revenue $336.1M vs ~$323M est (+73% YoY); EPS \u2212$0.56 beat; FY26 revenue guide raised"
+      "handle": "shai_wininger",
+      "mt": "Nov 17, 7:09am MT",
+      "url": "https://x.com/shai_wininger/status/2122693569722847685",
+      "likes": 238,
+      "views": 12198,
+      "gist": "CEO kicks off Investor Day III: personal AI agents will shop for insurance and file claims"
      },
      {
-      "handle": "bradsferguson",
-      "mt": "Nov 5, 11:20am MT",
-      "url": "https://x.com/bradsferguson/status/2118408141650231311",
-      "likes": 87,
-      "views": 5359,
-      "gist": "Lemonade numbers and fundamentals strong, but LMND price moved lower on the day"
+      "handle": "ShadyJosh5",
+      "mt": "Nov 18, 11:12pm MT",
+      "url": "https://x.com/ShadyJosh5/status/2123298452914249879",
+      "likes": 106,
+      "views": 8261,
+      "gist": "Long Q3/Investor Day take: 'not much to talk about'"
      },
      {
-      "handle": "investoby",
-      "mt": "Nov 5, 11:59pm MT",
-      "url": "https://x.com/investoby/status/2118599241220116938",
-      "likes": 0,
-      "views": 32,
-      "gist": "LMND printed Q3 on the same day the S&P had its worst session since the April Liberation Day selloff"
+      "handle": "aurelius28",
+      "mt": "Nov 17, 8:10am MT",
+      "url": "https://x.com/aurelius28/status/2122708852026097712",
+      "likes": 22,
+      "views": 6592,
+      "gist": "Bear question: ~96% combined ratio, more retained losses, 'profit' excludes $93M stock comp"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": -2.6,
-     "d5_pct": -5.92
+     "last_date": "Nov 19",
+     "last_pct": -2.85,
+     "d5_pct": -11.03
     }
    },
    "UPST": {
-    "explanation": "No clear X driver. Friday\u2019s ~1.2% lift lacks a fresh catalyst in recent posts; chatter still centers on earlier-week Q3 results and mixed analyst targets (BofA cut to $30; B. Riley reiterated Buy at $42).",
+    "explanation": "Likely: UPST closed Thursday about -5.7% (~$17.0, about -11% over 5 days vs Nov 12), still sliding after its Q3 guidance warning despite CEO Paul Gu's open-market buys (~$950K at ~$19 on Nov 16 after ~$1M at ~$20.57 on Nov 11). X frustration shows holders want a catalyst. Premarket Friday it's about -2% (~$16.65) in the risk-off tape (likely, inferred).",
     "sources": [
      {
-      "handle": "macro_guru",
-      "mt": "Nov 4, 12:31pm MT",
-      "url": "https://x.com/macro_guru/status/2118063591400353795",
-      "likes": 14,
-      "views": 470,
-      "gist": "B. Riley reiterates Buy on Upstart with a $42 price target"
+      "handle": "HenryInvests",
+      "mt": "Nov 17, 3:14pm MT",
+      "url": "https://x.com/HenryInvests/status/2122815688725176514",
+      "likes": 88,
+      "views": 5709,
+      "gist": "CEO Paul Gu bought another ~$950K of stock at ~$19, after ~$1M at ~$20 the prior Friday"
      },
      {
-      "handle": "NGLSHMUELI",
-      "mt": "Nov 2, 2:15am MT",
-      "url": "https://x.com/NGLSHMUELI/status/2117183874191020182",
+      "handle": "insiderscreener",
+      "mt": "Nov 18, 7:24am MT",
+      "url": "https://x.com/insiderscreener/status/2123059663902028135",
       "likes": 0,
-      "views": 188,
-      "gist": "BofA maintains Hold on Upstart and cuts the price target to $30 from $37"
+      "views": 298,
+      "gist": "CEO keeps buying lower: $25.55 in Sept, $20.57 Nov 11, $19.00 Nov 16; Upstart warned of pressure"
+     },
+     {
+      "handle": "hedcrusher",
+      "mt": "Nov 19, 9:58am MT",
+      "url": "https://x.com/hedcrusher/status/2123461012284424415",
+      "likes": 5,
+      "views": 436,
+      "gist": "Holder begs the CEO for a positive catalyst beyond insider buying"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 1.17,
-     "d5_pct": -2.69
+     "last_date": "Nov 19",
+     "last_pct": -5.71,
+     "d5_pct": -11.23
     }
    },
    "UMAC": {
-    "explanation": "Likely: UMAC is roughly flat Friday morning after a huge ~31% five-day drawdown that X tied to risk-off in small-cap drone/defense names, mixed Q3 results on Nov 5, and a Needham Buy reiteration that still cut the price target to $22 from $40 on defense-funding concerns.",
+    "explanation": "Likely: UMAC bounced about +5.6% Thursday (~$10.15, still about -14% over 5 days vs Nov 12) after Oppenheimer initiated coverage at Outperform with a $30 target; it was +13% shortly after the open before fading with the market. Premarket Friday it's about -1.5% (~$10.00) (likely, inferred).",
     "sources": [
      {
-      "handle": "AIStockSavvy",
-      "mt": "Nov 6, 4:28am MT",
-      "url": "https://x.com/AIStockSavvy/status/2118666883448606898",
-      "likes": 6,
-      "views": 4263,
-      "gist": "Needham maintains Buy on Unusual Machines but cuts PT to $22 from $40 after solid Q3 amid defense funding concerns"
+      "handle": "PolarizingLit",
+      "mt": "Nov 19, 12:46pm MT",
+      "url": "https://x.com/PolarizingLit/status/2123503305234280950",
+      "likes": 19,
+      "views": 2224,
+      "gist": "Oppenheimer initiated Unusual Machines at Outperform, $30 target"
      },
      {
-      "handle": "Tickeron",
-      "mt": "Nov 4, 8:52am MT",
-      "url": "https://x.com/Tickeron/status/2118008458654196151",
-      "likes": 3,
-      "views": 547,
-      "gist": "UMAC down ~8.7% in a broad risk-off move across small-cap drone and defense-tech names"
+      "handle": "StockWatchTower",
+      "mt": "Nov 19, 7:44am MT",
+      "url": "https://x.com/StockWatchTower/status/2123427264180211817",
+      "likes": 0,
+      "views": 121,
+      "gist": "UMAC +13% by 9:33 ET Thursday, but didn't hold the open"
      },
      {
-      "handle": "UnusualMachines",
-      "mt": "Nov 5, 10:48am MT",
-      "url": "https://x.com/UnusualMachines/status/2118400107947131300",
-      "likes": 47,
-      "views": 2345,
-      "gist": "Company post: Q3 2026 results and earnings call with CEO Allan Evans at 4:30pm ET"
+      "handle": "Michael74234793",
+      "mt": "Nov 18, 9:18am MT",
+      "url": "https://x.com/Michael74234793/status/2123088385744966135",
+      "likes": 19,
+      "views": 1665,
+      "gist": "Violent drop: about -40% over the month, nearing book value (Nov 18)"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 0.15,
-     "d5_pct": -30.74
+     "last_date": "Nov 19",
+     "last_pct": 5.62,
+     "d5_pct": -14.2
     }
    },
    "BLZE": {
-    "explanation": "Likely: BLZE is up about 5.7% Friday morning, still digesting a Nov 2 Q3 beat-and-raise (adj. EPS $0.09 vs \u2212$0.08 est; sales ~$46.7M) that sparked a large after-hours jump earlier in the week, with Friday\u2019s tech rebound adding lift.",
+    "explanation": "No clear X driver. BLZE rose about +4.2% Thursday (~$7.27, still about -17% over 5 days vs Nov 12) despite the market selloff; X only showed routine company posts (an SC26 conference appearance and a Q3 note that private interconnect traffic jumped 79% y/y). A thin premarket print is about -3.6% (~$7.01) (likely, inferred).",
     "sources": [
      {
-      "handle": "thinksabio",
-      "mt": "Nov 2, 2:12pm MT",
-      "url": "https://x.com/thinksabio/status/2117364296644718853",
-      "likes": 2,
-      "views": 203,
-      "gist": "BLZE Q3 beat: adj. EPS $0.09 vs \u2212$0.08 est; revenue $46.65M vs $44.59M; B2 Cloud/AI demand cited"
+      "handle": "TU_Crypto_News",
+      "mt": "Nov 19, 12:21pm MT",
+      "url": "https://x.com/TU_Crypto_News/status/2123496825814499521",
+      "likes": 0,
+      "views": 135,
+      "gist": "Backblaze: private network interconnect traffic up 79% y/y in Q3"
      },
      {
-      "handle": "kastriooot8",
-      "mt": "Nov 2, 2:57pm MT",
-      "url": "https://x.com/kastriooot8/status/2117375619348779175",
-      "likes": 2,
-      "views": 456,
-      "gist": "Backblaze topped estimates and jumped about 25% in after-hours trading"
-     },
-     {
-      "handle": "zohmbastic",
-      "mt": "Nov 2, 2:07pm MT",
-      "url": "https://x.com/zohmbastic/status/2117363087175196681",
-      "likes": 1,
-      "views": 2466,
-      "gist": "BLZE Q3 adj. EPS $0.09 beat \u2212$0.08 estimate; sales $46.654M beat $44.590M"
+      "handle": "backblaze",
+      "mt": "Nov 17, 3:10pm MT",
+      "url": "https://x.com/backblaze/status/2122814545794109914",
+      "likes": 4,
+      "views": 496,
+      "gist": "Backblaze at SC26 at the WEKA booth on keeping GPUs fed with data"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": 5.67,
-     "d5_pct": 5.67
+     "last_date": "Nov 19",
+     "last_pct": 4.15,
+     "d5_pct": -17.29
     }
    },
    "OSCR": {
-    "explanation": "Likely: OSCR is soft about 1.8% Friday morning after a strong Q3 beat-and-raise on Nov 5 (operating-earnings outlook lifted to $850\u2013950M) that is fading into follow-through selling; Piper Sandler kept Overweight but trimmed its target to $45 from $48.",
+    "explanation": "Likely: OSCR fell about -5.1% Thursday (~$26.17, about -18% over 5 days vs Nov 12) with a managed-care selloff after CMS proposed a sweeping Medicare Advantage audit/clawback rule ('CRUSH'); UnitedHealth fell 5.6% Thursday and is about -19% over five days. Premarket Friday OSCR is roughly flat (~+0.4%, ~$26.28) (likely, inferred).",
     "sources": [
      {
-      "handle": "TipRanks",
-      "mt": "Nov 6, 6:27am MT",
-      "url": "https://x.com/TipRanks/status/2118696839113240877",
-      "likes": 34,
-      "views": 2537,
-      "gist": "Piper Sandler cuts Oscar Health PT to $45 from $48, keeps Overweight after the Q3 beat and raise"
+      "handle": "WOLF_Financial",
+      "mt": "Nov 18, 11:24am MT",
+      "url": "https://x.com/WOLF_Financial/status/2123120277470974110",
+      "likes": 38,
+      "views": 15138,
+      "gist": "Medicare Advantage insurers fall a second day on the government's proposed fraud crackdown 'CRUSH'"
      },
      {
-      "handle": "MarcJacksonLA",
-      "mt": "Nov 5, 10:26am MT",
-      "url": "https://x.com/MarcJacksonLA/status/2118394539547455672",
-      "likes": 3,
-      "views": 381,
-      "gist": "Oscar CEO: on track for strongest financial year; operating-earnings forecast raised to $850\u2013950M"
-     },
-     {
-      "handle": "merlin_trader",
-      "mt": "Nov 5, 6:51am MT",
-      "url": "https://x.com/merlin_trader/status/2118340370274595097",
+      "handle": "TopStockAlerts1",
+      "mt": "Nov 19, 4:38pm MT",
+      "url": "https://x.com/TopStockAlerts1/status/2123561578528383372",
       "likes": 0,
-      "views": 183,
-      "gist": "OSCR Q3: revenue $5.139B, MLR 84.0%, net income $167.3M; 2026 operating-earnings outlook raised"
+      "views": 1770,
+      "gist": "UnitedHealth -5.6% Thursday, -19% over five days on Medicare Advantage regulatory risk"
+     },
+     {
+      "handle": "JohnnyNorthstar",
+      "mt": "Nov 19, 8:41am MT",
+      "url": "https://x.com/JohnnyNorthstar/status/2123441502802059340",
+      "likes": 1,
+      "views": 1208,
+      "gist": "An hour into Thursday's session, OSCR -3.5% among the reds as the open failed to hold"
      }
     ],
     "move": {
-     "last_date": "Nov 6",
-     "last_pct": -1.81,
-     "d5_pct": 7.28
+     "last_date": "Nov 19",
+     "last_pct": -5.08,
+     "d5_pct": -18.07
     }
    },
    "BTC-USD": {
-    "explanation": "Likely: Bitcoin is soft overnight (~\u22120.75% near $75.3K) after Thursday\u2019s tech/Nasdaq crash wiped a post-election rebound, with X citing over $1B in crypto liquidations and BTC tracking the AI/chip risk-off tape into the mid-$75Ks.",
+    "explanation": "Likely: Bitcoin is about -2.9% over the last 24h (~$62.0K) and about -4.4% over ~5 days, after losing $62K for the first time since mid-July. X posts cite capitulation-level realized losses, Fear & Greed at 10, Fed rate-hike fears and ETF outflows, with traders watching $60K if $62K isn't reclaimed (likely, inferred).",
     "sources": [
      {
-      "handle": "JaviQminer",
-      "mt": "Nov 6, 2:04am MT",
-      "url": "https://x.com/JaviQminer/status/2118630578387836995",
-      "likes": 47,
-      "views": 624,
-      "gist": "BTC retesting $75K after wiping the post-election rebound; Nasdaq \u22125% on chips/AI, crypto followed with large liquidations"
-     },
-     {
-      "handle": "MooninPapa",
-      "mt": "Nov 5, 9:02pm MT",
-      "url": "https://x.com/MooninPapa/status/2118554593395462524",
-      "likes": 47,
-      "views": 5495,
-      "gist": "Bitcoin\u2019s ~5.5% Thursday drop described as a painful round trip; support break flagged as a bearish warning"
-     },
-     {
-      "handle": "liquidatedsoul0",
-      "mt": "Nov 5, 9:40am MT",
-      "url": "https://x.com/liquidatedsoul0/status/2118382938329084231",
+      "handle": "IgorTradesX",
+      "mt": "Nov 19, 4:37pm MT",
+      "url": "https://x.com/IgorTradesX/status/2123561285304590585",
       "likes": 5,
-      "views": 145,
-      "gist": "BTC down ~5% Nov 5 amid tech/AI selloff, from overnight highs above $80.8K toward ~$75.6\u201376.9K"
+      "views": 1018,
+      "gist": "BTC week wrap: sell-off reached capitulation levels; realized losses near 2018-style lows, bottom not confirmed"
+     },
+     {
+      "handle": "tramy2468",
+      "mt": "Nov 19, 5:48pm MT",
+      "url": "https://x.com/tramy2468/status/2123579216348274886",
+      "likes": 14,
+      "views": 506,
+      "gist": "Fear & Greed at 10; BTC lost $62K for the first time in four months (~$61.9K, -13% on the week)"
+     },
+     {
+      "handle": "9110Tobiwan",
+      "mt": "Nov 20, 5:43am MT",
+      "url": "https://x.com/9110Tobiwan/status/2123759044414275584",
+      "likes": 1,
+      "views": 63,
+      "gist": "BTC ~$61.5K; reclaiming $62K reopens the $62\u201365K range, otherwise watching $60K"
      }
     ],
     "move": {
-     "last_date": "Last 24h (Nov 6)",
-     "last_pct": -0.75,
-     "d5_pct": -3.26
+     "last_date": "Last 24h (Nov 20 am)",
+     "last_pct": -2.88,
+     "d5_pct": -4.35
     }
    }
   }
