@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-20T13:08:48.040155-07:00",
- "generated_mt": "Fri Nov 20 2026, 1:08pm MT",
+ "generated_at": "2026-11-20T13:25:00.659270-07:00",
+ "generated_mt": "Fri Nov 20 2026, 1:25pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,7 +16,7 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 592.17,
+   "price": 595.08,
    "chg_pct": null,
    "chg": null,
    "lo52": 192.59,
@@ -65,7 +65,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 128.55,
+   "price": 129.3,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -80,6 +80,11 @@
    "day_lo": null,
    "day_hi": null,
    "news": [
+    {
+     "title": "SpaceX\u2019s New \u2018Game Plan\u2019 Could Pay Off, Says Top Analyst",
+     "link": "https://finance.yahoo.com/technology/ai/articles/spacex-game-plan-could-pay-201104881.html?.tsrc=rss",
+     "when": "Fri Nov 20, 1:11pm MT"
+    },
     {
      "title": "Forget SpaceX: This Stock Could Be the Real Winner of the Space Race",
      "link": "https://www.fool.com/investing/2026/11/20/forget-spacex-this-stock-could-be-the-real-winner-of-the-space-race/?.tsrc=rss",
@@ -110,7 +115,7 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 346.85,
+   "price": 346.31,
    "chg_pct": null,
    "chg": null,
    "lo52": 297.38,
@@ -157,10 +162,10 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 35.96,
+   "price": 35.905,
    "chg_pct": null,
    "chg": null,
-   "lo52": 35.89,
+   "lo52": 35.87,
    "hi52": 99.9,
    "mcap": null,
    "pe": null,
@@ -205,7 +210,7 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 15.83,
+   "price": 15.78,
    "chg_pct": null,
    "chg": null,
    "lo52": 15.69,
@@ -252,7 +257,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 8.605,
+   "price": 8.63,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.245,
@@ -299,7 +304,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 6.46,
+   "price": 6.4,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -347,7 +352,7 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 24.87,
+   "price": 24.79,
    "chg_pct": null,
    "chg": null,
    "lo52": 10.69,
@@ -394,7 +399,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 58366.26,
+   "price": 58534.76,
    "chg_pct": null,
    "chg": null,
    "lo52": 57747.766,
@@ -410,19 +415,24 @@
    "day_hi": null,
    "news": [
     {
-     "title": "Bitcoin crashes below key level as extreme fear grips market",
-     "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-key-level-as-extreme-fear-grips-market?.tsrc=rss",
-     "when": "Fri Nov 20, 12:22pm MT"
+     "title": "Quietly, the IRS Gave Crypto Investors Until December 31, 2026 to Rewrite Their Tax Basis. Most Have No Idea.",
+     "link": "https://247wallst.com/personal-finance/2026/11/20/quietly-the-irs-gave-crypto-investors-until-december-31-2026-to-rewrite-their-tax-basis-most-have-no-idea-2/?.tsrc=rss",
+     "when": "Fri Nov 20, 1:14pm MT"
     },
     {
-     "title": "Why Is Wells Fargo (WFC) Losing A $1.3 Billion Team While Bitcoin ETF Holdings Grow?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-wells-fargo-wfc-losing-191427098.html?.tsrc=rss",
-     "when": "Fri Nov 20, 12:14pm MT"
+     "title": "Bitcoin Breaks Below $60,000. BlackRock's ETF Suffers Record $541 Million Withdrawal.",
+     "link": "https://www.ibtimes.com/bitcoin-below-60000-blackrock-etf-record-outflows-3810035?.tsrc=rss",
+     "when": "Fri Nov 20, 1:04pm MT"
     },
     {
-     "title": "Sector Update: Financial Stocks Decline Friday Afternoon",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-friday-185740161.html?.tsrc=rss",
-     "when": "Fri Nov 20, 11:57am MT"
+     "title": "Strategy Is Down 44% in a Month as Crypto Stocks Crumble: Can MSTR Stock Get Back to $100 This Year?",
+     "link": "https://247wallst.com/investing/2026/11/20/strategy-is-down-44-in-a-month-as-crypto-stocks-crumble-can-mstr-stock-get-back-to-100-this-year/?.tsrc=rss",
+     "when": "Fri Nov 20, 1:02pm MT"
+    },
+    {
+     "title": "His Bitcoin Is Down 51% From Its Record, and at 70 He Has Booked a $100,000 Stock Gain This Year. Selling the Bitcoin by Dec. 31 Can Erase Most of the Gain Medicare Will Count",
+     "link": "https://247wallst.com/personal-finance/2026/11/20/his-bitcoin-is-down-51-from-its-record-and-at-70-he-has-booked-a-100000-stock-gain-this-year-selling-the-bitcoin-by-dec-31-can-erase-most-of-the-gain-medicare-will-count/?.tsrc=rss",
+     "when": "Fri Nov 20, 1:02pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -640,34 +650,34 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 592.56,
-   "oracle": 592.37,
-   "prev": 692.51,
-   "funding": 2.55408e-05,
-   "oi": 231801.3139999998,
-   "oi_usd": 137356186.62383988,
-   "vol": 190442264.83297974,
-   "rsi14": 21.01276499260574,
-   "ema20": 643.7994230947584,
-   "ema50": 675.8556178719389,
+   "mark": 595.42,
+   "oracle": 594.9,
+   "prev": 696.19,
+   "funding": 3.34805e-05,
+   "oi": 233145.5399999999,
+   "oi_usd": 138819517.42679992,
+   "vol": 191491816.54557002,
+   "rsi14": 21.62950602535227,
+   "ema20": 644.1127564280918,
+   "ema50": 675.984637479782,
    "hi24": 690.89,
-   "lo24": 591.67
+   "lo24": 590.7
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 128.63,
-   "oracle": 128.59,
-   "prev": 136.76,
-   "funding": 9.797e-06,
-   "oi": 913347.0600000003,
-   "oi_usd": 117483832.32780004,
-   "vol": 110031095.6595,
-   "rsi14": 29.21423532426725,
-   "ema20": 132.49487537312422,
-   "ema50": 136.36019510029766,
+   "mark": 129.39,
+   "oracle": 129.33,
+   "prev": 136.53,
+   "funding": 6.904e-06,
+   "oi": 917204.7400000001,
+   "oi_usd": 118677121.30860001,
+   "vol": 110607267.29710005,
+   "rsi14": 30.78513428848578,
+   "ema20": 132.55868489693376,
+   "ema50": 136.38646961010159,
    "hi24": 139.05,
    "lo24": 127.97
   },
@@ -679,16 +689,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 346.87,
-   "oracle": 346.87,
-   "prev": 374.75,
+   "mark": 346.44,
+   "oracle": 346.29,
+   "prev": 374.88,
    "funding": 6.25e-06,
-   "oi": 102870.51,
-   "oi_usd": 35682693.8037,
-   "vol": 65267962.83470999,
-   "rsi14": 22.873740062277832,
-   "ema20": 362.61393518039563,
-   "ema50": 371.2757008459463,
+   "oi": 106607.832,
+   "oi_usd": 36933217.31808,
+   "vol": 66708473.85528,
+   "rsi14": 22.673336805205295,
+   "ema20": 362.58250660896704,
+   "ema50": 371.26275966947566,
    "hi24": 374.63,
    "lo24": 346.0
   },
@@ -714,20 +724,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 58396.0,
-   "oracle": 58421.0,
-   "prev": 62185.0,
+   "mark": 58616.0,
+   "oracle": 58644.8,
+   "prev": 61847.0,
    "funding": 1.25e-05,
-   "oi": 37895.3448599999,
-   "oi_usd": 2212936558.4445543,
-   "vol": 6863900376.99824,
-   "rsi14": 24.190749924303347,
-   "ema20": 60586.53331164007,
-   "ema50": 61856.517768459344,
+   "oi": 38023.4372,
+   "oi_usd": 2228781794.9152,
+   "vol": 6665834251.191674,
+   "rsi14": 26.088072708400148,
+   "ema20": 60608.81902592578,
+   "ema50": 61865.694239047574,
    "hi24": 62620.0,
    "lo24": 57735.0
   },
-  "_at": 1795205347
+  "_at": 1795206320
  },
  "xdrivers": {
   "generated_mt": "Fri Nov 20, 7:40am MT",
