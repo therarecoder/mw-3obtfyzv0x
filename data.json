@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-20T11:15:34.493259-07:00",
- "generated_mt": "Fri Nov 20 2026, 11:15am MT",
+ "generated_at": "2026-11-20T11:23:12.706077-07:00",
+ "generated_mt": "Fri Nov 20 2026, 11:23am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,14 +16,14 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 600.57,
-   "chg_pct": -13.016337,
-   "chg": -89.869995,
+   "price": 605.53,
+   "chg_pct": -12.298486,
+   "chg": -84.90997,
    "lo52": 192.59,
    "hi52": 1255.0,
-   "mcap": 679498874880,
-   "pe": 8.07978,
-   "fpe": 2.8906846,
+   "mcap": 685110722560,
+   "pe": 8.146509,
+   "fpe": 2.9145582,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -31,8 +31,18 @@
    "day_lo": 598.02,
    "day_hi": 668.99,
    "next_earnings": "Thu Dec 17, 2026",
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
+    {
+     "title": "Micron Keeps Falling as Memory Stocks Get Agonizingly Cheap",
+     "link": "https://finance.yahoo.com/m/3cab338f-3845-34b9-9d7a-2c45977740d5/micron-keeps-falling-as.html?.tsrc=rss",
+     "when": "Fri Nov 20, 11:14am MT"
+    },
+    {
+     "title": "3 Catalysts Set to Boost Micron Stock, Beyond Strong AI Earnings",
+     "link": "https://finance.yahoo.com/m/dfd72c7d-a0e5-3183-be07-91983664b076/3-catalysts-set-to-boost.html?.tsrc=rss",
+     "when": "Fri Nov 20, 10:54am MT"
+    },
     {
      "title": "Micron Stock Plunges 13% as Barron\u2019s Calls Memory Stocks \u2018Agonizingly Cheap\u2019; Western Digital, SanDisk and Seagate Sink in AI Chip Selloff",
      "link": "https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/?.tsrc=rss",
@@ -42,16 +52,6 @@
      "title": "Prediction: This Is What Will Happen to Micron\u2019s Stock Price in December",
      "link": "https://www.fool.com/investing/2026/11/20/prediction-this-is-what-will-happen-to-micron-s-stock-price-in-december/?.tsrc=rss",
      "when": "Fri Nov 20, 10:38am MT"
-    },
-    {
-     "title": "Micron Stocks Fall 2.10% After 7.8% Anthropic Rally Reverses",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-2-10-172406317.html?.tsrc=rss",
-     "when": "Fri Nov 20, 10:24am MT"
-    },
-    {
-     "title": "Stock Market Midday, Nov. 20: Nasdaq Plunges Nearly 3% as AMD and Micron Lead a Brutal Semiconductor Sell-Off",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/11/20/stock-market-midday-nov-20-nasdaq-plunges-nearly-3-as-amd-and-micron-lead-a-brutal-semiconductor-sell-off/?.tsrc=rss",
-     "when": "Fri Nov 20, 10:20am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -67,21 +67,21 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 129.36,
-   "chg_pct": -6.5515695,
-   "chg": -9.069992,
+   "price": 130.02,
+   "chg_pct": -6.075704,
+   "chg": -8.409988,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 1756846489600,
-   "pe": 562.43475,
-   "fpe": 47.171566,
+   "mcap": 1765809979392,
+   "pe": 565.3044,
+   "fpe": 47.41224,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 127.95,
    "day_hi": 133.8408,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "SpaceX Just Raised $32 Billion for AI Chips. Lenders Want Elon Musk to Keep Them on Earth.",
@@ -113,22 +113,22 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 351.3,
-   "chg_pct": -6.172382,
-   "chg": -23.110016,
+   "price": 352.4,
+   "chg_pct": -5.878585,
+   "chg": -22.01001,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": 1388603899904,
-   "pe": 386.04395,
-   "fpe": 162.69763,
+   "mcap": 1392951951360,
+   "pe": 387.25272,
+   "fpe": 163.20708,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 350.97,
+   "day_lo": 350.91,
    "day_hi": 373.8799,
    "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Tesla Falls 4% Despite HSBC Upgrade and $359 Target Tied to SpaceX Merger Talk; Rivian Drops 5%, Lucid Slides 4%",
@@ -162,21 +162,21 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 36.99,
-   "chg_pct": -3.218209,
-   "chg": -1.2299995,
+   "price": 36.79,
+   "chg_pct": -3.7414973,
+   "chg": -1.4300003,
    "lo52": 36.63,
    "hi52": 99.9,
-   "mcap": 2882305792,
+   "mcap": 2866721536,
    "pe": null,
-   "fpe": -42.517242,
+   "fpe": -42.287357,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 36.63,
    "day_hi": 38.75,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Lemonade vs. Root: Which Insurtech Stock Has an Edge Now?",
@@ -211,21 +211,21 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 16.06,
-   "chg_pct": -5.529415,
-   "chg": -0.94000053,
+   "price": 16.0477,
+   "chg_pct": -5.604298,
+   "chg": -0.9522991,
    "lo52": 16.0,
    "hi52": 52.1,
-   "mcap": 1588472960,
-   "pe": 26.327868,
-   "fpe": 5.462585,
+   "mcap": 1587256576,
+   "pe": 26.307705,
+   "fpe": 5.4584017,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 16.0,
    "day_hi": 17.05,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Exclusive: Upstart CEO sees path to high growth as business transforms",
@@ -259,21 +259,21 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 8.76,
-   "chg_pct": -13.694575,
-   "chg": -1.3899994,
+   "price": 8.83,
+   "chg_pct": -13.004924,
+   "chg": -1.3199997,
    "lo52": 7.245,
    "hi52": 34.926,
-   "mcap": 454746528,
+   "mcap": 458380352,
    "pe": null,
-   "fpe": -118.37838,
+   "fpe": -119.324326,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 8.65,
    "day_hi": 9.815,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Unusual Machines Rallies 7% on Oppenheimer\u2019s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
@@ -307,21 +307,21 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 6.64,
-   "chg_pct": -8.665751,
-   "chg": -0.6300001,
+   "price": 6.69,
+   "chg_pct": -7.9779906,
+   "chg": -0.5799999,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 419648000,
+   "mcap": 422808000,
    "pe": null,
-   "fpe": 21.419353,
+   "fpe": 21.580645,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 6.615,
    "day_hi": 7.165,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Is the Options Market Predicting a Spike in Backblaze Stock?",
@@ -356,21 +356,21 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.35,
-   "chg_pct": -3.1333575,
-   "chg": -0.8199997,
+   "price": 25.38,
+   "chg_pct": -3.0187273,
+   "chg": -0.7900009,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 7875890688,
-   "pe": 11.266666,
-   "fpe": 10.344743,
+   "mcap": 7885210624,
+   "pe": 11.28,
+   "fpe": 10.356985,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 25.3,
    "day_hi": 26.78,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -404,21 +404,21 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 58839.82,
-   "chg_pct": -6.3218737,
-   "chg": -3970.8086,
+   "price": 59093.37,
+   "chg_pct": -5.9181986,
+   "chg": -3717.2578,
    "lo52": 57747.766,
    "hi52": 97860.6,
-   "mcap": 1182225924096,
+   "mcap": 1190555811840,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 58773.785,
+   "day_lo": 58840.89,
    "day_hi": 62437.695,
-   "as_of": "Fri Nov 20, 11:15am MT",
+   "as_of": "Fri Nov 20, 11:23am MT",
    "news": [
     {
      "title": "Exclusive: Twenty One CEO on Bitcoin, acquisitions, and building value",
@@ -446,63 +446,61 @@
  ],
  "macro": {
   "SMH": {
-   "price": 409.73,
-   "chg_pct": -8.4361315,
-   "chg": -37.75,
-   "as_of": "Fri Nov 20, 11:15am MT"
+   "price": 412.08,
+   "chg_pct": -7.9109735,
+   "chg": -35.400024,
+   "as_of": "Fri Nov 20, 11:23am MT"
   },
   "^TNX": {
-   "price": 4.934,
-   "chg_pct": -2.335709,
-   "chg": -0.11800003,
-   "as_of": "Fri Nov 20, 11:00am MT"
+   "price": 4.936,
+   "chg_pct": -2.2961237,
+   "chg": -0.116000175,
+   "as_of": "Fri Nov 20, 11:08am MT"
   },
   "^TYX": {
    "price": 5.32,
-   "chg_pct": -1.4994419,
+   "chg_pct": -1.4997195,
    "chg": -0.08099985,
-   "as_of": "Fri Nov 20, 11:00am MT"
+   "as_of": "Fri Nov 20, 11:08am MT"
   },
   "^FVX": {
-   "price": 4.7279997,
-   "chg_pct": -2.8360147,
-   "chg": -0.13800049,
-   "as_of": "Fri Nov 20, 11:00am MT"
+   "price": 4.73,
+   "chg_pct": -2.7949066,
+   "chg": -0.13600016,
+   "as_of": "Fri Nov 20, 11:08am MT"
   },
   "^IRX": {
-   "price": 4.13,
-   "chg_pct": -0.40993965,
-   "chg": -0.017000198,
-   "as_of": "Fri Nov 20, 11:00am MT"
+   "price": 4.128,
+   "chg_pct": -0.45817527,
+   "chg": -0.01900053,
+   "as_of": "Fri Nov 20, 11:08am MT"
   },
   "^VIX": {
-   "price": 32.25,
-   "chg_pct": 13.415491,
-   "chg": 3.8099995,
-   "as_of": "Fri Nov 20, 11:00am MT"
+   "price": 32.14,
+   "chg_pct": 13.014416,
+   "chg": 3.6999989,
+   "as_of": "Fri Nov 20, 11:08am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.821,
-   "chg_pct": -0.07122335,
-   "chg": -0.0739975,
-   "as_of": "Fri Nov 20, 11:05am MT"
+   "price": 103.827,
+   "chg_pct": -0.065443486,
+   "chg": -0.067993164,
+   "as_of": "Fri Nov 20, 11:13am MT"
   },
   "^GSPC": {
-   "price": 7014.48,
-   "chg_pct": -2.248409,
-   "chg": -161.3501,
-   "as_of": "Fri Nov 20, 11:15am MT"
+   "price": 7025.38,
+   "chg_pct": -2.096753,
+   "chg": -150.4502,
+   "as_of": "Fri Nov 20, 11:23am MT"
   },
   "^NDX": {
-   "price": 25466.105,
-   "chg_pct": -3.9629183,
-   "chg": -1050.9453,
-   "as_of": "Fri Nov 20, 11:15am MT"
+   "price": 25544.775,
+   "chg_pct": -3.666539,
+   "chg": -972.2754,
+   "as_of": "Fri Nov 20, 11:23am MT"
   }
  },
- "errors": [
-  "Hyperliquid snapshot: unavailable"
- ],
+ "errors": [],
  "treasury": {
   "date": "11/19/2026",
   "3 Mo": 4.34,
@@ -648,6 +646,102 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
+ },
+ "hl": {
+  "MU": {
+   "stale": [
+    "km:MU",
+    "mkts:MU"
+   ],
+   "market": "xyz:MU",
+   "mark": 605.36,
+   "oracle": 605.06,
+   "prev": 706.65,
+   "funding": 1.17549e-05,
+   "oi": 232444.592,
+   "oi_usd": 140712658.21312,
+   "vol": 180754178.3018499,
+   "rsi14": 20.951978911939264,
+   "ema20": 653.8622620437742,
+   "ema50": 682.213664907603,
+   "hi24": 705.57,
+   "lo24": 598.48
+  },
+  "SPCX": {
+   "stale": [
+    "vntl:SPACEX"
+   ],
+   "market": "xyz:SPCX",
+   "mark": 129.99,
+   "oracle": 129.96,
+   "prev": 137.51,
+   "funding": 6.25e-06,
+   "oi": 902663.3199999998,
+   "oi_usd": 117337204.96679999,
+   "vol": 110569681.63600005,
+   "rsi14": 33.19014197212836,
+   "ema20": 133.29071013715551,
+   "ema50": 136.97641883692052,
+   "hi24": 139.05,
+   "lo24": 127.97
+  },
+  "TSLA": {
+   "stale": [
+    "flx:TSLA",
+    "km:TSLA",
+    "cash:TSLA",
+    "mkts:TSLA"
+   ],
+   "market": "xyz:TSLA",
+   "mark": 352.38,
+   "oracle": 352.27,
+   "prev": 378.78,
+   "funding": 6.25e-06,
+   "oi": 102965.898,
+   "oi_usd": 36283123.13724,
+   "vol": 63382580.00479997,
+   "rsi14": 26.669162403060625,
+   "ema20": 366.1640622917123,
+   "ema50": 373.314848448678,
+   "hi24": 378.44,
+   "lo24": 351.11
+  },
+  "LMND": {
+   "stale": []
+  },
+  "UPST": {
+   "stale": []
+  },
+  "UMAC": {
+   "stale": []
+  },
+  "BLZE": {
+   "stale": []
+  },
+  "OSCR": {
+   "stale": []
+  },
+  "BTC-USD": {
+   "stale": [
+    "flx:BTC",
+    "hyna:BTC",
+    "cash:BTC"
+   ],
+   "market": "BTC",
+   "mark": 59149.5,
+   "oracle": 59174.0,
+   "prev": 63255.0,
+   "funding": 1.12638e-05,
+   "oi": 39767.5422200001,
+   "oi_usd": 2352230238.541896,
+   "vol": 6413644084.935463,
+   "rsi14": 26.08039819986888,
+   "ema20": 61132.59534274954,
+   "ema50": 62166.647696160806,
+   "hi24": 62885.0,
+   "lo24": 58725.0
+  },
+  "_at": 1795198996
  },
  "xdrivers": {
   "generated_mt": "Fri Nov 20, 7:40am MT",
