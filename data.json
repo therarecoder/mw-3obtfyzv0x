@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-20T09:04:19.141357-07:00",
- "generated_mt": "Fri Nov 20 2026, 9:04am MT",
+ "generated_at": "2026-11-20T09:09:23.222811-07:00",
+ "generated_mt": "Fri Nov 20 2026, 9:09am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,22 +16,22 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 611.74,
-   "chg_pct": -11.39853,
-   "chg": -78.70001,
+   "price": 617.37,
+   "chg_pct": -10.581269,
+   "chg": -73.07001,
    "lo52": 192.59,
    "hi52": 1255.0,
-   "mcap": 692136837120,
-   "pe": 8.230055,
-   "fpe": 2.9444482,
+   "mcap": 698506739712,
+   "pe": 8.305799,
+   "fpe": 2.971547,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 611.05,
+   "day_lo": 610.655,
    "day_hi": 668.99,
    "next_earnings": "Thu Dec 17, 2026",
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Nvidia stock extends 6-day losing streak, as AMD, Broadcom lead chip sector lower",
@@ -62,22 +62,27 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 129.21,
-   "chg_pct": -6.660396,
-   "chg": -9.219986,
+   "price": 129.58,
+   "chg_pct": -6.3931165,
+   "chg": -8.849991,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 1754809368576,
-   "pe": 561.78265,
-   "fpe": 47.116867,
+   "mcap": 1759834275840,
+   "pe": 563.3913,
+   "fpe": 47.25179,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 128.6834,
+   "day_lo": 128.61,
    "day_hi": 133.8408,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
+    {
+     "title": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/apollo-goldman-sachs-announce-pricing-160200875.html?.tsrc=rss",
+     "when": "Fri Nov 20, 9:02am MT"
+    },
     {
      "title": "SpaceX Sells $32 Bil Of Debt For AI Chips. But Yields, Orbital Deployment Raise Concerns.",
      "link": "https://finance.yahoo.com/m/55ee9a46-96c2-3843-82df-818e8f6dc10d/spacex-sells-%2432-bil-of-debt.html?.tsrc=rss",
@@ -92,11 +97,6 @@
      "title": "SpaceX Falls 4% on $32 Billion AI Chip Debt at Yields Topping 8% as AI Sell-Off Deepens",
      "link": "https://www.tikr.com/blog/spacex-falls-4-on-32-billion-ai-chip-debt-at-yields-topping-8-as-ai-sell-off-deepens?ref=yahoofinance&tlnk=yf-261120-g6qxfgrg&.tsrc=rss",
      "when": "Fri Nov 20, 8:08am MT"
-    },
-    {
-     "title": "SpaceX\u2019s Cursor weighs shift away from Chinese AI models, CNBC reports",
-     "link": "https://finance.yahoo.com/technology/ai/articles/spacex-cursor-weighs-shift-away-145919289.html?.tsrc=rss",
-     "when": "Fri Nov 20, 7:59am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -113,22 +113,22 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 361.805,
-   "chg_pct": -3.3666332,
-   "chg": -12.605011,
+   "price": 362.14,
+   "chg_pct": -3.277153,
+   "chg": -12.269989,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": 1430127640576,
-   "pe": 397.5879,
-   "fpe": 167.56282,
+   "mcap": 1431451860992,
+   "pe": 397.95605,
+   "fpe": 167.71799,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 360.94,
+   "day_lo": 360.9,
    "day_hi": 373.8799,
    "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Can Tesla (TSLA) Robotaxis Catch Waymo? JPMorgan Is Watching",
@@ -162,21 +162,21 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 37.145,
-   "chg_pct": -2.8126655,
-   "chg": -1.0750008,
+   "price": 37.56,
+   "chg_pct": -1.7268441,
+   "chg": -0.65999985,
    "lo52": 37.0,
    "hi52": 99.9,
-   "mcap": 2894383616,
+   "mcap": 2926721024,
    "pe": null,
-   "fpe": -42.695404,
+   "fpe": -43.172417,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 37.0,
    "day_hi": 38.75,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Lemonade vs. Root: Which Insurtech Stock Has an Edge Now?",
@@ -211,21 +211,21 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 16.21,
-   "chg_pct": -4.647064,
-   "chg": -0.7900009,
+   "price": 16.39,
+   "chg_pct": -3.588239,
+   "chg": -0.6100006,
    "lo52": 16.19,
    "hi52": 52.1,
-   "mcap": 1603309184,
-   "pe": 26.573769,
-   "fpe": 5.513605,
+   "mcap": 1621112832,
+   "pe": 26.86885,
+   "fpe": 5.5748296,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 16.19,
    "day_hi": 17.05,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Exclusive: Upstart CEO sees path to high growth as business transforms",
@@ -259,21 +259,21 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 9.01,
-   "chg_pct": -11.231522,
-   "chg": -1.1399994,
+   "price": 9.15,
+   "chg_pct": -9.82801,
+   "chg": -1.0,
    "lo52": 7.245,
    "hi52": 34.926,
-   "mcap": 467724480,
+   "mcap": 474992064,
    "pe": null,
-   "fpe": -121.75676,
+   "fpe": -123.64864,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 8.9,
    "day_hi": 9.815,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Unusual Machines Rallies 7% on Oppenheimer\u2019s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
@@ -307,21 +307,21 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 6.7793,
-   "chg_pct": -6.749653,
-   "chg": -0.49069977,
+   "price": 6.85,
+   "chg_pct": -5.7771673,
+   "chg": -0.42000008,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 428451776,
+   "mcap": 432920000,
    "pe": null,
-   "fpe": 21.86871,
+   "fpe": 22.096773,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 6.7,
    "day_hi": 7.165,
-   "as_of": "Fri Nov 20, 9:02am MT",
+   "as_of": "Fri Nov 20, 9:08am MT",
    "news": [
     {
      "title": "Is the Options Market Predicting a Spike in Backblaze Stock?",
@@ -356,21 +356,21 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.7599,
-   "chg_pct": -1.5670651,
-   "chg": -0.41010094,
+   "price": 25.83,
+   "chg_pct": -1.2991982,
+   "chg": -0.34000015,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 8003240448,
-   "pe": 11.448844,
-   "fpe": 10.512013,
+   "mcap": 8025019904,
+   "pe": 11.48,
+   "fpe": 10.54062,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 25.67,
    "day_hi": 26.78,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -404,22 +404,32 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 58762.66,
-   "chg_pct": -6.2845535,
-   "chg": -3940.621,
+   "price": 59257.01,
+   "chg_pct": -5.4961553,
+   "chg": -3446.2695,
    "lo52": 57747.766,
    "hi52": 97860.6,
-   "mcap": 1187324493824,
+   "mcap": 1193794600960,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 59028.48,
+   "day_lo": 59350.145,
    "day_hi": 62437.695,
-   "as_of": "Fri Nov 20, 9:04am MT",
+   "as_of": "Fri Nov 20, 9:09am MT",
    "news": [
+    {
+     "title": "Wells Fargo doubles bitcoin ETF exposure as institutions pile in",
+     "link": "https://finance.yahoo.com/video/wells-fargo-doubles-bitcoin-etf-exposure-as-institutions-pile-in-160625623.html?.tsrc=rss",
+     "when": "Fri Nov 20, 9:06am MT"
+    },
+    {
+     "title": "Applied Digital and Core Scientific Sink 12% as AI Infrastructure Sell-Off Deepens; TeraWulf Tumbles 10%",
+     "link": "https://247wallst.com/investing/2026/11/20/applied-digital-and-core-scientific-sink-12-as-ai-infrastructure-sell-off-deepens-terawulf-tumbles-10/?.tsrc=rss",
+     "when": "Fri Nov 20, 8:56am MT"
+    },
     {
      "title": "Anthropic\u2019s record IPO sends Bitcoin to 4-month low",
      "link": "http://videos.coindesk.com/previews/89A071Nr?.tsrc=rss",
@@ -429,16 +439,6 @@
      "title": "Between IREN and CoreWeave Here\u2019s Who Has the Cleaner Path to a Sustained 30% Rebound",
      "link": "https://247wallst.com/investing/2026/11/20/between-iren-and-coreweave-heres-who-has-the-cleaner-path-to-a-sustained-30-rebound/?.tsrc=rss",
      "when": "Fri Nov 20, 8:45am MT"
-    },
-    {
-     "title": "Why Strategy Stock Tanked 23% This Week",
-     "link": "https://www.fool.com/coverage/market-movers/2026/11/20/why-strategy-stock-tanked-23-this-week/?.tsrc=rss",
-     "when": "Fri Nov 20, 8:37am MT"
-    },
-    {
-     "title": "Bitcoin Heads For Longest Weekly Losing Streak Since 2022 With BlackRock\u2019s IBIT Clocking Record Outflows",
-     "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-heads-for-longest-weekly-losing-streak-since-2022-with-black-rock-s-ibit-clocking-record-outflows/cNbSkw7R9K6?.tsrc=rss",
-     "when": "Fri Nov 20, 8:18am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -446,58 +446,58 @@
  ],
  "macro": {
   "SMH": {
-   "price": 415.49,
-   "chg_pct": -7.148927,
-   "chg": -31.99002,
-   "as_of": "Fri Nov 20, 9:04am MT"
+   "price": 418.355,
+   "chg_pct": -6.508889,
+   "chg": -29.125,
+   "as_of": "Fri Nov 20, 9:09am MT"
   },
   "^TNX": {
-   "price": 4.952,
-   "chg_pct": -1.9801962,
-   "chg": -0.099999905,
-   "as_of": "Fri Nov 20, 8:49am MT"
+   "price": 4.948,
+   "chg_pct": -2.0585926,
+   "chg": -0.10400009,
+   "as_of": "Fri Nov 20, 8:54am MT"
   },
   "^TYX": {
-   "price": 5.342,
-   "chg_pct": -1.0927953,
-   "chg": -0.059000015,
-   "as_of": "Fri Nov 20, 8:49am MT"
+   "price": 5.335,
+   "chg_pct": -1.2219956,
+   "chg": -0.065999985,
+   "as_of": "Fri Nov 20, 8:54am MT"
   },
   "^FVX": {
    "price": 4.7419996,
    "chg_pct": -2.5483055,
    "chg": -0.12400055,
-   "as_of": "Fri Nov 20, 8:49am MT"
+   "as_of": "Fri Nov 20, 8:54am MT"
   },
   "^IRX": {
    "price": 4.143,
    "chg_pct": -0.09645977,
    "chg": -0.004000187,
-   "as_of": "Fri Nov 20, 8:49am MT"
-  },
-  "^VIX": {
-   "price": 30.09,
-   "chg_pct": 5.77731,
-   "chg": 1.6499996,
-   "as_of": "Fri Nov 20, 8:49am MT"
-  },
-  "DX-Y.NYB": {
-   "price": 103.685,
-   "chg_pct": -0.20212239,
-   "chg": -0.20999908,
    "as_of": "Fri Nov 20, 8:54am MT"
   },
+  "^VIX": {
+   "price": 29.92,
+   "chg_pct": 5.2094316,
+   "chg": 1.4799995,
+   "as_of": "Fri Nov 20, 8:54am MT"
+  },
+  "DX-Y.NYB": {
+   "price": 103.74,
+   "chg_pct": -0.14918791,
+   "chg": -0.15499878,
+   "as_of": "Fri Nov 20, 8:59am MT"
+  },
   "^GSPC": {
-   "price": 7064.06,
-   "chg_pct": -1.5577312,
-   "chg": -111.77002,
-   "as_of": "Fri Nov 20, 9:04am MT"
+   "price": 7079.67,
+   "chg_pct": -1.3400208,
+   "chg": -96.16016,
+   "as_of": "Fri Nov 20, 9:09am MT"
   },
   "^NDX": {
-   "price": 25694.188,
-   "chg_pct": -3.1033628,
-   "chg": -822.8633,
-   "as_of": "Fri Nov 20, 9:04am MT"
+   "price": 25781.37,
+   "chg_pct": -2.7742386,
+   "chg": -735.68164,
+   "as_of": "Fri Nov 20, 9:09am MT"
   }
  },
  "errors": [],
@@ -649,17 +649,49 @@
  },
  "hl": {
   "MU": {
-   "stale": []
+   "stale": [
+    "km:MU",
+    "mkts:MU"
+   ],
+   "market": "xyz:MU",
+   "mark": 618.03,
+   "oracle": 618.03,
+   "prev": 730.03,
+   "funding": 2.23285e-05,
+   "oi": 235611.6359999999,
+   "oi_usd": 145615059.39707994,
+   "vol": 180917496.0670499
   },
   "SPCX": {
-   "stale": [
-    "vntl:SPACEX"
-   ]
+   "stale": [],
+   "market": "xyz:SPCX",
+   "mark": 129.66,
+   "oracle": 129.66,
+   "prev": 140.32,
+   "funding": 6.25e-06,
+   "oi": 888753.9599999998,
+   "oi_usd": 115235838.45359997,
+   "vol": 133502118.70699996,
+   "rsi14": 28.690623827293166,
+   "ema20": 134.13547733697828,
+   "ema50": 137.60427838046664,
+   "hi24": 139.05,
+   "lo24": 127.97
   },
   "TSLA": {
    "stale": [
-    "flx:TSLA"
-   ]
+    "flx:TSLA",
+    "km:TSLA",
+    "mkts:TSLA"
+   ],
+   "market": "xyz:TSLA",
+   "mark": 362.33,
+   "oracle": 362.32,
+   "prev": 381.17,
+   "funding": 6.25e-06,
+   "oi": 103570.546,
+   "oi_usd": 37526715.93218,
+   "vol": 54431642.045060016
   },
   "LMND": {
    "stale": []
@@ -682,20 +714,20 @@
     "hyna:BTC"
    ],
    "market": "BTC",
-   "mark": 58810.0,
-   "oracle": 58845.3,
-   "prev": 63088.0,
-   "funding": -2.72802e-05,
-   "oi": 39152.5772599999,
-   "oi_usd": 2302563068.6605945,
-   "vol": 6424245022.485458,
-   "rsi14": 24.109026058192995,
-   "ema20": 61502.88044662845,
-   "ema50": 62389.085148472775,
+   "mark": 59300.0,
+   "oracle": 59336.0,
+   "prev": 63134.0,
+   "funding": -1.20692e-05,
+   "oi": 39170.5530799999,
+   "oi_usd": 2322813797.6439943,
+   "vol": 6473193200.834782,
+   "rsi14": 26.1040844213162,
+   "ema20": 61547.92806567607,
+   "ema50": 62407.63416808062,
    "hi24": 63387.0,
    "lo24": 58725.0
   },
-  "_at": 1795190662
+  "_at": 1795190966
  },
  "xdrivers": {
   "generated_mt": "Fri Nov 20, 7:40am MT",
