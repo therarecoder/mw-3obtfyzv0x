@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-23T08:24:40.384933-07:00",
- "generated_mt": "Mon Nov 23 2026, 8:24am MT",
+ "generated_at": "2026-11-23T08:29:42.825657-07:00",
+ "generated_mt": "Mon Nov 23 2026, 8:29am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,23 +16,28 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 714.62,
-   "chg_pct": 20.20047,
-   "chg": 120.109985,
+   "price": 713.52,
+   "chg_pct": 20.01682,
+   "chg": 119.01001,
    "lo52": 212.36,
    "hi52": 1255.0,
-   "mcap": 808537686016,
-   "pe": 9.614153,
-   "fpe": 3.4220371,
+   "mcap": 807293157376,
+   "pe": 9.599354,
+   "fpe": 3.4167697,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 666.66,
-   "day_hi": 715.74,
+   "day_hi": 718.72,
    "next_earnings": "Thu Dec 17, 2026",
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
+    {
+     "title": "Micron Soars 20% as Citi Says Ending Nvidia\u2019s Financing Would Cut DRAM Demand Only 12%",
+     "link": "https://www.tikr.com/blog/micron-soars-20-as-citi-says-ending-nvidias-financing-would-cut-dram-demand-only-12?ref=yahoofinance&tlnk=yf-261123-hh5wwx34&.tsrc=rss",
+     "when": "Mon Nov 23, 8:20am MT"
+    },
     {
      "title": "SanDisk Surges 22% as Jensen Huang\u2019s Return to NVIDIA Sparks AI Chip Rebound; Seagate Jumps 18%, Micron Rallies 16%",
      "link": "https://247wallst.com/investing/2026/11/23/sandisk-surges-22-as-jensen-huangs-return-to-nvidia-sparks-ai-chip-rebound-seagate-jumps-18-micron-rallies-16/?.tsrc=rss",
@@ -47,11 +52,6 @@
      "title": "\u201cI Absolutely Do Not Expect\u201d Customers to Break Their Deals, Micron\u2019s CEO Says. Here\u2019s What\u2019s Riding on It",
      "link": "https://www.tikr.com/blog/i-absolutely-do-not-expect-customers-to-break-their-deals-microns-ceo-says-heres-whats-riding-on-it?ref=yahoofinance&tlnk=yf-261123-9h42533q&.tsrc=rss",
      "when": "Mon Nov 23, 7:04am MT"
-    },
-    {
-     "title": "3 Reasons the Micron Stock Rally Has Legs",
-     "link": "https://finance.yahoo.com/m/3f1f89c7-5433-3bc0-990f-eab9250e8983/3-reasons-the-micron-stock.html?.tsrc=rss",
-     "when": "Mon Nov 23, 6:15am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -67,21 +67,21 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 139.545,
-   "chg_pct": 9.198684,
-   "chg": 11.754997,
+   "price": 139.28,
+   "chg_pct": 8.991312,
+   "chg": 11.489998,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 1895169523712,
-   "pe": 606.71735,
-   "fpe": 50.88556,
+   "mcap": 1891570548736,
+   "pe": 605.5652,
+   "fpe": 50.788925,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 138.82,
    "day_hi": 141.86,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Cathie Wood Swapped Nvidia for SpaceX Over the Risk of \u201cLosing Jensen\u201d to Musk. Oops.",
@@ -118,14 +118,14 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 392.605,
-   "chg_pct": 13.528715,
-   "chg": 46.785004,
+   "price": 391.92,
+   "chg_pct": 13.330636,
+   "chg": 46.100006,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": 1551872557056,
-   "pe": 431.43405,
-   "fpe": 181.82724,
+   "mcap": 1549165002752,
+   "pe": 430.68134,
+   "fpe": 181.51,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -133,7 +133,7 @@
    "day_lo": 371.99,
    "day_hi": 393.2,
    "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Tesla's autonomy ambitions just got a Wall Street vote of confidence",
@@ -141,19 +141,19 @@
      "when": "Mon Nov 23, 6:00am MT"
     },
     {
+     "title": "NYSE Parent's Tokenized Stock Venture Opens With 113 Assets Planned. Apple, Nvidia And Tesla Are Staying Out.",
+     "link": "https://www.ibtimes.com/okx-ice-tokenized-securities-market-113-assets-3810086?.tsrc=rss",
+     "when": "Mon Nov 23, 8:19am MT"
+    },
+    {
+     "title": "Tesla Soars 13% as FSD V15 Rolls Out: Musk Calls It a \u201cBanger Release\u201d",
+     "link": "https://www.tikr.com/blog/tesla-soars-13-as-fsd-v15-rolls-out-musk-calls-it-a-banger-release?ref=yahoofinance&tlnk=yf-261123-hqjc8686&.tsrc=rss",
+     "when": "Mon Nov 23, 8:12am MT"
+    },
+    {
      "title": "Tesla FSD V15 Rolling Out, Goes 'Wide' Next Month. Elon Musk Says It's 'Something Special.'",
      "link": "https://finance.yahoo.com/m/b31af40e-5144-3249-9033-82521507fe84/tesla-fsd-v15-rolling-out%2C.html?.tsrc=rss",
      "when": "Mon Nov 23, 8:03am MT"
-    },
-    {
-     "title": "WattEV\u2019s Port of Oakland charging depot and new electric trucks bring cost parity with diesel to fleets",
-     "link": "https://finance.yahoo.com/energy/articles/wattev-port-oakland-charging-depot-150000774.html?.tsrc=rss",
-     "when": "Mon Nov 23, 8:00am MT"
-    },
-    {
-     "title": "Elon Musk warns AI industry faces a severe cash shortage",
-     "link": "https://www.proactiveinvestors.com/companies/news/1102264/elon-musk-warns-ai-industry-faces-a-severe-cash-shortage-1102264.html?.tsrc=rss",
-     "when": "Mon Nov 23, 7:20am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -167,21 +167,21 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 38.55,
-   "chg_pct": 8.714045,
-   "chg": 3.0900002,
+   "price": 38.5,
+   "chg_pct": 8.573043,
+   "chg": 3.040001,
    "lo52": 35.2,
    "hi52": 99.9,
-   "mcap": 3003862784,
+   "mcap": 2999966720,
    "pe": null,
-   "fpe": -44.310345,
+   "fpe": -44.252872,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 36.81,
-   "day_hi": 38.55,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "day_hi": 38.6099,
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Where Lemonade Goes After A 53% Drop",
@@ -216,21 +216,21 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 16.93,
-   "chg_pct": 8.109837,
-   "chg": 1.2700005,
+   "price": 16.94,
+   "chg_pct": 8.173695,
+   "chg": 1.2800007,
    "lo52": 15.541,
    "hi52": 52.1,
-   "mcap": 1674523520,
-   "pe": 27.754099,
-   "fpe": 5.7585034,
+   "mcap": 1675512704,
+   "pe": 27.770493,
+   "fpe": 5.7619047,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 16.6,
    "day_hi": 17.19,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Upstart Is Yesterday's News. Is This Fintech Stock the Better Buy?",
@@ -264,21 +264,21 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 9.78,
-   "chg_pct": 13.194437,
-   "chg": 1.1399994,
+   "price": 9.856,
+   "chg_pct": 14.074069,
+   "chg": 1.2159996,
    "lo52": 7.572,
    "hi52": 34.926,
-   "mcap": 507696448,
+   "mcap": 511641760,
    "pe": null,
-   "fpe": -132.16216,
+   "fpe": -133.1892,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 9.37,
    "day_hi": 10.21,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Unusual Machines Rallies 7% on Oppenheimer\u2019s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
@@ -312,21 +312,21 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 7.67,
-   "chg_pct": 19.099379,
-   "chg": 1.23,
+   "price": 7.645,
+   "chg_pct": 18.711178,
+   "chg": 1.2049999,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 484744000,
+   "mcap": 483164000,
    "pe": null,
-   "fpe": 24.741936,
+   "fpe": 24.66129,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 7.2,
    "day_hi": 7.71,
-   "as_of": "Mon Nov 23, 8:23am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Nine in 10 Enterprises Say AI Data Growth is Changing Their Storage Management Strategy",
@@ -361,21 +361,21 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 26.3975,
-   "chg_pct": 6.7428207,
-   "chg": 1.6674995,
+   "price": 26.18,
+   "chg_pct": 5.863327,
+   "chg": 1.4500008,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 8201333760,
-   "pe": 11.732222,
-   "fpe": 10.7722025,
+   "mcap": 8133760000,
+   "pe": 11.635555,
+   "fpe": 10.683447,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
    "day_lo": 25.17,
    "day_hi": 26.51,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -409,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 63382.41,
-   "chg_pct": 4.2485504,
-   "chg": 2583.0898,
+   "price": 63289.71,
+   "chg_pct": 4.096083,
+   "chg": 2490.3906,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1273374179328,
+   "mcap": 1277607804928,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,7 +423,7 @@
    "pre_pct": null,
    "day_lo": 60367.81,
    "day_hi": 64217.273,
-   "as_of": "Mon Nov 23, 8:24am MT",
+   "as_of": "Mon Nov 23, 8:29am MT",
    "news": [
     {
      "title": "Stock Market Today: Dow Surges 1,200 Points As Nvidia Soars 30% On Jensen Huang's Return (Live Coverage)",
@@ -446,58 +446,58 @@
  ],
  "macro": {
   "SMH": {
-   "price": 466.65,
-   "chg_pct": 16.645002,
-   "chg": 66.59,
-   "as_of": "Mon Nov 23, 8:24am MT"
+   "price": 467.03,
+   "chg_pct": 16.739988,
+   "chg": 66.97,
+   "as_of": "Mon Nov 23, 8:29am MT"
   },
   "^TNX": {
-   "price": 4.944,
-   "chg_pct": 0.65120196,
-   "chg": 0.032000065,
-   "as_of": "Mon Nov 23, 8:09am MT"
+   "price": 4.948,
+   "chg_pct": 0.7329042,
+   "chg": 0.03600025,
+   "as_of": "Mon Nov 23, 8:14am MT"
   },
   "^TYX": {
-   "price": 5.316,
-   "chg_pct": 0.24509826,
-   "chg": 0.013000011,
-   "as_of": "Mon Nov 23, 8:09am MT"
+   "price": 5.318,
+   "chg_pct": 0.28285626,
+   "chg": 0.0149998665,
+   "as_of": "Mon Nov 23, 8:14am MT"
   },
   "^FVX": {
-   "price": 4.762,
-   "chg_pct": 1.2976037,
-   "chg": 0.061000347,
-   "as_of": "Mon Nov 23, 8:09am MT"
+   "price": 4.764,
+   "chg_pct": 1.3401448,
+   "chg": 0.0630002,
+   "as_of": "Mon Nov 23, 8:14am MT"
   },
   "^IRX": {
    "price": 4.1470003,
    "chg_pct": 0.60650396,
    "chg": 0.025000095,
-   "as_of": "Mon Nov 23, 8:09am MT"
-  },
-  "^VIX": {
-   "price": 27.82,
-   "chg_pct": -22.567112,
-   "chg": -8.07,
-   "as_of": "Mon Nov 23, 8:09am MT"
-  },
-  "DX-Y.NYB": {
-   "price": 104.334,
-   "chg_pct": 0.50766844,
-   "chg": 0.5270004,
    "as_of": "Mon Nov 23, 8:14am MT"
   },
+  "^VIX": {
+   "price": 27.34,
+   "chg_pct": -23.829432,
+   "chg": -8.549999,
+   "as_of": "Mon Nov 23, 8:14am MT"
+  },
+  "DX-Y.NYB": {
+   "price": 104.336,
+   "chg_pct": 0.50961363,
+   "chg": 0.5289993,
+   "as_of": "Mon Nov 23, 8:19am MT"
+  },
   "^GSPC": {
-   "price": 7276.33,
-   "chg_pct": 5.295503,
-   "chg": 365.93994,
-   "as_of": "Mon Nov 23, 8:24am MT"
+   "price": 7277.47,
+   "chg_pct": 5.311395,
+   "chg": 367.08008,
+   "as_of": "Mon Nov 23, 8:29am MT"
   },
   "^NDX": {
-   "price": 26950.46,
-   "chg_pct": 7.67779,
-   "chg": 1921.4785,
-   "as_of": "Mon Nov 23, 8:24am MT"
+   "price": 26945.672,
+   "chg_pct": 7.6581635,
+   "chg": 1916.6895,
+   "as_of": "Mon Nov 23, 8:29am MT"
   }
  },
  "errors": [
