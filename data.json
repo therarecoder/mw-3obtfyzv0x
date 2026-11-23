@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-23T13:44:50.643473-07:00",
- "generated_mt": "Mon Nov 23 2026, 1:44pm MT",
+ "generated_at": "2026-11-23T14:09:42.414250-07:00",
+ "generated_mt": "Mon Nov 23 2026, 2:09pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,7 +16,7 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 708.49,
+   "price": 707.7,
    "chg_pct": null,
    "chg": null,
    "lo52": 212.36,
@@ -30,23 +30,7 @@
    "pre_pct": null,
    "day_lo": null,
    "day_hi": null,
-   "news": [
-    {
-     "title": "Jensen Huang\u2019s Return Just Added About $500 Billion to Micron, Dell, TSMC and the AI Stocks That Depend on Nvidia",
-     "link": "https://247wallst.com/investing/2026/11/23/jensen-huangs-return-just-added-about-500-billion-to-micron-dell-tsmc-and-the-ai-stocks-that-depend-on-nvidia/?.tsrc=rss",
-     "when": "Mon Nov 23, 1:13pm MT"
-    },
-    {
-     "title": "\u201cSmoke and Mirrors\u201d: Micron\u2019s President Slammed Rival DRAM Designs. We\u2019ll Know Soon if He\u2019s Right",
-     "link": "https://www.tikr.com/blog/smoke-and-mirrors-microns-president-slammed-rival-dram-designs-well-know-soon-if-hes-right?ref=yahoofinance&tlnk=yf-261123-78qhh9qx&.tsrc=rss",
-     "when": "Mon Nov 23, 12:43pm MT"
-    },
-    {
-     "title": "Is Micron Technology Stock a Buy at $700?",
-     "link": "https://www.fool.com/investing/2026/11/23/is-micron-technology-stock-a-buy-at-700/?.tsrc=rss",
-     "when": "Mon Nov 23, 12:12pm MT"
-    }
-   ],
+   "news": [],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -60,7 +44,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 134.03,
+   "price": 133.35,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -76,9 +60,9 @@
    "day_hi": null,
    "news": [
     {
-     "title": "Wall Street's SpaceX sequel: Anthropic gets leveraged ETFs and options, and the original didn't end well",
-     "link": "https://finance.yahoo.com/markets/article/wall-streets-spacex-sequel-anthropic-gets-leveraged-etfs-and-options-and-the-original-didnt-end-well-171144316.html?.tsrc=rss",
-     "when": "Mon Nov 23, 10:11am MT"
+     "title": "3 AI Stocks Billionaire Stanley Druckenmiller Has Been Quietly Buying",
+     "link": "https://www.fool.com/investing/2026/11/23/3-ai-stocks-billionaire-stanley-druckenmiller-has-been-quietly-buying/?.tsrc=rss",
+     "when": "Mon Nov 23, 1:50pm MT"
     },
     {
      "title": "\u201cNo Synergies\u201d in a SpaceX-Tesla Merger? Really? Starlink Just Showed Up in a Cybercab Roof",
@@ -110,7 +94,7 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 388.325,
+   "price": 385.46,
    "chg_pct": null,
    "chg": null,
    "lo52": 297.38,
@@ -126,6 +110,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205006028.html?.tsrc=rss",
+     "when": "Mon Nov 23, 1:50pm MT"
+    },
+    {
      "title": "Why Tesla Stock Stepped on the Gas Today",
      "link": "https://www.fool.com/investing/2026/11/23/why-tesla-stock-stepped-on-the-gas-today/?.tsrc=rss",
      "when": "Mon Nov 23, 12:48pm MT"
@@ -139,11 +128,6 @@
      "title": "Tesla Stocks Surge 13.67% as SpaceX Merger Committees and Cybercab Sales Draw Buyers",
      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-surge-13-67-175307564.html?.tsrc=rss",
      "when": "Mon Nov 23, 10:53am MT"
-    },
-    {
-     "title": "Tesla\u2019s FSD v15 An \u2018Illustration\u2019 Of Head Start In Consumer Autonomy, Says JPMorgan \u2013 TSLA Stock Eyes Best Day In Over 19 Months",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tesla-fsd-v15-an-illustration-of-head-start-in-consumer-autonomy-says-jp-morgan-tsla-stock-eyes-best-day-in-over-19-months/cNbpew3R9jk?.tsrc=rss",
-     "when": "Mon Nov 23, 10:32am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -157,7 +141,7 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 37.41,
+   "price": 37.13,
    "chg_pct": null,
    "chg": null,
    "lo52": 35.2,
@@ -205,7 +189,7 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 17.0,
+   "price": 16.98,
    "chg_pct": null,
    "chg": null,
    "lo52": 15.541,
@@ -252,7 +236,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 9.445,
+   "price": 9.52,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.572,
@@ -299,7 +283,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 7.605,
+   "price": 7.68,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -347,7 +331,7 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.675,
+   "price": 25.8,
    "chg_pct": null,
    "chg": null,
    "lo52": 10.69,
@@ -394,7 +378,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 61197.62,
+   "price": 61279.6,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -410,6 +394,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Sector Update: Financial Stocks Higher Late Afternoon",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205942322.html?.tsrc=rss",
+     "when": "Mon Nov 23, 1:59pm MT"
+    },
+    {
      "title": "North Korea Moves $247 Million of Binance Hack Loot Through Bitcoin Mixers",
      "link": "https://decrypt.co/383844/north-korea-247-million-binance-hack-bitcoin-mixers?.tsrc=rss",
      "when": "Mon Nov 23, 1:36pm MT"
@@ -423,11 +412,6 @@
      "title": "BTCS Sells $43.8 Million of Ether to Pay Down Aave Debts After Market Selloff",
      "link": "https://www.cryptoprowl.com/releases/btcs-sells-438-million-of-ether-to-pay-down-aave-debts-after-market-selloff-8036?.tsrc=rss",
      "when": "Mon Nov 23, 12:57pm MT"
-    },
-    {
-     "title": "Strategy Is Still Down 45% in a Month: Can MSTR Stock Revisit $150 as Bitcoin Holds $60,000?",
-     "link": "https://247wallst.com/investing/2026/11/23/strategy-is-still-down-45-in-a-month-can-mstr-stock-revisit-150-as-bitcoin-holds-60000/?.tsrc=rss",
-     "when": "Mon Nov 23, 12:54pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -490,25 +474,26 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable"
+  "Yahoo quote API: unavailable",
+  "MU news RSS: unavailable"
  ],
  "treasury": {
-  "date": "11/20/2026",
-  "3 Mo": 4.32,
+  "date": "11/23/2026",
+  "3 Mo": 4.37,
   "2 Yr": 4.63,
-  "5 Yr": 4.71,
+  "5 Yr": 4.74,
   "10 Yr": 4.92,
-  "30 Yr": 5.31,
+  "30 Yr": 5.29,
   "prev": {
-   "2 Yr": 4.76,
-   "10 Yr": 5.04,
-   "30 Yr": 5.4
+   "2 Yr": 4.63,
+   "10 Yr": 4.92,
+   "30 Yr": 5.31
   }
  },
  "tips": {
-  "date": "11/20/2026",
-  "10 YR": 2.77,
-  "prev10": 2.88
+  "date": "11/23/2026",
+  "10 YR": 2.79,
+  "prev10": 2.77
  },
  "watches": {
   "mu": {
@@ -643,12 +628,38 @@
    "stale": [
     "km:MU",
     "mkts:MU"
-   ]
+   ],
+   "market": "xyz:MU",
+   "mark": 708.53,
+   "oracle": 708.35,
+   "prev": 618.0,
+   "funding": 6.25e-06,
+   "oi": 212941.252,
+   "oi_usd": 150875265.27956,
+   "vol": 239594340.62247998,
+   "rsi14": 78.99718606442147,
+   "ema20": 672.3812454948675,
+   "ema50": 648.3027019755751,
+   "hi24": 720.67,
+   "lo24": 610.25
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
-   ]
+   ],
+   "market": "xyz:SPCX",
+   "mark": 133.39,
+   "oracle": 133.38,
+   "prev": 131.05,
+   "funding": 6.25e-06,
+   "oi": 900273.5,
+   "oi_usd": 120087482.16499999,
+   "vol": 127557299.30770001,
+   "rsi14": 50.713874255099064,
+   "ema20": 133.6221937434484,
+   "ema50": 132.58689257532333,
+   "hi24": 141.71,
+   "lo24": 130.09
   },
   "TSLA": {
    "stale": [
@@ -656,7 +667,20 @@
     "km:TSLA",
     "cash:TSLA",
     "mkts:TSLA"
-   ]
+   ],
+   "market": "xyz:TSLA",
+   "mark": 386.02,
+   "oracle": 386.02,
+   "prev": 359.24,
+   "funding": 6.25e-06,
+   "oi": 108836.654,
+   "oi_usd": 42013125.17708,
+   "vol": 57324370.12302999,
+   "rsi14": 74.92119957316194,
+   "ema20": 374.960218455322,
+   "ema50": 366.8956436805966,
+   "hi24": 393.54,
+   "lo24": 354.74
   },
   "LMND": {
    "stale": []
@@ -678,9 +702,22 @@
     "flx:BTC",
     "hyna:BTC",
     "cash:BTC"
-   ]
+   ],
+   "market": "BTC",
+   "mark": 61341.0,
+   "oracle": 61358.0,
+   "prev": 60940.0,
+   "funding": 1.25e-05,
+   "oi": 37204.0658,
+   "oi_usd": 2282134600.2377996,
+   "vol": 5110904263.288111,
+   "rsi14": 48.79985078148626,
+   "ema20": 61571.49108567086,
+   "ema50": 61110.81307822193,
+   "hi24": 64575.0,
+   "lo24": 60341.0
   },
-  "_at": 1795466786
+  "_at": 1795468217
  },
  "xdrivers": {
   "generated_mt": "Mon Nov 23, 7:40am MT",
