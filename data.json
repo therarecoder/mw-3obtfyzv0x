@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-24T09:45:44.888239-07:00",
- "generated_mt": "Tue Nov 24 2026, 9:45am MT",
+ "generated_at": "2026-11-24T09:56:57.655188-07:00",
+ "generated_mt": "Tue Nov 24 2026, 9:56am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,7 +16,7 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 627.982,
+   "price": 626.53,
    "chg_pct": null,
    "chg": null,
    "lo52": 216.0,
@@ -44,7 +44,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 125.32,
+   "price": 125.39,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -84,7 +84,7 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 377.31,
+   "price": 377.735,
    "chg_pct": null,
    "chg": null,
    "lo52": 297.38,
@@ -126,7 +126,7 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 36.625,
+   "price": 36.615,
    "chg_pct": null,
    "chg": null,
    "lo52": 35.2,
@@ -174,7 +174,7 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 16.535,
+   "price": 16.562,
    "chg_pct": null,
    "chg": null,
    "lo52": 15.541,
@@ -221,7 +221,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 8.882,
+   "price": 8.905,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.82,
@@ -268,7 +268,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 7.19,
+   "price": 7.21,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -316,7 +316,7 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.925,
+   "price": 25.875,
    "chg_pct": null,
    "chg": null,
    "lo52": 10.69,
@@ -363,7 +363,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 59423.07,
+   "price": 59450.33,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -379,6 +379,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Before the bell: Bitcoin can\u2019t catch a break",
+     "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-cant-catch-a-break-?.tsrc=rss",
+     "when": "Tue Nov 24, 9:47am MT"
+    },
+    {
      "title": "Bitcoin, ethereum gain ground under new CFTC rules",
      "link": "https://finance.yahoo.com/video/bitcoin-ethereum-gain-ground-under-new-cftc-rules-164157249.html?.tsrc=rss",
      "when": "Tue Nov 24, 9:41am MT"
@@ -392,11 +397,6 @@
      "title": "Cross River Bank to offer bitcoin-backed consumer loans via LendingUSA",
      "link": "https://finance.yahoo.com/video/cross-river-bank-to-offer-bitcoin-backed-consumer-loans-via-lendingusa-163825724.html?.tsrc=rss",
      "when": "Tue Nov 24, 9:38am MT"
-    },
-    {
-     "title": "Not Crypto. Not Gold. Not Silver. This Is the Safe-Haven Asset I'd Pile Money Into Right Now",
-     "link": "https://www.fool.com/investing/2026/11/24/not-crypto-not-gold-not-silver-this-is-the-safe-haven-asset-i-d-pile-money-into-right-now/?.tsrc=rss",
-     "when": "Tue Nov 24, 9:16am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -613,54 +613,49 @@
     "km:MU"
    ],
    "market": "xyz:MU",
-   "mark": 627.42,
-   "oracle": 627.27,
-   "prev": 696.81,
-   "funding": 1.97708e-05,
-   "oi": 217667.6820000001,
-   "oi_usd": 136569057.04044005,
-   "vol": 146959547.38741016,
-   "rsi14": 26.470479959182086,
-   "ema20": 669.1285272649314,
-   "ema50": 663.3937511682751,
+   "mark": 626.59,
+   "oracle": 626.44,
+   "prev": 710.39,
+   "funding": 1.79503e-05,
+   "oi": 217862.97,
+   "oi_usd": 136510758.3723,
+   "vol": 146257515.47311023,
+   "rsi14": 26.30793642924057,
+   "ema20": 669.0713844077885,
+   "ema50": 663.3702217565104,
    "hi24": 722.68,
    "lo24": 622.85
   },
   "SPCX": {
-   "stale": [],
+   "stale": [
+    "vntl:SPACEX"
+   ],
    "market": "xyz:SPCX",
-   "mark": 125.39,
-   "oracle": 125.34,
-   "prev": 136.24,
-   "funding": 1.38163e-05,
-   "oi": 978638.9999999999,
-   "oi_usd": 122711544.20999998,
-   "vol": 91360255.59969999,
-   "rsi14": 23.323151235362303,
-   "ema20": 131.31143793446972,
-   "ema50": 132.1105313128628,
+   "mark": 125.45,
+   "oracle": 125.39,
+   "prev": 136.97,
+   "funding": 1.24806e-05,
+   "oi": 979602.3599999996,
+   "oi_usd": 122891116.06199996,
+   "vol": 90137027.22430001,
+   "rsi14": 23.738738572783674,
+   "ema20": 131.31810460113638,
+   "ema50": 132.11327641090202,
    "hi24": 136.99,
    "lo24": 123.58
   },
   "TSLA": {
    "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "cash:TSLA"
+    "km:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 377.38,
-   "oracle": 377.33,
-   "prev": 387.7,
+   "mark": 377.78,
+   "oracle": 377.75,
+   "prev": 390.37,
    "funding": 6.25e-06,
-   "oi": 111672.828,
-   "oi_usd": 42143091.830639996,
-   "vol": 41208663.63086,
-   "rsi14": 45.4293262340548,
-   "ema20": 382.07112284303514,
-   "ema50": 375.95109136140184,
-   "hi24": 391.61,
-   "lo24": 375.66
+   "oi": 111664.936,
+   "oi_usd": 42184779.52208,
+   "vol": 41034078.62397002
   },
   "LMND": {
    "stale": []
@@ -678,26 +673,9 @@
    "stale": []
   },
   "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC",
-    "cash:BTC"
-   ],
-   "market": "BTC",
-   "mark": 59471.0,
-   "oracle": 59503.2,
-   "prev": 62157.0,
-   "funding": -9.6682e-06,
-   "oi": 37627.71524,
-   "oi_usd": 2237757853.0380397,
-   "vol": 3633163144.8848825,
-   "rsi14": 37.21301319153117,
-   "ema20": 60391.701829427635,
-   "ema50": 60677.35015208193,
-   "hi24": 62222.0,
-   "lo24": 59299.0
+   "stale": []
   },
-  "_at": 1795538797
+  "_at": 1795539451
  },
  "xdrivers": {
   "generated_mt": "Tue Nov 24, 7:35am MT",
