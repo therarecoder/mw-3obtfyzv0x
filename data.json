@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-23T16:48:52.198618-07:00",
- "generated_mt": "Mon Nov 23 2026, 4:48pm MT",
+ "generated_at": "2026-11-24T06:43:32.933560-07:00",
+ "generated_mt": "Tue Nov 24 2026, 6:43am MT",
  "market_open": false,
  "watchlist": [
   {
@@ -17,20 +17,43 @@
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
    "price": 707.7,
-   "chg_pct": null,
-   "chg": null,
-   "lo52": 212.36,
+   "chg_pct": 19.0392,
+   "chg": 113.19,
+   "lo52": 216.0,
    "hi52": 1255.0,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 800708231168,
+   "pe": 9.521054,
+   "fpe": 3.4246724,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
-   "news": [],
+   "pre": 660.8955,
+   "pre_pct": -6.6136074,
+   "day_lo": 666.66,
+   "day_hi": 720.69,
+   "next_earnings": "Thu Dec 17, 2026",
+   "as_of": "Mon Nov 23, 2:00pm MT",
+   "news": [
+    {
+     "title": "Small Models Are \u201cVery Bearish for RAM,\u201d Says Emad Mostaque. Micron\u2019s 2029 Estimates Are What\u2019s at Stake",
+     "link": "https://www.tikr.com/blog/small-models-are-very-bearish-for-ram-says-emad-mostaque-microns-2029-estimates-are-whats-at-stake?ref=yahoofinance&tlnk=yf-261124-2wwpqprg&.tsrc=rss",
+     "when": "Tue Nov 24, 5:59am MT"
+    },
+    {
+     "title": "What ProShares Trust (TQQQ) Bought: Apple Leads on Friday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110432486.html?.tsrc=rss",
+     "when": "Tue Nov 24, 4:04am MT"
+    },
+    {
+     "title": "State Street Technology SPDR (XLK) Buys $87.3 Million More Apple on Friday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/state-street-technology-spdr-xlk-110344271.html?.tsrc=rss",
+     "when": "Tue Nov 24, 4:03am MT"
+    },
+    {
+     "title": "What INVESCO QQQ Trust (QQQ) Bought: Apple Leads on Friday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-bought-110317120.html?.tsrc=rss",
+     "when": "Tue Nov 24, 4:03am MT"
+    }
+   ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -45,39 +68,41 @@
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
    "price": 133.35,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 4.35089,
+   "chg": 5.56001,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1811034931200,
+   "pe": 579.78265,
+   "fpe": 48.626534,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 130.8106,
+   "pre_pct": -1.9043219,
+   "day_lo": 133.1,
+   "day_hi": 141.86,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
-     "title": "Elon Musk on his support for Jensen Huang: 'Fair-weather friends are worthless'",
-     "link": "https://finance.yahoo.com/markets/article/musk-on-support-for-jensen-huangs-return-to-nvidia-fair-weather-friends-are-worthless-212613771.html?.tsrc=rss",
-     "when": "Mon Nov 23, 2:26pm MT"
+     "title": "Elon Musk Reportedly Told Staff SpaceX Is Falling Behind in AI",
+     "link": "https://247wallst.com/investing/2026/11/24/elon-musk-reportedly-told-staff-spacex-is-falling-behind-in-ai/?.tsrc=rss",
+     "when": "Tue Nov 24, 5:22am MT"
     },
     {
-     "title": "Dow Jones Futures: Tech Stocks, Nvidia Snap Back On Jensen Huang's Return; Elon Musk-Led SpaceX, Tesla Rally",
-     "link": "https://finance.yahoo.com/m/be493228-4ecf-338d-9017-054d3d6efc36/dow-jones-futures%3A-tech.html?.tsrc=rss",
-     "when": "Mon Nov 23, 4:40pm MT"
+     "title": "Tesla, SpaceX Name Five Directors for Potential $3.5 Trillion Merger",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-name-five-directors-120918069.html?.tsrc=rss",
+     "when": "Tue Nov 24, 5:09am MT"
     },
     {
-     "title": "SpaceX Is \u201cFollowing the Exact Same Pattern That Meta Followed\u201d After Its IPO, per Steve Jurvetson. Time to Buy?",
-     "link": "https://www.tikr.com/blog/spacex-is-following-the-exact-same-pattern-that-meta-followed-after-its-ipo-per-steve-jurvetson-time-to-buy?ref=yahoofinance&tlnk=yf-261123-gjp9pmgx&.tsrc=rss",
-     "when": "Mon Nov 23, 4:27pm MT"
+     "title": "Anthropic Backer Dismisses Musk as \u201ca Glorified Compute Reseller.\u201d Here\u2019s What Reselling Earns SpaceX",
+     "link": "https://www.tikr.com/blog/anthropic-backer-dismisses-musk-as-a-glorified-compute-reseller-heres-what-reselling-earns-spacex?ref=yahoofinance&tlnk=yf-261124-4wp2mjrm&.tsrc=rss",
+     "when": "Tue Nov 24, 5:06am MT"
     },
     {
-     "title": "BlackRock, Marsh are urging caution on redeploying ANT and SpaceX gains",
-     "link": "https://pitchbook.com/news/articles/blackrock-marsh-are-urging-caution-on-redeploying-ant-and-spacex-gains?.tsrc=rss",
-     "when": "Mon Nov 23, 2:58pm MT"
+     "title": "Cathie Wood Just Made $74 Million Bet on This Red-Hot Space Stock",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-made-74-115706467.html?.tsrc=rss",
+     "when": "Tue Nov 24, 4:57am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -95,39 +120,41 @@
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
    "price": 385.46,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 11.4626,
+   "chg": 39.64,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1523630080000,
+   "pe": 423.5824,
+   "fpe": 178.51817,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 380.76,
+   "pre_pct": -1.2193177,
+   "day_lo": 371.99,
+   "day_hi": 393.83,
+   "next_earnings": "Wed Jan 27, 2027 (est.)",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
-     "title": "Dow Jones Futures: Tech Stocks, Nvidia Snap Back On Jensen Huang's Return; Elon Musk-Led SpaceX, Tesla Rally",
-     "link": "https://finance.yahoo.com/m/be493228-4ecf-338d-9017-054d3d6efc36/dow-jones-futures%3A-tech.html?.tsrc=rss",
-     "when": "Mon Nov 23, 4:40pm MT"
+     "title": "What Made Tesla Stock Jump On Monday?",
+     "link": "https://www.trefis.com/stock/tsla/articles/628598/what-made-tesla-stock-jump-on-monday/2026-11-24?.tsrc=rss",
+     "when": "Tue Nov 24, 6:12am MT"
     },
     {
-     "title": "Stock Market Today, Nov. 23: Markets Rebound From Correction on AI Relief Rally",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/11/23/stock-market-today-nov-23-markets-rebound-from-correction-on-ai-relief-rally/?.tsrc=rss",
-     "when": "Mon Nov 23, 3:16pm MT"
+     "title": "Musk Targets Starlink in All Tesla Models \u201cTowards the End of Next Year.\u201d China Is the Catch",
+     "link": "https://www.tikr.com/blog/musk-targets-starlink-in-all-tesla-models-towards-the-end-of-next-year-china-is-the-catch?ref=yahoofinance&tlnk=yf-261124-6mvwx5h6&.tsrc=rss",
+     "when": "Tue Nov 24, 5:20am MT"
     },
     {
-     "title": "Tesla (TSLA) Is Advancing Toward A $3.5 Trillion Merger",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-advancing-toward-3-220707866.html?.tsrc=rss",
-     "when": "Mon Nov 23, 3:07pm MT"
+     "title": "Tesla, SpaceX Name Five Directors for Potential $3.5 Trillion Merger",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-name-five-directors-120918069.html?.tsrc=rss",
+     "when": "Tue Nov 24, 5:09am MT"
     },
     {
-     "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-     "link": "https://finance.yahoo.com/technology/articles/elon-musk-others-rejoice-jensen-214741164.html?.tsrc=rss",
-     "when": "Mon Nov 23, 2:47pm MT"
+     "title": "Tesla Jumped 11% on FSD v15. Wall Street Still Sees $418",
+     "link": "https://www.tikr.com/blog/tesla-jumped-11-on-fsd-v15-wall-street-still-sees-418?ref=yahoofinance&tlnk=yf-261124-55wvcq4q&.tsrc=rss",
+     "when": "Tue Nov 24, 4:55am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -142,19 +169,21 @@
    ],
    "watch": "Price & news",
    "price": 37.15,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 4.76594,
+   "chg": 1.69,
    "lo52": 35.2,
    "hi52": 99.9,
-   "mcap": null,
+   "mcap": 2894773248,
    "pe": null,
-   "fpe": null,
+   "fpe": -42.701153,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 36.7,
+   "pre_pct": -1.1580939,
+   "day_lo": 36.81,
+   "day_hi": 38.67,
+   "next_earnings": "Thu Feb 18, 2027 (est.)",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
      "title": "Where Lemonade Goes After A 53% Drop",
@@ -190,39 +219,41 @@
    ],
    "watch": "Price, yields & news",
    "price": 16.98,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 8.42912,
+   "chg": 1.32,
    "lo52": 15.541,
    "hi52": 52.1,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1679468928,
+   "pe": 27.836063,
+   "fpe": 5.77551,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 16.6582,
+   "pre_pct": -1.8951722,
+   "day_lo": 16.6,
+   "day_hi": 17.2,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
+    {
+     "title": "Upstart Is the Real Loser in Intuit\u2019s Credit Karma Guidance Cut",
+     "link": "https://www.tikr.com/blog/upstart-is-the-real-loser-in-intuits-credit-karma-guidance-cut?ref=yahoofinance&tlnk=yf-261123-v6cccm77&.tsrc=rss",
+     "when": "Mon Nov 23, 5:50pm MT"
+    },
+    {
+     "title": "Upstart Sinks 11% and Block 12% in a Week as the Tech Rout Hits Fintech. Upstart\u2019s CEO Keeps Buying",
+     "link": "https://www.tikr.com/blog/upstart-sinks-11-and-block-12-in-a-week-as-the-tech-rout-hits-fintech-upstarts-ceo-keeps-buying?ref=yahoofinance&tlnk=yf-261124-hm9g3hpq&.tsrc=rss",
+     "when": "Mon Nov 23, 4:34pm MT"
+    },
+    {
+     "title": "Forget JPMorgan: Upstart Has More to Lose From a 10% Card Rate Cap",
+     "link": "https://www.tikr.com/blog/forget-jpmorgan-upstart-has-more-to-lose-from-a-10-card-rate-cap?ref=yahoofinance&tlnk=yf-261123-2gmrm77f&.tsrc=rss",
+     "when": "Mon Nov 23, 4:31pm MT"
+    },
     {
      "title": "Upstart Is 67% Below Its High. Its CEO and Executive Chairman Just Bought $1.8 Million of Stock",
      "link": "https://www.tikr.com/blog/upstart-is-67-below-its-high-its-ceo-and-executive-chairman-just-bought-1-8-million-of-stock?ref=yahoofinance&tlnk=yf-261123-29vcx365&.tsrc=rss",
      "when": "Mon Nov 23, 12:28pm MT"
-    },
-    {
-     "title": "Upstart Is Yesterday's News. Is This Fintech Stock the Better Buy?",
-     "link": "https://www.fool.com/investing/2026/11/22/upstart-is-yesterdays-news-is-this-fintech-stock-the-better-buy/?.tsrc=rss",
-     "when": "Sun Nov 22, 4:24pm MT"
-    },
-    {
-     "title": "3 Growth Stocks To Watch In November 2026",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-watch-november-181102207.html?.tsrc=rss",
-     "when": "Fri Nov 20, 11:11am MT"
-    },
-    {
-     "title": "Exclusive: Upstart CEO sees path to high growth as business transforms",
-     "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-upstart-ceo-sees-path-182412576.html?.tsrc=rss",
-     "when": "Thu Nov 19, 11:24am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/UPST"
@@ -237,19 +268,20 @@
    ],
    "watch": "Price & news",
    "price": 9.51,
-   "chg_pct": null,
-   "chg": null,
-   "lo52": 7.572,
+   "chg_pct": 10.0694,
+   "chg": 0.87,
+   "lo52": 7.82,
    "hi52": 34.926,
-   "mcap": null,
+   "mcap": 493680320,
    "pe": null,
-   "fpe": null,
+   "fpe": -128.51352,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 9.2593,
+   "pre_pct": -2.7384477,
+   "day_lo": 9.21,
+   "day_hi": 10.21,
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
      "title": "Unusual Machines Rallies 7% on Oppenheimer\u2019s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
@@ -284,19 +316,21 @@
    ],
    "watch": "Price & news",
    "price": 7.68,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 19.2547,
+   "chg": 1.24,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": null,
+   "mcap": 485376000,
    "pe": null,
-   "fpe": null,
+   "fpe": 24.774193,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 7.1798,
+   "pre_pct": -6.5130186,
+   "day_lo": 7.2,
+   "day_hi": 7.71,
+   "next_earnings": "Tue Feb 23, 2027 (est.)",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
      "title": "Backblaze Jumps 16% With No Company News Behind Move on Nov. 23",
@@ -332,19 +366,21 @@
    ],
    "watch": "Price & news",
    "price": 25.79,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 4.2863,
+   "chg": 1.06,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 8012592640,
+   "pe": 11.462223,
+   "fpe": 10.111664,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 25.8,
+   "pre_pct": 0.0,
+   "day_lo": 25.17,
+   "day_hi": 26.51,
+   "next_earnings": "Wed Feb 10, 2027",
+   "as_of": "Mon Nov 23, 2:00pm MT",
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -378,40 +414,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 61113.45,
-   "chg_pct": null,
-   "chg": null,
+   "price": 60060.17,
+   "chg_pct": -5.8420258,
+   "chg": -3726.4297,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": null,
+   "mcap": 1208215404544,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 59496.98,
+   "day_hi": 61502.664,
+   "as_of": "Tue Nov 24, 6:43am MT",
    "news": [
     {
-     "title": "Cathie Wood scraps plans for two new crypto ETFs",
-     "link": "https://www.thestreet.com/crypto/markets/cathie-wood-scraps-plans-for-two-new-crypto-etfs?.tsrc=rss",
-     "when": "Mon Nov 23, 4:03pm MT"
+     "title": "Stock Market Today: Tech Futures Sell Off After Big Market Surge; AMD, Anthropic, Nvidia Dive (Live Coverage)",
+     "link": "https://finance.yahoo.com/m/4aa4ff31-269f-346e-80c4-e681510af7ae/stock-market-today%3A-tech.html?.tsrc=rss",
+     "when": "Tue Nov 24, 6:07am MT"
     },
     {
-     "title": "Crypto Market Today, Nov. 23: Bitcoin Sits Out Wall Street's Historic Rally as $1.8 Billion ETF Exodus Weighs on Prices",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/11/23/crypto-market-today-nov-23-bitcoin-sits-out-wall-street-s-historic-rally-as-usd1-8-billion-etf-exodus-weighs-on-prices/?.tsrc=rss",
-     "when": "Mon Nov 23, 3:15pm MT"
+     "title": "Can Bitcoin Regain the $90,000 Price Level by Year End? Galaxy Digital CEO Mike Novogratz Says It's Unlikely.",
+     "link": "https://www.fool.com/investing/2026/11/24/can-bitcoin-regain-the-90000-price-level-by-year-end-galaxy-digital-ceo-mike-novogratz-says-its-unlikely/?.tsrc=rss",
+     "when": "Tue Nov 24, 5:50am MT"
     },
     {
-     "title": "These BTC miner stocks explode on shocking Nvidia news",
-     "link": "https://www.thestreet.com/crypto/markets/these-btc-miner-stocks-explode-on-shocking-nvidia-news?.tsrc=rss",
-     "when": "Mon Nov 23, 3:15pm MT"
+     "title": "$14.7B in \u2018Lost\u2019 Bitcoin Has Moved Since 2018: Report",
+     "link": "https://decrypt.co/383854/14-7b-in-lost-bitcoin-has-moved-since-2018-report?.tsrc=rss",
+     "when": "Tue Nov 24, 5:40am MT"
     },
     {
-     "title": "Is Bitcoin Heading for $50,000?",
-     "link": "https://www.fool.com/investing/2026/11/23/is-bitcoin-heading-for-50-000/?.tsrc=rss",
-     "when": "Mon Nov 23, 2:49pm MT"
+     "title": "XRP Price is Showing a Historical Pattern That Led to a 200% Rally",
+     "link": "https://beincrypto.com/xrp-price-historical-pattern-200-percent-rally-2027/?.tsrc=rss",
+     "when": "Tue Nov 24, 5:35am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -419,63 +456,62 @@
  ],
  "macro": {
   "SMH": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 460.18,
+   "chg_pct": 15.0277,
+   "chg": 60.12,
+   "as_of": "Mon Nov 23, 2:00pm MT"
   },
   "^TNX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.8919997,
+   "chg_pct": -0.5286803,
+   "chg": -0.0260005,
+   "as_of": "Tue Nov 24, 6:28am MT"
   },
   "^TYX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 5.276,
+   "chg_pct": -0.34000096,
+   "chg": -0.017999649,
+   "as_of": "Tue Nov 24, 6:28am MT"
   },
   "^FVX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.6990004,
+   "chg_pct": -0.613353,
+   "chg": -0.028999329,
+   "as_of": "Tue Nov 24, 6:28am MT"
   },
   "^IRX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.168,
+   "chg_pct": 0.5063879,
+   "chg": 0.020999908,
+   "as_of": "Tue Nov 24, 6:28am MT"
   },
   "^VIX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 29.48,
+   "chg_pct": 10.719635,
+   "chg": 2.8599987,
+   "as_of": "Tue Nov 24, 6:28am MT"
   },
   "DX-Y.NYB": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 103.929,
+   "chg_pct": -0.37289461,
+   "chg": -0.38899994,
+   "as_of": "Tue Nov 24, 6:33am MT"
   },
   "^GSPC": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 7237.17,
+   "chg_pct": 4.7288184,
+   "chg": 326.7798,
+   "as_of": "Mon Nov 23, 2:42pm MT"
   },
   "^NDX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 26746.096,
+   "chg_pct": 6.8604245,
+   "chg": 1717.0957,
+   "as_of": "Mon Nov 23, 3:15pm MT"
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "MU news RSS: unavailable"
+  "Hyperliquid snapshot: unavailable"
  ],
  "treasury": {
   "date": "11/23/2026",
@@ -621,97 +657,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "km:MU",
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 700.84,
-   "oracle": 700.51,
-   "prev": 621.08,
-   "funding": 1.18969e-05,
-   "oi": 210153.34,
-   "oi_usd": 147283866.80560002,
-   "vol": 240200124.57138985,
-   "rsi14": 69.13529085255198,
-   "ema20": 678.7630633490872,
-   "ema50": 652.9666586975669,
-   "hi24": 720.67,
-   "lo24": 610.25
-  },
-  "SPCX": {
-   "stale": [
-    "vntl:SPACEX"
-   ],
-   "market": "xyz:SPCX",
-   "mark": 133.67,
-   "oracle": 133.65,
-   "prev": 131.13,
-   "funding": 6.25e-06,
-   "oi": 907352.4600000003,
-   "oi_usd": 121285803.32820003,
-   "vol": 126891135.59399998,
-   "rsi14": 51.5751964921741,
-   "ema20": 133.73496712800912,
-   "ema50": 132.7292789025518,
-   "hi24": 141.71,
-   "lo24": 130.09
-  },
-  "TSLA": {
-   "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "cash:TSLA",
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 384.69,
-   "oracle": 384.84,
-   "prev": 359.09,
-   "funding": 2.0965e-06,
-   "oi": 109294.822,
-   "oi_usd": 42044625.07518,
-   "vol": 54702384.556930125,
-   "rsi14": 71.29034735958871,
-   "ema20": 376.8485264061221,
-   "ema50": 368.340695712271,
-   "hi24": 393.54,
-   "lo24": 354.74
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC",
-    "cash:BTC"
-   ],
-   "market": "BTC",
-   "mark": 61162.0,
-   "oracle": 61191.0,
-   "prev": 61274.0,
-   "funding": 1.25e-05,
-   "oi": 37173.67524,
-   "oi_usd": 2273616325.0288796,
-   "vol": 4886752826.385582
-  },
-  "_at": 1795477766
  },
  "xdrivers": {
   "generated_mt": "Mon Nov 23, 3:05pm MT",
