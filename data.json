@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-24T14:01:53.188283-07:00",
- "generated_mt": "Tue Nov 24 2026, 2:01pm MT",
- "market_open": true,
+ "generated_at": "2026-11-24T14:25:43.498689-07:00",
+ "generated_mt": "Tue Nov 24 2026, 2:25pm MT",
+ "market_open": false,
  "watchlist": [
   {
    "symbol": "MU",
@@ -30,7 +30,23 @@
    "pre_pct": null,
    "day_lo": null,
    "day_hi": null,
-   "news": [],
+   "news": [
+    {
+     "title": "Why MaxLinear (MXL) Stock Is Plunging Today: Chip Stocks Sell Off",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-maxlinear-mxl-stock-plunging-210142402.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:01pm MT"
+    },
+    {
+     "title": "Micron vs. Sandisk: Which AI Memory Stock Is the Better Buy?",
+     "link": "https://www.fool.com/investing/2026/11/24/micron-vs-sandisk-which-ai-memory-stock-is-the-better-buy/?.tsrc=rss",
+     "when": "Tue Nov 24, 1:25pm MT"
+    },
+    {
+     "title": "Rambus (RMBS) Stock Is Down 11.4% Today: Chip Sector AI Selloff",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rambus-rmbs-stock-down-11-210135197.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:01pm MT"
+    }
+   ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -44,7 +60,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 125.87,
+   "price": 125.81,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -60,6 +76,16 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger",
+     "link": "https://finance.yahoo.com/m/d4400d8c-dfaf-3382-a360-877e01e80aec/tesla%2C-spacex-reportedly-pick.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:05pm MT"
+    },
+    {
+     "title": "Tesla and SpaceX Just Assembled Deal Teams for a $3.2 Trillion Merger. Here's What Investors Need to Know.",
+     "link": "https://www.fool.com/investing/2026/11/24/tesla-and-spacex-just-assembled-deal-teams-for-a-usd3-2-trillion-merger-here-s-what-investors-need-to-know/?.tsrc=rss",
+     "when": "Tue Nov 24, 1:59pm MT"
+    },
+    {
      "title": "3 Non-AI Stocks to Buy for Long-Term Dividends and Stability",
      "link": "https://www.fool.com/investing/2026/11/24/3-non-ai-stocks-to-buy-for-long-term-dividends-and-stability/?.tsrc=rss",
      "when": "Tue Nov 24, 1:12pm MT"
@@ -68,16 +94,6 @@
      "title": "Tesla and SpaceX Name Five Directors for a Potential $3.5 Trillion Merger. Tesla Holders Still Get a Vote",
      "link": "https://www.tikr.com/blog/tesla-and-spacex-name-five-directors-for-a-potential-3-5-trillion-merger-tesla-holders-still-get-a-vote?ref=yahoofinance&tlnk=yf-261124-rc5pgxq2&.tsrc=rss",
      "when": "Tue Nov 24, 1:05pm MT"
-    },
-    {
-     "title": "Anduril\u2019s Palmer Luckey: Elon Shouldn\u2019t \u201cSacrifice the Existence of the Entire Starlink Network.\u201d Here\u2019s What\u2019s at Stake for SpaceX",
-     "link": "https://www.tikr.com/blog/andurils-palmer-luckey-elon-shouldnt-sacrifice-the-existence-of-the-entire-starlink-network-heres-whats-at-stake-for-spacex?ref=yahoofinance&tlnk=yf-261124-2hmq638p&.tsrc=rss",
-     "when": "Tue Nov 24, 1:05pm MT"
-    },
-    {
-     "title": "If SpaceX and Tesla Merge, History Says One Group of Shareholders Usually Wins. Here\u2019s Which Side to Be On.",
-     "link": "https://www.fool.com/investing/2026/11/24/if-spacex-and-tesla-merge-history-says-one-group-of-shareholders-usually-wins-here-s-which-side-to-be-on/?.tsrc=rss",
-     "when": "Tue Nov 24, 12:19pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -110,6 +126,16 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger",
+     "link": "https://finance.yahoo.com/m/d4400d8c-dfaf-3382-a360-877e01e80aec/tesla%2C-spacex-reportedly-pick.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:05pm MT"
+    },
+    {
+     "title": "Tesla Robotaxi Rival Starts Road Tests Without A Safety Monitor",
+     "link": "https://finance.yahoo.com/m/2fafeed7-c259-3087-9fa8-cf86f4a1ebd4/tesla-robotaxi-rival-starts.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:02pm MT"
+    },
+    {
      "title": "Tesla's Vertical Integration Makes it Uniquely Positioned in US Robotaxi Market, UBS Says",
      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-vertical-integration-makes-200751408.html?.tsrc=rss",
      "when": "Tue Nov 24, 1:07pm MT"
@@ -118,16 +144,6 @@
      "title": "Tesla and SpaceX Name Five Directors for a Potential $3.5 Trillion Merger. Tesla Holders Still Get a Vote",
      "link": "https://www.tikr.com/blog/tesla-and-spacex-name-five-directors-for-a-potential-3-5-trillion-merger-tesla-holders-still-get-a-vote?ref=yahoofinance&tlnk=yf-261124-rc5pgxq2&.tsrc=rss",
      "when": "Tue Nov 24, 1:05pm MT"
-    },
-    {
-     "title": "If SpaceX and Tesla Merge, History Says One Group of Shareholders Usually Wins. Here\u2019s Which Side to Be On.",
-     "link": "https://www.fool.com/investing/2026/11/24/if-spacex-and-tesla-merge-history-says-one-group-of-shareholders-usually-wins-here-s-which-side-to-be-on/?.tsrc=rss",
-     "when": "Tue Nov 24, 12:19pm MT"
-    },
-    {
-     "title": "Tesla robotaxi business valued at $80B in updated UBS model",
-     "link": "https://www.proactiveinvestors.com/companies/news/1102375/tesla-robotaxi-business-valued-at-80b-in-updated-ubs-model-1102375.html?.tsrc=rss",
-     "when": "Tue Nov 24, 12:10pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -141,7 +157,7 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 35.95,
+   "price": 35.93,
    "chg_pct": null,
    "chg": null,
    "lo52": 35.2,
@@ -236,7 +252,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 8.8,
+   "price": 8.86,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.82,
@@ -283,7 +299,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 7.225,
+   "price": 7.24,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -378,7 +394,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 59629.81,
+   "price": 59800.55,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -394,6 +410,16 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Sector Update: Financial Stocks Higher Late Afternoon",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-210207365.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:02pm MT"
+    },
+    {
+     "title": "Chaince Digital (CD) Stock Is Up 33.8% Today Without Company News",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/chaince-digital-cd-stock-33-210044243.html?.tsrc=rss",
+     "when": "Tue Nov 24, 2:00pm MT"
+    },
+    {
      "title": "Is Circle One of the Best Bitcoin and Blockchain Stocks to Buy As Per Wall Street Analysts?",
      "link": "https://finance.yahoo.com/markets/crypto/articles/circle-one-best-bitcoin-blockchain-204521190.html?.tsrc=rss",
      "when": "Tue Nov 24, 1:45pm MT"
@@ -402,16 +428,6 @@
      "title": "Securitize\u2019s Average Tokenized Assets Grew 39%. Can It Close the Profit Gap?",
      "link": "https://finance.yahoo.com/markets/crypto/articles/securitize-average-tokenized-assets-grew-204405054.html?.tsrc=rss",
      "when": "Tue Nov 24, 1:44pm MT"
-    },
-    {
-     "title": "Bullish Looks to Equiniti for Its Next Move Into Tokenized Securities",
-     "link": "https://finance.yahoo.com/markets/crypto/articles/bullish-looks-equiniti-next-move-204245446.html?.tsrc=rss",
-     "when": "Tue Nov 24, 1:42pm MT"
-    },
-    {
-     "title": "Gemini\u2019s Card Revenue Rose 82%. Can It Offset the Trading Slump?",
-     "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-card-revenue-rose-82-204103047.html?.tsrc=rss",
-     "when": "Tue Nov 24, 1:41pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -474,8 +490,7 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "MU news RSS: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "11/24/2026",
@@ -629,16 +644,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 629.39,
-   "oracle": 629.17,
-   "prev": 707.71,
-   "funding": 1.1393e-05,
-   "oi": 216513.2440000001,
-   "oi_usd": 136271270.64116004,
-   "vol": 138021975.00452998,
-   "rsi14": 32.92554457483011,
-   "ema20": 653.7287385705744,
-   "ema50": 657.1934091899576,
+   "mark": 627.78,
+   "oracle": 627.48,
+   "prev": 708.26,
+   "funding": 1.4604e-05,
+   "oi": 217094.45,
+   "oi_usd": 136287553.821,
+   "vol": 136254207.41985005,
+   "rsi14": 32.06722688912457,
+   "ema20": 653.5173099991458,
+   "ema50": 657.1063503664282,
    "hi24": 722.68,
    "lo24": 622.85
   },
@@ -647,16 +662,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 126.28,
-   "oracle": 126.25,
-   "prev": 133.32,
-   "funding": 3.44299e-05,
-   "oi": 950584.2200000004,
-   "oi_usd": 120039775.30160005,
-   "vol": 111405398.0384999,
-   "rsi14": 32.12600247088356,
-   "ema20": 129.36449243624702,
-   "ema50": 131.06989414996758,
+   "mark": 126.42,
+   "oracle": 126.35,
+   "prev": 133.66,
+   "funding": 1.65582e-05,
+   "oi": 951727.26,
+   "oi_usd": 120317360.20920001,
+   "vol": 111389927.91380002,
+   "rsi14": 32.88832744999122,
+   "ema20": 129.37687338862798,
+   "ema50": 131.07499218918326,
    "hi24": 135.28,
    "lo24": 123.58
   },
@@ -664,19 +679,20 @@
    "stale": [
     "flx:TSLA",
     "km:TSLA",
+    "cash:TSLA",
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 384.01,
-   "oracle": 384.04,
-   "prev": 385.37,
+   "mark": 384.03,
+   "oracle": 384.05,
+   "prev": 385.82,
    "funding": 6.25e-06,
-   "oi": 105496.222,
-   "oi_usd": 40511604.210219994,
-   "vol": 42703662.85797,
-   "rsi14": 53.271321176555404,
-   "ema20": 382.6708115939233,
-   "ema50": 377.3067223807994,
+   "oi": 105171.064,
+   "oi_usd": 40388843.70792,
+   "vol": 41852780.98682001,
+   "rsi14": 53.17735336427981,
+   "ema20": 382.66414492725664,
+   "ema50": 377.3039772827602,
    "hi24": 390.65,
    "lo24": 375.66
   },
@@ -698,23 +714,24 @@
   "BTC-USD": {
    "stale": [
     "flx:BTC",
-    "hyna:BTC"
+    "hyna:BTC",
+    "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 59678.0,
-   "oracle": 59715.5,
-   "prev": 61193.0,
-   "funding": -1.17369e-05,
-   "oi": 36369.22638,
-   "oi_usd": 2170442691.90564,
-   "vol": 3228343358.2452674,
-   "rsi14": 42.14628490351669,
-   "ema20": 60145.89794803488,
-   "ema50": 60504.213829377324,
+   "mark": 59850.0,
+   "oracle": 59887.0,
+   "prev": 61412.0,
+   "funding": -9.7208e-06,
+   "oi": 35764.5058,
+   "oi_usd": 2140505672.1299999,
+   "vol": 3219347786.3714604,
+   "rsi14": 44.0944187623236,
+   "ema20": 60161.42175755869,
+   "ema50": 60510.605986240065,
    "hi24": 61650.0,
    "lo24": 59230.0
   },
-  "_at": 1795554147
+  "_at": 1795555562
  },
  "xdrivers": {
   "generated_mt": "Tue Nov 24, 7:35am MT",
