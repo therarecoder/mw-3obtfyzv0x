@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-25T09:27:28.888976-07:00",
- "generated_mt": "Wed Nov 25 2026, 9:27am MT",
+ "generated_at": "2026-11-25T09:41:46.556876-07:00",
+ "generated_mt": "Wed Nov 25 2026, 9:41am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,7 +16,7 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 557.315,
+   "price": 551.4,
    "chg_pct": null,
    "chg": null,
    "lo52": 221.69,
@@ -65,7 +65,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 117.3,
+   "price": 117.205,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -86,6 +86,11 @@
      "when": "Wed Nov 25, 8:41am MT"
     },
     {
+     "title": "Why SpaceX Stock Keeps Going Down",
+     "link": "https://www.fool.com/investing/2026/11/25/why-spacex-stock-keeps-going-down/?.tsrc=rss",
+     "when": "Wed Nov 25, 9:23am MT"
+    },
+    {
      "title": "Goldman Sachs Group (GS) Could Be 29% Undervalued As SpaceX AI Financing Lifts Its Story",
      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-group-gs-could-161059299.html?.tsrc=rss",
      "when": "Wed Nov 25, 9:10am MT"
@@ -94,11 +99,6 @@
      "title": "I\u2019m Buying SpaceX Because There\u2019s a Reasonable Case for $200 by January",
      "link": "https://247wallst.com/investing/2026/11/25/im-buying-spacex-because-theres-a-reasonable-case-for-200-by-january/?.tsrc=rss",
      "when": "Wed Nov 25, 8:45am MT"
-    },
-    {
-     "title": "SpaceX Drops $738 Million of Federal Subsidies to Give Dishes \u201cat No Cost to New Subscribers\u201d",
-     "link": "https://www.tikr.com/blog/spacex-drops-738-million-of-federal-subsidies-to-give-dishes-at-no-cost-to-new-subscribers?ref=yahoofinance&tlnk=yf-261125-6h9pw8gj&.tsrc=rss",
-     "when": "Wed Nov 25, 8:42am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -115,7 +115,7 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 364.77,
+   "price": 363.0,
    "chg_pct": null,
    "chg": null,
    "lo52": 297.38,
@@ -136,14 +136,14 @@
      "when": "Wed Nov 25, 8:41am MT"
     },
     {
+     "title": "Tesla Sinks 5%, Sandisk Down 13% as AI Selloff Deepens and EU Stalls FSD Approval",
+     "link": "https://www.tikr.com/blog/tesla-sinks-5-sandisk-down-13-as-ai-selloff-deepens-and-eu-stalls-fsd-approval?ref=yahoofinance&tlnk=yf-261125-3jjqvxp5&.tsrc=rss",
+     "when": "Wed Nov 25, 9:31am MT"
+    },
+    {
      "title": "Tesla Slides 6% as EU Delays Vote on Its Self-Driving Software; Rivian and Lucid Drop 4%",
      "link": "https://247wallst.com/investing/2026/11/25/tesla-slides-6-as-eu-delays-vote-on-its-self-driving-software-rivian-and-lucid-drop-4/?.tsrc=rss",
      "when": "Wed Nov 25, 8:54am MT"
-    },
-    {
-     "title": "SpaceX Slides 5% as Gary Black Warns a Tesla Bid Could Push It Below $100; Rocket Lab and AST SpaceMobile Drop 4%",
-     "link": "https://247wallst.com/investing/2026/11/25/spacex-slides-5-as-gary-black-warns-a-tesla-bid-could-push-it-below-100-rocket-lab-and-ast-spacemobile-drop-4/?.tsrc=rss",
-     "when": "Wed Nov 25, 7:17am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -157,7 +157,7 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 36.535,
+   "price": 36.18,
    "chg_pct": null,
    "chg": null,
    "lo52": 33.88,
@@ -205,7 +205,7 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 16.325,
+   "price": 16.215,
    "chg_pct": null,
    "chg": null,
    "lo52": 15.541,
@@ -252,7 +252,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 8.245,
+   "price": 8.19,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.94,
@@ -299,7 +299,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 6.485,
+   "price": 6.42,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -315,6 +315,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Backblaze (BLZE) Stock Is Down 10.5% Today in AI-Driven Tech Selloff",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/backblaze-blze-stock-down-10-163021577.html?.tsrc=rss",
+     "when": "Wed Nov 25, 9:30am MT"
+    },
+    {
      "title": "Backblaze Jumps 16% With No Company News Behind Move on Nov. 23",
      "link": "https://finance.yahoo.com/markets/stocks/articles/backblaze-jumps-16-no-company-170334683.html?.tsrc=rss",
      "when": "Mon Nov 23, 10:03am MT"
@@ -328,11 +333,6 @@
      "title": "Is the Options Market Predicting a Spike in Backblaze Stock?",
      "link": "https://finance.yahoo.com/markets/options/articles/options-market-predicting-spike-backblaze-115100510.html?.tsrc=rss",
      "when": "Mon Nov 16, 4:51am MT"
-    },
-    {
-     "title": "BLZE- A Cloud Storage Play to Scoop Up on the Cheap",
-     "link": "https://finance.yahoo.com/technology/articles/blze-cloud-storage-play-scoop-050100509.html?.tsrc=rss",
-     "when": "Sun Nov 15, 10:01pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BLZE"
@@ -347,7 +347,7 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.98,
+   "price": 25.815,
    "chg_pct": null,
    "chg": null,
    "lo52": 10.69,
@@ -394,7 +394,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 58697.67,
+   "price": 58215.68,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -410,24 +410,24 @@
    "day_hi": null,
    "news": [
     {
-     "title": "Fidelity adds DeFi staples to its crypto trading platform",
-     "link": "https://finance.yahoo.com/video/fidelity-adds-defi-staples-crypto-160000496.html?.tsrc=rss",
-     "when": "Wed Nov 25, 9:00am MT"
+     "title": "Prediction: IREN\u2019s Microsoft Deal Could Be Just the Beginning of Its Next Growth Phase",
+     "link": "https://247wallst.com/investing/2026/11/25/prediction-irens-microsoft-deal-could-be-just-the-beginning-of-its-next-growth-phase-massive-upside-ahead/?.tsrc=rss",
+     "when": "Wed Nov 25, 9:33am MT"
     },
     {
-     "title": "Bitcoin Price Faces Alarming $58,000 Test as Selling Mounts",
-     "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-faces-alarming-58-155703029.html?.tsrc=rss",
-     "when": "Wed Nov 25, 8:57am MT"
+     "title": "Bitcoin wallet COLDCARD patches code after August hack",
+     "link": "https://finance.yahoo.com/video/bitcoin-wallet-coldcard-patches-code-163000292.html?.tsrc=rss",
+     "when": "Wed Nov 25, 9:30am MT"
     },
     {
-     "title": "Bitcoin slides below $59,000, on pace for its worst month since June 2022",
-     "link": "https://finance.yahoo.com/markets/article/bitcoin-sinks-in-brutal-november-sell-off-as-broader-market-slides-143727717.html?.tsrc=rss",
-     "when": "Wed Nov 25, 7:37am MT"
+     "title": "Tether Gold Under Pressure: Bitcoin and Gold Losses Erase 70% of USDT\u2019s Cushion",
+     "link": "https://www.coinspeaker.com/tether-gold-under-pressure-bitcoin-and-gold-losses-erase-70-of-usdts-cushion/?.tsrc=rss",
+     "when": "Wed Nov 25, 9:24am MT"
     },
     {
-     "title": "Arthur Hayes Predicts AI Crash Will Trigger Bailout and Bitcoin Boom, but Not Yet",
-     "link": "https://www.cryptoprowl.com/releases/arthur-hayes-predicts-ai-crash-will-trigger-bailout-and-bitcoin-boom-but-not-yet-8071?.tsrc=rss",
-     "when": "Wed Nov 25, 8:16am MT"
+     "title": "Before the bell: Bitcoin's Thanksgiving comes with a tariff bill",
+     "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoins-thanksgiving-comes-with-a-tariff-bill-?.tsrc=rss",
+     "when": "Wed Nov 25, 9:24am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -490,8 +490,7 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "Hyperliquid snapshot: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "11/24/2026",
@@ -637,6 +636,102 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
+ },
+ "hl": {
+  "MU": {
+   "stale": [
+    "km:MU",
+    "mkts:MU"
+   ],
+   "market": "xyz:MU",
+   "mark": 551.76,
+   "oracle": 551.41,
+   "prev": 628.92,
+   "funding": 2.14864e-05,
+   "oi": 259269.342,
+   "oi_usd": 143054452.14192,
+   "vol": 172437225.26410004,
+   "rsi14": 21.15058996980055,
+   "ema20": 597.9153649189861,
+   "ema50": 623.3334549627292,
+   "hi24": 638.67,
+   "lo24": 551.46
+  },
+  "SPCX": {
+   "stale": [
+    "vntl:SPACEX"
+   ],
+   "market": "xyz:SPCX",
+   "mark": 117.24,
+   "oracle": 117.24,
+   "prev": 125.54,
+   "funding": 6.25e-06,
+   "oi": 992833.9600000003,
+   "oi_usd": 116399853.47040004,
+   "vol": 235178431.16039997,
+   "rsi14": 24.46733338146457,
+   "ema20": 122.32481585047549,
+   "ema50": 126.18617347536545,
+   "hi24": 127.75,
+   "lo24": 114.07
+  },
+  "TSLA": {
+   "stale": [
+    "flx:TSLA",
+    "km:TSLA",
+    "cash:TSLA",
+    "mkts:TSLA"
+   ],
+   "market": "xyz:TSLA",
+   "mark": 363.11,
+   "oracle": 363.02,
+   "prev": 377.93,
+   "funding": 6.25e-06,
+   "oi": 105496.288,
+   "oi_usd": 38306757.135680005,
+   "vol": 39215505.24123002,
+   "rsi14": 25.226556175067643,
+   "ema20": 374.3721894986027,
+   "ema50": 375.96677627964783,
+   "hi24": 386.49,
+   "lo24": 357.81
+  },
+  "LMND": {
+   "stale": []
+  },
+  "UPST": {
+   "stale": []
+  },
+  "UMAC": {
+   "stale": []
+  },
+  "BLZE": {
+   "stale": []
+  },
+  "OSCR": {
+   "stale": []
+  },
+  "BTC-USD": {
+   "stale": [
+    "flx:BTC",
+    "hyna:BTC",
+    "cash:BTC"
+   ],
+   "market": "BTC",
+   "mark": 58272.0,
+   "oracle": 58290.0,
+   "prev": 59539.0,
+   "funding": 1.25e-05,
+   "oi": 34805.74858,
+   "oi_usd": 2028200581.2537599,
+   "vol": 3767302001.9726505,
+   "rsi14": 36.45848028946955,
+   "ema20": 58956.1258128314,
+   "ema50": 59632.76287234016,
+   "hi24": 60250.0,
+   "lo24": 57257.0
+  },
+  "_at": 1795624926
  },
  "xdrivers": {
   "generated_mt": "Wed Nov 25, 7:35am MT",
