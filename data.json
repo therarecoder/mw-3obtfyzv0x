@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-24T22:01:18.884359-07:00",
- "generated_mt": "Tue Nov 24 2026, 10:01pm MT",
+ "generated_at": "2026-11-25T04:37:35.549990-07:00",
+ "generated_mt": "Wed Nov 25 2026, 4:37am MT",
  "market_open": false,
  "watchlist": [
   {
@@ -17,19 +17,21 @@
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
    "price": 629.79,
-   "chg_pct": null,
-   "chg": null,
-   "lo52": 216.0,
+   "chg_pct": -11.0089,
+   "chg": -77.91,
+   "lo52": 221.69,
    "hi52": 1255.0,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 712559034368,
+   "pe": 8.472891,
+   "fpe": 3.0723004,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 591.28,
+   "pre_pct": -6.1568823,
+   "day_lo": 622.22,
+   "day_hi": 672.07,
+   "next_earnings": "Thu Dec 17, 2026",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Anthropic falls below IPO price as Nvidia gives back gains",
@@ -37,19 +39,19 @@
      "when": "Tue Nov 24, 2:45pm MT"
     },
     {
-     "title": "South Korea's chipmakers rally on Huang's return",
-     "link": "http://www.intellinews.com/south-korea-s-chipmakers-rally-on-huang-s-return-488025/?.tsrc=rss",
-     "when": "Tue Nov 24, 8:21pm MT"
+     "title": "Micron CEO gets a big pay bump and an even bigger security bill",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-ceo-gets-big-pay-111540020.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:15am MT"
     },
     {
-     "title": "3 AI Investment Stocks We\u2019re Buying Today And Why We\u2019re Selling On Micron",
-     "link": "https://247wallst.com/videos/3-ai-investment-stocks-were-buying-today-and-why-were-selling-on-micron/?.tsrc=rss",
-     "when": "Tue Nov 24, 4:19pm MT"
+     "title": "Proshares Trust (TQQQ) Sells Apple and Nvidia on Nov. 23",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-sells-apple-110547396.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:05am MT"
     },
     {
-     "title": "Nvidia, Anthropic, Micron, HPE, Analog Devices, Insmed, Dollar Tree, and More Stocks That Explain Today\u2019s Market",
-     "link": "https://finance.yahoo.com/m/f7fa0ed2-2c68-3b80-9261-c35639090d03/nvidia%2C-anthropic%2C-micron%2C.html?.tsrc=rss",
-     "when": "Tue Nov 24, 2:33pm MT"
+     "title": "INVESCO QQQ Trust (QQQ) Sells Apple and NVIDIA on Nov. 23",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-sells-110412143.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:04am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -66,39 +68,41 @@
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
    "price": 125.81,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -5.6543,
+   "chg": -7.54001,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1708633620480,
+   "pe": 547.0,
+   "fpe": 45.877045,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 122.95,
+   "pre_pct": -2.2732697,
+   "day_lo": 123.53,
+   "day_hi": 132.5,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
-     "title": "Anthropic vs. SpaceX: Here's the Better IPO Stock to Buy With $1,000 Right Now",
-     "link": "https://www.fool.com/investing/2026/11/24/anthropic-vs-spacex-here-s-the-better-ipo-stock-to-buy-with-usd1-000-right-now/?.tsrc=rss",
-     "when": "Tue Nov 24, 9:35pm MT"
+     "title": "Where Will SpaceX Stock Be in 5 Years?",
+     "link": "https://www.fool.com/investing/2026/11/25/where-will-spacex-stock-be-in-5-years/?.tsrc=rss",
+     "when": "Wed Nov 25, 4:26am MT"
     },
     {
-     "title": "Tesla's $3.5 trillion merger talks have a surprising catch",
-     "link": "https://www.thestreet.com/investing/teslas-3-5-trillion-merger-talks-have-a-surprising-catch?.tsrc=rss",
-     "when": "Tue Nov 24, 8:33pm MT"
+     "title": "Tesla and SpaceX $3.5 Trillion Merger Talks Take a Major Step Forward",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-3-5-trillion-111122235.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:11am MT"
     },
     {
-     "title": "World's Best Space Company SpaceX Will Soon Be 40% Better",
-     "link": "https://www.fool.com/investing/2026/11/24/world-best-space-company-spacex-soon-40-better/?.tsrc=rss",
-     "when": "Tue Nov 24, 8:20pm MT"
+     "title": "Musk: Starlink Has a \u201cGood Chance\u201d of Carrying \u201cAbout Half of Global Traffic\u201d",
+     "link": "https://www.tikr.com/blog/musk-starlink-has-a-good-chance-of-carrying-about-half-of-global-traffic?ref=yahoofinance&tlnk=yf-261125-27pjcxp8&.tsrc=rss",
+     "when": "Wed Nov 25, 4:09am MT"
     },
     {
-     "title": "Jensen Huang's Return Could Make a Tesla/SpaceX Merger More Likely",
-     "link": "https://www.fool.com/investing/2026/11/24/jensen-huang-s-return-could-make-a-tesla-spacex-merger-more-likely/?.tsrc=rss",
-     "when": "Tue Nov 24, 7:50pm MT"
+     "title": "ARK Autonomous Technology & Robotics ETF (ARKQ) Sells Tesla and SpaceX on Monday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110358357.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:03am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -116,39 +120,41 @@
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
    "price": 384.68,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -0.202355,
+   "chg": -0.779999,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1520546873344,
+   "pe": 422.72525,
+   "fpe": 178.15692,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 373.31,
+   "pre_pct": -2.9557023,
+   "day_lo": 375.5,
+   "day_hi": 390.09,
+   "next_earnings": "Wed Jan 27, 2027 (est.)",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
-     "title": "Tesla's $3.5 trillion merger talks have a surprising catch",
-     "link": "https://www.thestreet.com/investing/teslas-3-5-trillion-merger-talks-have-a-surprising-catch?.tsrc=rss",
-     "when": "Tue Nov 24, 8:33pm MT"
+     "title": "Tesla and SpaceX $3.5 Trillion Merger Talks Take a Major Step Forward",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-3-5-trillion-111122235.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:11am MT"
     },
     {
-     "title": "Jensen Huang's Return Could Make a Tesla/SpaceX Merger More Likely",
-     "link": "https://www.fool.com/investing/2026/11/24/jensen-huang-s-return-could-make-a-tesla-spacex-merger-more-likely/?.tsrc=rss",
-     "when": "Tue Nov 24, 7:50pm MT"
+     "title": "Franklin Systematic Style Premia (FLSP) Sells $8.1 Million of Costco on Monday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/franklin-systematic-style-premia-flsp-110453628.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:04am MT"
     },
     {
-     "title": "TSLA Stock Slips Overnight: Dell And HP See No Quick Relief From The AI-Driven Chip Crunch Behind Tesla\u2019s 25% Memory Cut",
-     "link": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-dell-hp-no-quick-relief-ai-chip-crunch-tesla-memory-cut/cNbuC6fR9ld?.tsrc=rss",
-     "when": "Tue Nov 24, 7:26pm MT"
+     "title": "ARK Autonomous Technology & Robotics ETF (ARKQ) Sells Tesla and SpaceX on Monday",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110358357.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:03am MT"
     },
     {
-     "title": "Thinking of Buying SpaceX Stock? Gary Black Says Wait for a Potential Tesla Merger to Send It Below $100",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/thinking-buying-spacex-stock-gary-013135652.html?.tsrc=rss",
-     "when": "Tue Nov 24, 6:31pm MT"
+     "title": "ETFs Are Net Sellers of Tesla (TSLA) on Nov. 23",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-net-sellers-tesla-tsla-110217480.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:02am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -163,19 +169,21 @@
    ],
    "watch": "Price & news",
    "price": 35.93,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -3.28399,
+   "chg": -1.22,
    "lo52": 35.2,
    "hi52": 99.9,
-   "mcap": null,
+   "mcap": 2799709440,
    "pe": null,
-   "fpe": null,
+   "fpe": -41.29885,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 35.0,
+   "pre_pct": -2.6425612,
+   "day_lo": 35.53,
+   "day_hi": 37.96,
+   "next_earnings": "Thu Feb 18, 2027 (est.)",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Where Lemonade Goes After A 53% Drop",
@@ -211,19 +219,21 @@
    ],
    "watch": "Price, yields & news",
    "price": 16.77,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -1.23674,
+   "chg": -0.209999,
    "lo52": 15.541,
    "hi52": 52.1,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 1658698240,
+   "pe": 27.491804,
+   "fpe": 5.7040815,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 16.37,
+   "pre_pct": -2.3852093,
+   "day_lo": 16.42,
+   "day_hi": 17.3,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Upstart\u2019s CEO Keeps Buying the Stock, and Now Its Co-Founder Is Too",
@@ -258,19 +268,20 @@
    ],
    "watch": "Price & news",
    "price": 8.86,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -6.83492,
+   "chg": -0.650001,
    "lo52": 7.82,
    "hi52": 34.926,
-   "mcap": null,
+   "mcap": 459937664,
    "pe": null,
-   "fpe": null,
+   "fpe": -119.72972,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 8.55,
+   "pre_pct": -2.9511943,
+   "day_lo": 8.64,
+   "day_hi": 9.485,
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Unusual Machines Is Down 47% in a Month. Can UMAC Stock Hit Oppenheimer\u2019s $30 Target by 2030?",
@@ -305,19 +316,21 @@
    ],
    "watch": "Price & news",
    "price": 7.24,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -5.72917,
+   "chg": -0.44,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": null,
+   "mcap": 457568000,
    "pe": null,
-   "fpe": null,
+   "fpe": 23.354837,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 7.0592,
+   "day_hi": 7.56,
+   "next_earnings": "Tue Feb 23, 2027 (est.)",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Backblaze Jumps 16% With No Company News Behind Move on Nov. 23",
@@ -353,19 +366,21 @@
    ],
    "watch": "Price & news",
    "price": 26.06,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 1.04691,
+   "chg": 0.269999,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
+   "mcap": 8096477184,
+   "pe": 11.582222,
+   "fpe": 10.217525,
    "post": null,
    "post_pct": null,
-   "pre": null,
-   "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "pre": 25.5,
+   "pre_pct": -2.1488853,
+   "day_lo": 25.39,
+   "day_hi": 26.58,
+   "next_earnings": "Wed Feb 10, 2027",
+   "as_of": "Tue Nov 24, 2:00pm MT",
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -399,40 +414,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 59161.83,
-   "chg_pct": null,
-   "chg": null,
+   "price": 58438.72,
+   "chg_pct": -3.162488,
+   "chg": -1908.4727,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": null,
+   "mcap": 1176086118400,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 58461.78,
+   "day_hi": 59745.652,
+   "as_of": "Wed Nov 25, 4:37am MT",
    "news": [
     {
-     "title": "Strategy (MSTR) Stock Trades At A Discount To Book Value",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-stock-trades-discount-020908385.html?.tsrc=rss",
-     "when": "Tue Nov 24, 7:09pm MT"
+     "title": "Kraken\u2019s Krak Moves Into Credit With Two US Cards, One Backed by a USDC Deposit",
+     "link": "https://unchainedcrypto.com/krakens-krak-moves-into-credit-with-two-us-cards-one-backed-by-a-usdc-deposit/?.tsrc=rss",
+     "when": "Wed Nov 25, 4:30am MT"
     },
     {
-     "title": "Ethereum treasury firm sells $43 million in Ether to repay debt",
-     "link": "https://www.thestreet.com/crypto/markets/ethereum-treasury-firm-sells-43-million-in-ether-to-repay-debt?.tsrc=rss",
-     "when": "Tue Nov 24, 7:00pm MT"
+     "title": "Hyperliquid Leads Altcoin Losses as Bitcoin Slips Below $59K",
+     "link": "https://decrypt.co/383938/hyperliquid-leads-altcoin-losses-as-bitcoin-slips-below-59k?.tsrc=rss",
+     "when": "Wed Nov 25, 4:23am MT"
     },
     {
-     "title": "Ray Dalio Explains Why Gold Beats Crypto While Holding Some Bitcoin",
-     "link": "https://beincrypto.com/ray-dalio-gold-crypto-bitcoin-stake/?.tsrc=rss",
-     "when": "Tue Nov 24, 5:50pm MT"
+     "title": "Hyperliquid Strategies (PURR) Could Be A Bargain Following Its HYPE Treasury Pivot",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/hyperliquid-strategies-purr-could-bargain-110905021.html?.tsrc=rss",
+     "when": "Wed Nov 25, 4:09am MT"
     },
     {
-     "title": "What Cleanspark (CLSK) Said on Its Q4 Earnings Call",
-     "link": "https://www.marketbeat.com/instant-alerts/transcript-what-cleanspark-clsk-said-on-its-q4-earnings-call-2026-11-24/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "when": "Tue Nov 24, 5:13pm MT"
+     "title": "Why Ryan Watkins Says Bitcoin Is Being Tested for the First Time",
+     "link": "https://unchainedcrypto.com/why-ryan-watkins-says-bitcoin-is-being-tested-for-the-first-time/?.tsrc=rss",
+     "when": "Wed Nov 25, 4:00am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -440,62 +456,62 @@
  ],
  "macro": {
   "SMH": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 426.75,
+   "chg_pct": -7.26455,
+   "chg": -33.43,
+   "as_of": "Tue Nov 24, 2:00pm MT"
   },
   "^TNX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.9040003,
+   "chg_pct": -0.2846673,
+   "chg": -0.013999939,
+   "as_of": "Tue Nov 24, 12:59pm MT"
   },
   "^TYX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 5.292,
+   "chg_pct": -0.03777588,
+   "chg": -0.001999855,
+   "as_of": "Tue Nov 24, 12:59pm MT"
   },
   "^FVX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.712,
+   "chg_pct": -0.33840513,
+   "chg": -0.015999794,
+   "as_of": "Tue Nov 24, 12:59pm MT"
   },
   "^IRX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.168,
+   "chg_pct": 0.5063879,
+   "chg": 0.020999908,
+   "as_of": "Tue Nov 24, 12:59pm MT"
   },
   "^VIX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 29.58,
+   "chg_pct": 12.229394,
+   "chg": 3.2199993,
+   "as_of": "Wed Nov 25, 4:22am MT"
   },
   "DX-Y.NYB": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 104.018,
+   "chg_pct": 0.19650023,
+   "chg": 0.20399475,
+   "as_of": "Wed Nov 25, 4:27am MT"
   },
   "^GSPC": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 7201.09,
+   "chg_pct": -0.4985385,
+   "chg": -36.08008,
+   "as_of": "Tue Nov 24, 2:54pm MT"
   },
   "^NDX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 26214.168,
+   "chg_pct": -1.9888052,
+   "chg": -531.92773,
+   "as_of": "Tue Nov 24, 3:15pm MT"
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable"
+  "Hyperliquid snapshot: unavailable"
  ],
  "treasury": {
   "date": "11/24/2026",
@@ -641,100 +657,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "km:MU",
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 608.84,
-   "oracle": 608.84,
-   "prev": 702.66,
-   "funding": 1.49523e-05,
-   "oi": 216151.998,
-   "oi_usd": 131601982.46232,
-   "vol": 137033583.71051005,
-   "rsi14": 28.83984327770321,
-   "ema20": 632.470592510504,
-   "ema50": 645.8663515076508,
-   "hi24": 707.08,
-   "lo24": 606.09
-  },
-  "SPCX": {
-   "stale": [
-    "vntl:SPACEX"
-   ],
-   "market": "xyz:SPCX",
-   "mark": 124.3,
-   "oracle": 124.31,
-   "prev": 134.24,
-   "funding": 6.25e-06,
-   "oi": 1062588.3,
-   "oi_usd": 132079725.69,
-   "vol": 144137415.95420015,
-   "rsi14": 28.429678059698276,
-   "ema20": 126.84034247737245,
-   "ema50": 129.36196279723524,
-   "hi24": 134.75,
-   "lo24": 123.58
-  },
-  "TSLA": {
-   "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 381.71,
-   "oracle": 381.74,
-   "prev": 385.83,
-   "funding": 6.25e-06,
-   "oi": 105800.6,
-   "oi_usd": 40385147.026,
-   "vol": 40138242.24992001,
-   "rsi14": 49.263392692922466,
-   "ema20": 382.48909740074345,
-   "ema50": 378.7143209599838,
-   "hi24": 389.84,
-   "lo24": 375.66
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC"
-   ],
-   "market": "BTC",
-   "mark": 59197.0,
-   "oracle": 59231.0,
-   "prev": 60354.0,
-   "funding": -8.8647e-06,
-   "oi": 35309.31432,
-   "oi_usd": 2090205479.80104,
-   "vol": 2946177868.64476,
-   "rsi14": 38.392120844667716,
-   "ema20": 59739.28805333292,
-   "ema50": 60216.39038104852,
-   "hi24": 60646.0,
-   "lo24": 58915.0
-  },
-  "_at": 1795582897
  },
  "xdrivers": {
   "generated_mt": "Tue Nov 24, 3:05pm MT",
