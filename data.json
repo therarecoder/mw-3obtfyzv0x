@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T13:52:04.143211-07:00",
- "generated_mt": "Thu Nov 26 2026, 1:52pm MT",
+ "generated_at": "2026-11-26T14:04:19.548322-07:00",
+ "generated_mt": "Thu Nov 26 2026, 2:04pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -85,6 +85,11 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "SpaceX Is a Great Company. Is It a Great Stock at This Price?",
+     "link": "https://www.fool.com/investing/2026/11/26/spacex-is-a-great-company-is-it-a-great-stock-at-this-price/?.tsrc=rss",
+     "when": "Thu Nov 26, 1:56pm MT"
+    },
+    {
      "title": "SpaceX gets approval to deploy 1 million satellites for data centers in space",
      "link": "https://www.independent.co.uk/tech/elon-musk-spacex-data-centre-satellites-b3092444.html?.tsrc=rss",
      "when": "Thu Nov 26, 1:37pm MT"
@@ -93,11 +98,6 @@
      "title": "SpaceX Stocks Rise 1.3% as FCC Approves 1 Million Orbital Data Center Satellites",
      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-rise-1-3-191028542.html?.tsrc=rss",
      "when": "Thu Nov 26, 12:10pm MT"
-    },
-    {
-     "title": "Nvidia Now Has 41% of Its Stock Portfolio in SpaceX. Here\u2019s What That Means for Nvidia Shareholders",
-     "link": "https://www.tikr.com/blog/nvidia-now-has-41-of-its-stock-portfolio-in-spacex-heres-what-that-means-for-nvidia-shareholders?ref=yahoofinance&tlnk=yf-261126-gr78h4qh&.tsrc=rss",
-     "when": "Thu Nov 26, 11:12am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -409,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60703.17,
-   "chg_pct": 0.846356,
-   "chg": 509.45312,
+   "price": 60712.09,
+   "chg_pct": 0.9146491,
+   "chg": 550.26953,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1221010784256,
+   "mcap": 1221799182336,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,8 +423,13 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 1:52pm MT",
+   "as_of": "Thu Nov 26, 2:04pm MT",
    "news": [
+    {
+     "title": "Is Bitcoin a Good Investment for Building Wealth After a 50% Drop?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/11/26/is-bitcoin-a-good-investment-for-building-wealth-after-a-50-drop/?.tsrc=rss",
+     "when": "Thu Nov 26, 1:50pm MT"
+    },
     {
      "title": "Bitcoin\u2019s Price Every Thanksgiving Since 2013",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/26/bitcoins-price-every-thanksgiving-since-2013/?.tsrc=rss",
@@ -439,11 +444,6 @@
      "title": "Why Strategy Can Rebound to $175 in 2027 Even If Bitcoin Stays Below Peak",
      "link": "https://247wallst.com/investing/2026/11/26/why-strategy-can-rebound-to-175-in-2027-even-if-bitcoin-stays-below-peak/?.tsrc=rss",
      "when": "Thu Nov 26, 10:45am MT"
-    },
-    {
-     "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
-     "link": "https://www.cryptoprowl.com/releases/galaxy-research-warns-bitcoin-could-fall-to-28200-if-june-low-breaks-8091?.tsrc=rss",
-     "when": "Thu Nov 26, 9:37am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -487,10 +487,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.772,
-   "chg_pct": 0.10321927,
-   "chg": 0.10700226,
-   "as_of": "Thu Nov 26, 1:42pm MT"
+   "price": 103.775,
+   "chg_pct": 0.106111616,
+   "chg": 0.11000061,
+   "as_of": "Thu Nov 26, 1:54pm MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -505,7 +505,9 @@
    "as_of": "Wed Nov 25, 3:15pm MT"
   }
  },
- "errors": [],
+ "errors": [
+  "Hyperliquid snapshot: unavailable"
+ ],
  "treasury": {
   "date": "11/25/2026",
   "3 Mo": 4.34,
@@ -650,102 +652,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "km:MU",
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 610.92,
-   "oracle": 610.98,
-   "prev": 604.62,
-   "funding": 4.34269e-05,
-   "oi": 266712.6,
-   "oi_usd": 162940061.59199998,
-   "vol": 71676561.11345,
-   "rsi14": 51.98680253783886,
-   "ema20": 608.4900757131381,
-   "ema50": 613.3394333350558,
-   "hi24": 624.7,
-   "lo24": 598.25
-  },
-  "SPCX": {
-   "stale": [
-    "vntl:SPACEX"
-   ],
-   "market": "xyz:SPCX",
-   "mark": 129.44,
-   "oracle": 129.47,
-   "prev": 127.43,
-   "funding": 6.25e-06,
-   "oi": 902483.9600000001,
-   "oi_usd": 116817523.78240001,
-   "vol": 29126225.9188,
-   "rsi14": 59.28957833730722,
-   "ema20": 128.65278478223172,
-   "ema50": 127.91716310026344,
-   "hi24": 130.07,
-   "lo24": 126.97
-  },
-  "TSLA": {
-   "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "cash:TSLA",
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 382.24,
-   "oracle": 382.35,
-   "prev": 380.31,
-   "funding": 6.25e-06,
-   "oi": 116461.032,
-   "oi_usd": 44516064.87168001,
-   "vol": 10735141.52441,
-   "rsi14": 54.07004418339906,
-   "ema20": 381.6155811056307,
-   "ema50": 379.98809448326426,
-   "hi24": 385.24,
-   "lo24": 378.92
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC",
-    "cash:BTC"
-   ],
-   "market": "BTC",
-   "mark": 60753.6,
-   "oracle": 60779.7,
-   "prev": 60266.0,
-   "funding": 1.19413e-05,
-   "oi": 34051.07072,
-   "oi_usd": 2068725130.094592,
-   "vol": 2165704026.2210383,
-   "rsi14": 57.36279878172352,
-   "ema20": 60522.97018307377,
-   "ema50": 60283.98530074945,
-   "hi24": 61643.0,
-   "lo24": 59868.0
-  },
-  "_at": 1795726327
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
