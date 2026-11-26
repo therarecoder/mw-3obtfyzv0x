@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T08:54:30.740426-07:00",
- "generated_mt": "Thu Nov 26 2026, 8:54am MT",
+ "generated_at": "2026-11-26T09:00:53.392413-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:00am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -414,12 +414,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60609.97,
-   "chg_pct": 4.0408573,
-   "chg": 2354.039,
+   "price": 60621.08,
+   "chg_pct": 4.0599275,
+   "chg": 2365.1484,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1217257013248,
+   "mcap": 1218095874048,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -428,7 +428,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 8:54am MT",
+   "as_of": "Thu Nov 26, 9:00am MT",
    "news": [
     {
      "title": "Before the bell: gold, oil, and Bitcoin skip the Thanksgiving break",
@@ -486,16 +486,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.72,
-   "chg_pct": -5.5477085,
-   "chg": -1.5700016,
-   "as_of": "Thu Nov 26, 8:39am MT"
+   "price": 26.73,
+   "chg_pct": -5.5162706,
+   "chg": -1.5600014,
+   "as_of": "Thu Nov 26, 8:45am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.764,
-   "chg_pct": 0.09550083,
-   "chg": 0.09899902,
-   "as_of": "Thu Nov 26, 8:44am MT"
+   "price": 103.757,
+   "chg_pct": 0.088750176,
+   "chg": 0.09200287,
+   "as_of": "Thu Nov 26, 8:50am MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -510,7 +510,9 @@
    "as_of": "Wed Nov 25, 3:15pm MT"
   }
  },
- "errors": [],
+ "errors": [
+  "Hyperliquid snapshot: unavailable"
+ ],
  "treasury": {
   "date": "11/25/2026",
   "3 Mo": 4.34,
@@ -655,64 +657,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 608.68,
-   "oracle": 607.89,
-   "prev": 560.42,
-   "funding": -6.17268e-05,
-   "oi": 266289.368,
-   "oi_usd": 162085012.51424,
-   "vol": 125731870.31804994
-  },
-  "SPCX": {
-   "stale": [],
-   "market": "xyz:SPCX",
-   "mark": 129.48,
-   "oracle": 129.39,
-   "prev": 116.9,
-   "funding": -3.93093e-05,
-   "oi": 901590.9400000001,
-   "oi_usd": 116737994.9112,
-   "vol": 124052916.51960003
-  },
-  "TSLA": {
-   "stale": [
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 381.94,
-   "oracle": 381.94,
-   "prev": 363.26,
-   "funding": -3.6781e-06,
-   "oi": 115549.43,
-   "oi_usd": 44132949.294199996,
-   "vol": 26679574.617320023
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": []
-  },
-  "_at": 1795708474
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
