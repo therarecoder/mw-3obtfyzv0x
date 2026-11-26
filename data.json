@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:58:46.267775-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:58am MT",
+ "generated_at": "2026-11-26T10:04:13.667555-07:00",
+ "generated_mt": "Thu Nov 26 2026, 10:04am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -127,6 +127,11 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "XPeng Raises Stakes for Tesla Stock Investors' Big Growth Bet",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/xpeng-raises-stakes-tesla-stock-163240808.html?.tsrc=rss",
+     "when": "Thu Nov 26, 9:32am MT"
+    },
+    {
      "title": "Tesla's Self-Driving Expansion in Europe Faces a Crucial Test",
      "link": "https://finance.yahoo.com/technology/ai/articles/teslas-self-driving-expansion-europe-134400727.html?.tsrc=rss",
      "when": "Thu Nov 26, 6:44am MT"
@@ -140,11 +145,6 @@
      "title": "Invesco QQQ Trust (QQQ) Buys $187.4 Million More Apple on Tuesday",
      "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-buys-110402435.html?.tsrc=rss",
      "when": "Thu Nov 26, 4:04am MT"
-    },
-    {
-     "title": "Cathie Wood Buys More SpaceX Amid Tesla Merger Talks \u2014 Ron Baron Says SpaceX Could Make $50B A Year From One Data Center",
-     "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-buys-spacex-tesla-merger-talks-ron-baron-spacex-50b-one-data-center/cNbxeDKR9Z4?.tsrc=rss",
-     "when": "Wed Nov 25, 8:32pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -404,12 +404,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60451.08,
-   "chg_pct": 3.2807086,
-   "chg": 1920.2266,
+   "price": 60537.45,
+   "chg_pct": 1.7051855,
+   "chg": 1014.96875,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1216278822912,
+   "mcap": 1218222096384,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -418,12 +418,17 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:58am MT",
+   "as_of": "Thu Nov 26, 10:04am MT",
    "news": [
     {
      "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
      "link": "https://www.cryptoprowl.com/releases/galaxy-research-warns-bitcoin-could-fall-to-28200-if-june-low-breaks-8091?.tsrc=rss",
      "when": "Thu Nov 26, 9:37am MT"
+    },
+    {
+     "title": "Bitcoin Tops $60,000 as Risk Assets Rise in Holiday Trading",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-60-000-risk-162823539.html?.tsrc=rss",
+     "when": "Thu Nov 26, 9:28am MT"
     },
     {
      "title": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
@@ -434,11 +439,6 @@
      "title": "BTC News Today: US Bitcoin Strategic Reserve Bill Moves Closer as BTC Reclaims $60K",
      "link": "https://www.coinspeaker.com/btc-news-today-us-bitcoin-strategic-reserve-bill-moves-closer-as-btc-reclaims-60k/?.tsrc=rss",
      "when": "Thu Nov 26, 9:09am MT"
-    },
-    {
-     "title": "Before the bell: gold, oil, and Bitcoin skip the Thanksgiving break",
-     "link": "https://www.thestreet.com/crypto/markets/before-the-bell-gold-oil-and-bitcoin-skip-the-thanksgiving-break-?.tsrc=rss",
-     "when": "Thu Nov 26, 8:50am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -482,10 +482,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.789,
-   "chg_pct": 0.11961775,
-   "chg": 0.12400055,
-   "as_of": "Thu Nov 26, 9:48am MT"
+   "price": 103.779,
+   "chg_pct": 0.10996702,
+   "chg": 0.11399841,
+   "as_of": "Thu Nov 26, 9:54am MT"
   },
   "^GSPC": {
    "price": 7182.78,
