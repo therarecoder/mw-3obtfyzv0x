@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T08:37:17.939182-07:00",
- "generated_mt": "Thu Nov 26 2026, 8:37am MT",
+ "generated_at": "2026-11-26T08:45:51.760168-07:00",
+ "generated_mt": "Thu Nov 26 2026, 8:45am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -414,12 +414,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60390.8,
-   "chg_pct": 3.6646419,
-   "chg": 2134.871,
+   "price": 60330.5,
+   "chg_pct": 3.5611317,
+   "chg": 2074.5703,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1214458494976,
+   "mcap": 1214718410752,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -428,7 +428,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 8:37am MT",
+   "as_of": "Thu Nov 26, 8:45am MT",
    "news": [
     {
      "title": "What TeraWulf (WULF) Long Term Data Center Contracts Mean For Shareholders",
@@ -486,16 +486,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.81,
-   "chg_pct": -5.231536,
-   "chg": -1.4800014,
-   "as_of": "Thu Nov 26, 8:22am MT"
+   "price": 26.82,
+   "chg_pct": -5.198024,
+   "chg": -1.4700012,
+   "as_of": "Thu Nov 26, 8:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.766,
-   "chg_pct": 0.09742816,
-   "chg": 0.100997925,
-   "as_of": "Thu Nov 26, 8:27am MT"
+   "price": 103.758,
+   "chg_pct": 0.089713424,
+   "chg": 0.09300232,
+   "as_of": "Thu Nov 26, 8:35am MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -510,7 +510,9 @@
    "as_of": "Wed Nov 25, 3:15pm MT"
   }
  },
- "errors": [],
+ "errors": [
+  "Hyperliquid snapshot: unavailable"
+ ],
  "treasury": {
   "date": "11/25/2026",
   "3 Mo": 4.34,
@@ -655,95 +657,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "km:MU",
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 607.68,
-   "oracle": 607.68,
-   "prev": 562.14,
-   "funding": -0.0001169432,
-   "oi": 266443.5400000003,
-   "oi_usd": 161912410.38720018,
-   "vol": 130814893.79928993,
-   "rsi14": 49.10294977026503,
-   "ema20": 608.2199243580751,
-   "ema50": 614.3149602494337,
-   "hi24": 624.7,
-   "lo24": 548.64
-  },
-  "SPCX": {
-   "stale": [],
-   "market": "xyz:SPCX",
-   "mark": 129.32,
-   "oracle": 129.38,
-   "prev": 116.83,
-   "funding": -6.90233e-05,
-   "oi": 901426.98,
-   "oi_usd": 116572537.0536,
-   "vol": 127258753.93549998,
-   "rsi14": 59.076648502337335,
-   "ema20": 128.17331720146063,
-   "ema50": 127.58845440924449,
-   "hi24": 130.07,
-   "lo24": 116.09
-  },
-  "TSLA": {
-   "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "cash:TSLA",
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 381.76,
-   "oracle": 382.02,
-   "prev": 363.94,
-   "funding": -2.8346e-06,
-   "oi": 115537.05,
-   "oi_usd": 44107424.208,
-   "vol": 27188544.20202001,
-   "rsi14": 52.53264777050269,
-   "ema20": 381.3140126343038,
-   "ema50": 379.51221182750203,
-   "hi24": 385.24,
-   "lo24": 360.8
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC",
-    "cash:BTC"
-   ],
-   "market": "BTC",
-   "mark": 60437.0,
-   "oracle": 60469.0,
-   "prev": 58178.0,
-   "funding": -1.11241e-05,
-   "oi": 35274.3461199999,
-   "oi_usd": 2131875656.454434,
-   "vol": 3403162219.1424584
-  },
-  "_at": 1795707441
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
