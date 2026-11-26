@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T13:16:13.963621-07:00",
- "generated_mt": "Thu Nov 26 2026, 1:16pm MT",
+ "generated_at": "2026-11-26T13:24:05.956910-07:00",
+ "generated_mt": "Thu Nov 26 2026, 1:24pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -394,7 +394,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60643.33,
+   "price": 60604.61,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -490,8 +490,7 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "Hyperliquid snapshot: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "11/25/2026",
@@ -637,6 +636,54 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
+ },
+ "hl": {
+  "MU": {
+   "stale": [
+    "km:MU"
+   ],
+   "market": "io:MU",
+   "mark": 611.3,
+   "oracle": 611.49,
+   "prev": 598.36,
+   "funding": 6.25e-06,
+   "oi": 344.248,
+   "oi_usd": 210438.8024,
+   "vol": 759272.35497
+  },
+  "SPCX": {
+   "stale": [
+    "vntl:SPACEX"
+   ]
+  },
+  "TSLA": {
+   "stale": [
+    "flx:TSLA",
+    "km:TSLA"
+   ]
+  },
+  "LMND": {
+   "stale": []
+  },
+  "UPST": {
+   "stale": []
+  },
+  "UMAC": {
+   "stale": []
+  },
+  "BLZE": {
+   "stale": []
+  },
+  "OSCR": {
+   "stale": []
+  },
+  "BTC-USD": {
+   "stale": [
+    "flx:BTC",
+    "hyna:BTC"
+   ]
+  },
+  "_at": 1795724664
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
