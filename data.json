@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T12:40:37.718785-07:00",
- "generated_mt": "Thu Nov 26 2026, 12:40pm MT",
+ "generated_at": "2026-11-26T12:54:12.727264-07:00",
+ "generated_mt": "Thu Nov 26 2026, 12:54pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -409,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60589.42,
-   "chg_pct": 1.3090585,
-   "chg": 782.90234,
+   "price": 60669.95,
+   "chg_pct": 1.443705,
+   "chg": 863.4297,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1219052437504,
+   "mcap": 1219721166848,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,8 +423,13 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 12:40pm MT",
+   "as_of": "Thu Nov 26, 12:54pm MT",
    "news": [
+    {
+     "title": "Bitcoin\u2019s Price Every Thanksgiving Since 2013",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/11/26/bitcoins-price-every-thanksgiving-since-2013/?.tsrc=rss",
+     "when": "Thu Nov 26, 12:44pm MT"
+    },
     {
      "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
      "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery?.tsrc=rss",
@@ -439,11 +444,6 @@
      "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
      "link": "https://www.cryptoprowl.com/releases/galaxy-research-warns-bitcoin-could-fall-to-28200-if-june-low-breaks-8091?.tsrc=rss",
      "when": "Thu Nov 26, 9:37am MT"
-    },
-    {
-     "title": "Bitcoin Tops $60,000 as Risk Assets Rise in Holiday Trading",
-     "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-60-000-risk-162823539.html?.tsrc=rss",
-     "when": "Thu Nov 26, 9:28am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -487,10 +487,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.785,
-   "chg_pct": 0.11576014,
-   "chg": 0.12000275,
-   "as_of": "Thu Nov 26, 12:30pm MT"
+   "price": 103.775,
+   "chg_pct": 0.106112644,
+   "chg": 0.11000061,
+   "as_of": "Thu Nov 26, 12:44pm MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -654,19 +654,20 @@
  "hl": {
   "MU": {
    "stale": [
+    "km:MU",
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 610.95,
-   "oracle": 609.44,
-   "prev": 597.15,
-   "funding": 0.0001456799,
-   "oi": 266101.16,
-   "oi_usd": 162574503.702,
-   "vol": 82800538.40004997,
-   "rsi14": 52.39964958648437,
-   "ema20": 608.3638090159639,
-   "ema50": 613.4783864342178,
+   "mark": 610.34,
+   "oracle": 609.84,
+   "prev": 597.52,
+   "funding": 0.000127974,
+   "oi": 266126.49,
+   "oi_usd": 162427641.9066,
+   "vol": 79954987.14211996,
+   "rsi14": 51.808733074747344,
+   "ema20": 608.3019042540592,
+   "ema50": 613.4528962381394,
    "hi24": 624.7,
    "lo24": 590.73
   },
@@ -675,28 +676,39 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 129.48,
-   "oracle": 129.41,
-   "prev": 127.14,
-   "funding": 2.13301e-05,
-   "oi": 902091.5,
-   "oi_usd": 116802807.41999999,
-   "vol": 45451111.85900001
+   "mark": 129.47,
+   "oracle": 129.43,
+   "prev": 127.23,
+   "funding": 1.79194e-05,
+   "oi": 902070.76,
+   "oi_usd": 116791101.2972,
+   "vol": 39890559.067300014,
+   "rsi14": 59.72338400914421,
+   "ema20": 128.57382858030567,
+   "ema50": 127.854946229878,
+   "hi24": 130.07,
+   "lo24": 125.96
   },
   "TSLA": {
    "stale": [
     "flx:TSLA",
+    "km:TSLA",
     "cash:TSLA",
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 382.3,
-   "oracle": 382.13,
-   "prev": 381.47,
-   "funding": 6.25e-06,
-   "oi": 116358.934,
-   "oi_usd": 44484020.4682,
-   "vol": 14483094.696949998
+   "mark": 382.34,
+   "oracle": 382.19,
+   "prev": 381.56,
+   "funding": 6.6095e-06,
+   "oi": 116352.26,
+   "oi_usd": 44486123.08839999,
+   "vol": 14155384.792660002,
+   "rsi14": 54.54449777484948,
+   "ema20": 381.563386574717,
+   "ema50": 379.90161993645626,
+   "hi24": 385.24,
+   "lo24": 378.92
   },
   "LMND": {
    "stale": []
@@ -718,9 +730,22 @@
     "flx:BTC",
     "hyna:BTC",
     "cash:BTC"
-   ]
+   ],
+   "market": "BTC",
+   "mark": 60721.0,
+   "oracle": 60750.0,
+   "prev": 59875.0,
+   "funding": -4.743e-07,
+   "oi": 34374.36294,
+   "oi_usd": 2087245692.07974,
+   "vol": 2254843659.117657,
+   "rsi14": 56.69087388783802,
+   "ema20": 60500.85116617986,
+   "ema50": 60264.906814133275,
+   "hi24": 61643.0,
+   "lo24": 59778.0
   },
-  "_at": 1795722040
+  "_at": 1795722856
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
