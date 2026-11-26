@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:32:18.928084-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:32am MT",
+ "generated_at": "2026-11-26T09:39:56.378655-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:39am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -32,28 +32,7 @@
    "day_hi": 604.94,
    "next_earnings": "Thu Dec 17, 2026",
    "as_of": "Wed Nov 25, 2:00pm MT",
-   "news": [
-    {
-     "title": "Jim Cramer Says Micron Stock Is \u201cComically Cheap\u201d at About 3 Times Earnings",
-     "link": "https://247wallst.com/investing/2026/11/26/jim-cramer-says-micron-stock-is-comically-cheap-at-about-3-times-earnings/?.tsrc=rss",
-     "when": "Thu Nov 26, 6:53am MT"
-    },
-    {
-     "title": "Is Micron Stock a Buy After HPE Said Memory Will Stay Scarce Into 2028?",
-     "link": "https://www.fool.com/investing/2026/11/26/is-micron-stock-a-buy-after-hpe-said-memory-will-stay-scarce-into-2028/?.tsrc=rss",
-     "when": "Thu Nov 26, 6:37am MT"
-    },
-    {
-     "title": "Micron May Now Face a Threat From Two Chinese Rivals but Shouldn\u2019t Sweat It",
-     "link": "https://finance.yahoo.com/m/75ebee7a-b584-3441-9bac-c4a6ec75020e/micron-may-now-face-a-threat.html?.tsrc=rss",
-     "when": "Thu Nov 26, 6:01am MT"
-    },
-    {
-     "title": "Micron Can\u2019t Stop Sliding. UBS Cut Its Target, but Still Sees 83% Upside",
-     "link": "https://www.tikr.com/blog/micron-cant-stop-sliding-ubs-cut-its-target-but-still-sees-83-upside?ref=yahoofinance&tlnk=yf-261126-5mxg7gm6&.tsrc=rss",
-     "when": "Thu Nov 26, 5:21am MT"
-    }
-   ],
+   "news": [],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -409,12 +388,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60365.13,
-   "chg_pct": 3.133864,
-   "chg": 1834.2773,
+   "price": 60402.8,
+   "chg_pct": 3.1982265,
+   "chg": 1871.9492,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1214555095040,
+   "mcap": 1214147592192,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,7 +402,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:32am MT",
+   "as_of": "Thu Nov 26, 9:39am MT",
    "news": [
     {
      "title": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
@@ -481,16 +460,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.66,
-   "chg_pct": -5.7637944,
-   "chg": -1.6300011,
-   "as_of": "Thu Nov 26, 9:17am MT"
+   "price": 26.69,
+   "chg_pct": -5.6557097,
+   "chg": -1.6000004,
+   "as_of": "Thu Nov 26, 9:24am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.769,
-   "chg_pct": 0.100319564,
-   "chg": 0.10399628,
-   "as_of": "Thu Nov 26, 9:22am MT"
+   "price": 103.749,
+   "chg_pct": 0.081029885,
+   "chg": 0.083999634,
+   "as_of": "Thu Nov 26, 9:29am MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -505,7 +484,9 @@
    "as_of": "Wed Nov 25, 3:15pm MT"
   }
  },
- "errors": [],
+ "errors": [
+  "MU news RSS: unavailable"
+ ],
  "treasury": {
   "date": "11/25/2026",
   "3 Mo": 4.34,
@@ -656,12 +637,28 @@
    "stale": [
     "km:MU",
     "mkts:MU"
-   ]
+   ],
+   "market": "xyz:MU",
+   "mark": 606.09,
+   "oracle": 607.55,
+   "prev": 549.33,
+   "funding": -2.74019e-05,
+   "oi": 266811.836,
+   "oi_usd": 161711985.68124002,
+   "vol": 117623352.99203993
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
-   ]
+   ],
+   "market": "xyz:SPCX",
+   "mark": 129.22,
+   "oracle": 129.35,
+   "prev": 116.96,
+   "funding": -1.4378e-06,
+   "oi": 899698.66,
+   "oi_usd": 116259060.8452,
+   "vol": 112164920.7026
   },
   "TSLA": {
    "stale": [
@@ -669,7 +666,15 @@
     "km:TSLA",
     "cash:TSLA",
     "mkts:TSLA"
-   ]
+   ],
+   "market": "xyz:TSLA",
+   "mark": 381.63,
+   "oracle": 381.99,
+   "prev": 362.32,
+   "funding": 6.25e-06,
+   "oi": 116112.078,
+   "oi_usd": 44311852.327139996,
+   "vol": 25476059.823660012
   },
   "LMND": {
    "stale": []
@@ -692,20 +697,15 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 60409.0,
-   "oracle": 60444.3,
-   "prev": 58690.0,
-   "funding": -5.857e-06,
-   "oi": 35173.1418199999,
-   "oi_usd": 2124774324.204374,
-   "vol": 3082918627.8603597,
-   "rsi14": 50.89445426909721,
-   "ema20": 60470.17368518697,
-   "ema50": 60221.23013134959,
-   "hi24": 61643.0,
-   "lo24": 58440.0
+   "mark": 60450.0,
+   "oracle": 60483.0,
+   "prev": 58129.0,
+   "funding": -6.0508e-06,
+   "oi": 35161.7646,
+   "oi_usd": 2125528670.0700002,
+   "vol": 2933120241.3349795
   },
-  "_at": 1795710741
+  "_at": 1795711230
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
