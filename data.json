@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T11:12:26.343654-07:00",
- "generated_mt": "Thu Nov 26 2026, 11:12am MT",
+ "generated_at": "2026-11-26T11:17:29.926033-07:00",
+ "generated_mt": "Thu Nov 26 2026, 11:17am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -404,12 +404,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60450.83,
-   "chg_pct": 1.3409988,
-   "chg": 799.91797,
+   "price": 60425.79,
+   "chg_pct": 1.2990228,
+   "chg": 774.8789,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1217226342400,
+   "mcap": 1215414140928,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -418,7 +418,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 11:12am MT",
+   "as_of": "Thu Nov 26, 11:17am MT",
    "news": [
     {
      "title": "Why Strategy Can Rebound to $175 in 2027 Even If Bitcoin Stays Below Peak",
@@ -482,10 +482,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.777,
-   "chg_pct": 0.10803985,
-   "chg": 0.11199951,
-   "as_of": "Thu Nov 26, 11:02am MT"
+   "price": 103.783,
+   "chg_pct": 0.11382455,
+   "chg": 0.117996216,
+   "as_of": "Thu Nov 26, 11:07am MT"
   },
   "^GSPC": {
    "price": 7182.78,
