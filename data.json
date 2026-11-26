@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T10:04:13.667555-07:00",
- "generated_mt": "Thu Nov 26 2026, 10:04am MT",
+ "generated_at": "2026-11-26T10:09:56.842627-07:00",
+ "generated_mt": "Thu Nov 26 2026, 10:09am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -404,12 +404,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60537.45,
-   "chg_pct": 1.7051855,
-   "chg": 1014.96875,
+   "price": 60532.58,
+   "chg_pct": 1.6970019,
+   "chg": 1010.09766,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1218222096384,
+   "mcap": 1217468432384,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -418,7 +418,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 10:04am MT",
+   "as_of": "Thu Nov 26, 10:09am MT",
    "news": [
     {
      "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
@@ -482,10 +482,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.779,
-   "chg_pct": 0.10996702,
-   "chg": 0.11399841,
-   "as_of": "Thu Nov 26, 9:54am MT"
+   "price": 103.778,
+   "chg_pct": 0.10900502,
+   "chg": 0.11299896,
+   "as_of": "Thu Nov 26, 9:59am MT"
   },
   "^GSPC": {
    "price": 7182.78,
