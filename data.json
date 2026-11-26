@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-26T07:25:25.530026-07:00",
- "generated_mt": "Thu Nov 26 2026, 7:25am MT",
- "market_open": false,
+ "generated_at": "2026-11-26T08:37:17.939182-07:00",
+ "generated_mt": "Thu Nov 26 2026, 8:37am MT",
+ "market_open": true,
  "watchlist": [
   {
    "symbol": "MU",
@@ -85,19 +85,24 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "SpaceX Just Slid 11% in a Week. Can Elon Musk\u2019s FCC Win for 1 Million Satellites Get SPCX Stock Back Above Its $135 IPO Price?",
+     "link": "https://247wallst.com/investing/2026/11/26/spacex-just-slid-11-in-a-week-can-elon-musks-fcc-win-for-1-million-satellites-get-spcx-stock-back-above-its-135-ipo-price/?.tsrc=rss",
+     "when": "Thu Nov 26, 8:08am MT"
+    },
+    {
+     "title": "Elon Musk Says \u2018Multiplanetary\u2019 SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
+     "link": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion?.tsrc=rss",
+     "when": "Thu Nov 26, 7:38am MT"
+    },
+    {
+     "title": "SpaceX Gets the First U.S. Approval for Data Centers in Space",
+     "link": "https://247wallst.com/investing/2026/11/26/spacex-gets-the-first-u-s-approval-for-data-centers-in-space/?.tsrc=rss",
+     "when": "Thu Nov 26, 7:28am MT"
+    },
+    {
      "title": "SpaceX refused $738M in fed grants to give rural homes free Starlink gear. It got what it wanted from Trump in return",
      "link": "https://finance.yahoo.com/technology/articles/spacex-refused-738m-fed-grants-140000981.html?.tsrc=rss",
      "when": "Thu Nov 26, 7:00am MT"
-    },
-    {
-     "title": "Jensen Huang Says Grok Bot Consumption Is \u201cReally Skyrocketing.\u201d That\u2019s Good News for SpaceX",
-     "link": "https://www.tikr.com/blog/jensen-huang-says-grok-bot-consumption-is-really-skyrocketing-thats-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261126-q7mrmmjx&.tsrc=rss",
-     "when": "Thu Nov 26, 6:16am MT"
-    },
-    {
-     "title": "SpaceX and Elon Musk Will Each Give a Share to Every Active Trump Account",
-     "link": "https://247wallst.com/investing/2026/11/26/spacex-and-elon-musk-will-each-give-a-share-to-every-active-trump-account/?.tsrc=rss",
-     "when": "Thu Nov 26, 5:38am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -132,6 +137,11 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "Tesla's Self-Driving Expansion in Europe Faces a Crucial Test",
+     "link": "https://finance.yahoo.com/technology/ai/articles/teslas-self-driving-expansion-europe-134400727.html?.tsrc=rss",
+     "when": "Thu Nov 26, 6:44am MT"
+    },
+    {
      "title": "JPMorgan Says S&P Could Waive Its Rules for a Tesla-SpaceX Merger. That\u2019s Good News for SpaceX Holders",
      "link": "https://www.tikr.com/blog/jpmorgan-says-sp-could-waive-its-rules-for-a-tesla-spacex-merger-thats-good-news-for-spacex-holders?ref=yahoofinance&tlnk=yf-261126-gpc9wr29&.tsrc=rss",
      "when": "Thu Nov 26, 4:45am MT"
@@ -145,11 +155,6 @@
      "title": "Cathie Wood Buys More SpaceX Amid Tesla Merger Talks \u2014 Ron Baron Says SpaceX Could Make $50B A Year From One Data Center",
      "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-buys-spacex-tesla-merger-talks-ron-baron-spacex-50b-one-data-center/cNbxeDKR9Z4?.tsrc=rss",
      "when": "Wed Nov 25, 8:32pm MT"
-    },
-    {
-     "title": "Elon Musk tells Tesla investors there is 'only one way' to eliminate poverty",
-     "link": "https://www.thestreet.com/investing/elon-musk-tells-tesla-investors-optimus-robots-will-eliminate-poverty?.tsrc=rss",
-     "when": "Wed Nov 25, 5:37pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -409,41 +414,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60725.48,
-   "chg_pct": 4.4360304,
-   "chg": 2579.379,
+   "price": 60390.8,
+   "chg_pct": 3.6646419,
+   "chg": 2134.871,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1221769822208,
+   "mcap": 1214458494976,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 60324.977,
+   "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 7:25am MT",
+   "as_of": "Thu Nov 26, 8:37am MT",
    "news": [
     {
-     "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
-     "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base?.tsrc=rss",
-     "when": "Thu Nov 26, 7:01am MT"
+     "title": "What TeraWulf (WULF) Long Term Data Center Contracts Mean For Shareholders",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-long-term-data-150921107.html?.tsrc=rss",
+     "when": "Thu Nov 26, 8:09am MT"
     },
     {
-     "title": "Galaxy Research Withdraws Call That Bitcoin's Bear Market Is Over",
-     "link": "https://decrypt.co/384030/galaxy-research-withdraws-call-that-bitcoins-bear-market-is-over?.tsrc=rss",
-     "when": "Thu Nov 26, 5:26am MT"
+     "title": "Core Scientific (CORZ) Quit Bitcoin for AI. Was It Worth It?",
+     "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-quit-bitcoin-144324574.html?.tsrc=rss",
+     "when": "Thu Nov 26, 7:43am MT"
     },
     {
-     "title": "Billionaire Investor Paul Tudor Jones Just Doubled Down on Bitcoin. What Does He Know That the Market Doesn't?",
-     "link": "https://www.fool.com/investing/2026/11/26/billionaire-investor-paul-tudor-jones-just-doubled-down-on-bitcoin-what-does-he-know-that-you-dont/?.tsrc=rss",
-     "when": "Thu Nov 26, 5:20am MT"
+     "title": "Why Is Bitcoin Dropping So Much? 5 Reasons Behind Its Worst Month Since 2022",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/11/26/why-is-bitcoin-dropping-so-much-5-reasons-behind-its-worst-month-since-2022/?.tsrc=rss",
+     "when": "Thu Nov 26, 7:43am MT"
     },
     {
-     "title": "Crypto Market Faces 3 Critical Risks Heading Into December 2026",
-     "link": "https://beincrypto.com/crypto-market-outlook-december-2026-three-risks/?.tsrc=rss",
-     "when": "Thu Nov 26, 4:26am MT"
+     "title": "5 Best Small Cap AI Stocks to Buy for 2027",
+     "link": "https://finance.yahoo.com/technology/ai/articles/5-best-small-cap-ai-144008304.html?.tsrc=rss",
+     "when": "Thu Nov 26, 7:40am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -481,16 +486,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 27.09,
-   "chg_pct": -4.241784,
-   "chg": -1.2000008,
-   "as_of": "Thu Nov 26, 7:10am MT"
+   "price": 26.81,
+   "chg_pct": -5.231536,
+   "chg": -1.4800014,
+   "as_of": "Thu Nov 26, 8:22am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.644,
-   "chg_pct": -0.020260956,
-   "chg": -0.021003723,
-   "as_of": "Thu Nov 26, 7:15am MT"
+   "price": 103.766,
+   "chg_pct": 0.09742816,
+   "chg": 0.100997925,
+   "as_of": "Thu Nov 26, 8:27am MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -653,16 +658,60 @@
  },
  "hl": {
   "MU": {
-   "stale": []
+   "stale": [
+    "km:MU",
+    "mkts:MU"
+   ],
+   "market": "xyz:MU",
+   "mark": 607.68,
+   "oracle": 607.68,
+   "prev": 562.14,
+   "funding": -0.0001169432,
+   "oi": 266443.5400000003,
+   "oi_usd": 161912410.38720018,
+   "vol": 130814893.79928993,
+   "rsi14": 49.10294977026503,
+   "ema20": 608.2199243580751,
+   "ema50": 614.3149602494337,
+   "hi24": 624.7,
+   "lo24": 548.64
   },
   "SPCX": {
-   "stale": []
+   "stale": [],
+   "market": "xyz:SPCX",
+   "mark": 129.32,
+   "oracle": 129.38,
+   "prev": 116.83,
+   "funding": -6.90233e-05,
+   "oi": 901426.98,
+   "oi_usd": 116572537.0536,
+   "vol": 127258753.93549998,
+   "rsi14": 59.076648502337335,
+   "ema20": 128.17331720146063,
+   "ema50": 127.58845440924449,
+   "hi24": 130.07,
+   "lo24": 116.09
   },
   "TSLA": {
    "stale": [
     "flx:TSLA",
-    "cash:TSLA"
-   ]
+    "km:TSLA",
+    "cash:TSLA",
+    "mkts:TSLA"
+   ],
+   "market": "xyz:TSLA",
+   "mark": 381.76,
+   "oracle": 382.02,
+   "prev": 363.94,
+   "funding": -2.8346e-06,
+   "oi": 115537.05,
+   "oi_usd": 44107424.208,
+   "vol": 27188544.20202001,
+   "rsi14": 52.53264777050269,
+   "ema20": 381.3140126343038,
+   "ema50": 379.51221182750203,
+   "hi24": 385.24,
+   "lo24": 360.8
   },
   "LMND": {
    "stale": []
@@ -686,15 +735,15 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 60768.0,
-   "oracle": 60803.0,
-   "prev": 58164.0,
-   "funding": -7.102e-06,
-   "oi": 36079.78122,
-   "oi_usd": 2192496145.17696,
-   "vol": 3882812853.9148684
+   "mark": 60437.0,
+   "oracle": 60469.0,
+   "prev": 58178.0,
+   "funding": -1.11241e-05,
+   "oi": 35274.3461199999,
+   "oi_usd": 2131875656.454434,
+   "vol": 3403162219.1424584
   },
-  "_at": 1795703127
+  "_at": 1795707441
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
