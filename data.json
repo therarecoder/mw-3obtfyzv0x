@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:09:30.240950-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:09am MT",
+ "generated_at": "2026-11-26T09:19:31.261946-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:19am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -409,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60584.71,
-   "chg_pct": 3.50902,
-   "chg": 2053.8594,
+   "price": 60537.28,
+   "chg_pct": 3.4279864,
+   "chg": 2006.4297,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1219130294272,
+   "mcap": 1217627291648,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,12 +423,17 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:09am MT",
+   "as_of": "Thu Nov 26, 9:19am MT",
    "news": [
     {
      "title": "Before the bell: gold, oil, and Bitcoin skip the Thanksgiving break",
      "link": "https://www.thestreet.com/crypto/markets/before-the-bell-gold-oil-and-bitcoin-skip-the-thanksgiving-break-?.tsrc=rss",
      "when": "Thu Nov 26, 8:50am MT"
+    },
+    {
+     "title": "Bitcoin News: Swiss ETF Debut Meets $7B Options Expiry and US Strategic Reserve Push",
+     "link": "https://cryptonews.com/news/bitcoin-news-7b-options-expiry-swiss-etf-reserve-bill/?.tsrc=rss",
+     "when": "Thu Nov 26, 8:38am MT"
     },
     {
      "title": "Could CleanSpark Actually Climb 286%? Or Is Canaccord Genuity Totally Wrong?",
@@ -439,11 +444,6 @@
      "title": "What TeraWulf (WULF) Long Term Data Center Contracts Mean For Shareholders",
      "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-long-term-data-150921107.html?.tsrc=rss",
      "when": "Thu Nov 26, 8:09am MT"
-    },
-    {
-     "title": "Core Scientific (CORZ) Quit Bitcoin for AI. Was It Worth It?",
-     "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-quit-bitcoin-144324574.html?.tsrc=rss",
-     "when": "Thu Nov 26, 7:43am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -481,16 +481,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.69,
-   "chg_pct": -5.6517143,
-   "chg": -1.6000004,
-   "as_of": "Thu Nov 26, 8:54am MT"
+   "price": 26.6,
+   "chg_pct": -5.9738445,
+   "chg": -1.6900005,
+   "as_of": "Thu Nov 26, 9:04am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.759,
-   "chg_pct": 0.09067928,
-   "chg": 0.09400177,
-   "as_of": "Thu Nov 26, 8:59am MT"
+   "price": 103.772,
+   "chg_pct": 0.10322027,
+   "chg": 0.10700226,
+   "as_of": "Thu Nov 26, 9:09am MT"
   },
   "^GSPC": {
    "price": 7182.78,
