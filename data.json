@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:00:53.392413-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:00am MT",
+ "generated_at": "2026-11-26T09:09:30.240950-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:09am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -98,11 +98,6 @@
      "title": "SpaceX Gets the First U.S. Approval for Data Centers in Space",
      "link": "https://247wallst.com/investing/2026/11/26/spacex-gets-the-first-u-s-approval-for-data-centers-in-space/?.tsrc=rss",
      "when": "Thu Nov 26, 7:28am MT"
-    },
-    {
-     "title": "SpaceX refused $738M in fed grants to give rural homes free Starlink gear. It got what it wanted from Trump in return",
-     "link": "https://finance.yahoo.com/technology/articles/spacex-refused-738m-fed-grants-140000981.html?.tsrc=rss",
-     "when": "Thu Nov 26, 7:00am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -414,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60621.08,
-   "chg_pct": 4.0599275,
-   "chg": 2365.1484,
+   "price": 60584.71,
+   "chg_pct": 3.50902,
+   "chg": 2053.8594,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1218095874048,
+   "mcap": 1219130294272,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -428,7 +423,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:00am MT",
+   "as_of": "Thu Nov 26, 9:09am MT",
    "news": [
     {
      "title": "Before the bell: gold, oil, and Bitcoin skip the Thanksgiving break",
@@ -486,16 +481,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.73,
-   "chg_pct": -5.5162706,
-   "chg": -1.5600014,
-   "as_of": "Thu Nov 26, 8:45am MT"
+   "price": 26.69,
+   "chg_pct": -5.6517143,
+   "chg": -1.6000004,
+   "as_of": "Thu Nov 26, 8:54am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.757,
-   "chg_pct": 0.088750176,
-   "chg": 0.09200287,
-   "as_of": "Thu Nov 26, 8:50am MT"
+   "price": 103.759,
+   "chg_pct": 0.09067928,
+   "chg": 0.09400177,
+   "as_of": "Thu Nov 26, 8:59am MT"
   },
   "^GSPC": {
    "price": 7182.78,
