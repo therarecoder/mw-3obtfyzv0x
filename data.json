@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T11:28:11.569010-07:00",
- "generated_mt": "Thu Nov 26 2026, 11:28am MT",
+ "generated_at": "2026-11-26T11:41:46.345743-07:00",
+ "generated_mt": "Thu Nov 26 2026, 11:41am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -30,7 +30,28 @@
    "pre_pct": null,
    "day_lo": null,
    "day_hi": null,
-   "news": [],
+   "news": [
+    {
+     "title": "Micron Stock Faces Surprising New Threat From Huawei",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-faces-surprising-threat-180348513.html?.tsrc=rss",
+     "when": "Thu Nov 26, 11:03am MT"
+    },
+    {
+     "title": "Micron Stocks Fall 4.53% as TrendForce Cuts 2027 Memory Forecasts",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html?.tsrc=rss",
+     "when": "Thu Nov 26, 10:26am MT"
+    },
+    {
+     "title": "SK Hynix Just Revealed the Next Generation of DRAM. Can It Beat Micron in the Next Memory Supercycle?",
+     "link": "https://247wallst.com/investing/2026/11/26/sk-hynix-just-revealed-the-next-generation-of-dram-can-it-beat-micron-in-the-next-memory-supercycle/?.tsrc=rss",
+     "when": "Thu Nov 26, 9:44am MT"
+    },
+    {
+     "title": "Jim Cramer Says Micron Stock Is \u201cComically Cheap\u201d at About 3 Times Earnings",
+     "link": "https://247wallst.com/investing/2026/11/26/jim-cramer-says-micron-stock-is-comically-cheap-at-about-3-times-earnings/?.tsrc=rss",
+     "when": "Thu Nov 26, 6:53am MT"
+    }
+   ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -59,6 +80,11 @@
    "day_lo": null,
    "day_hi": null,
    "news": [
+    {
+     "title": "Nvidia Now Has 41% of Its Stock Portfolio in SpaceX. Here\u2019s What That Means for Nvidia Shareholders",
+     "link": "https://www.tikr.com/blog/nvidia-now-has-41-of-its-stock-portfolio-in-spacex-heres-what-that-means-for-nvidia-shareholders?ref=yahoofinance&tlnk=yf-261126-gr78h4qh&.tsrc=rss",
+     "when": "Thu Nov 26, 11:12am MT"
+    },
     {
      "title": "SpaceX Gets a Fresh Vote of Confidence From Cathie Wood",
      "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-gets-fresh-vote-confidence-181158897.html?.tsrc=rss",
@@ -373,7 +399,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60627.25,
+   "price": 60535.66,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -469,8 +495,7 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "MU news RSS: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "11/25/2026",
@@ -620,48 +645,59 @@
  "hl": {
   "MU": {
    "stale": [
+    "km:MU",
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 607.11,
-   "oracle": 605.97,
-   "prev": 582.8,
-   "funding": 9.1196e-06,
-   "oi": 266290.4699999999,
-   "oi_usd": 161667607.24169996,
-   "vol": 94663800.41815993,
-   "rsi14": 49.240566751789395,
-   "ema20": 607.8945935694233,
-   "ema50": 613.5110363609112,
+   "mark": 607.1,
+   "oracle": 606.52,
+   "prev": 585.85,
+   "funding": 4.05266e-05,
+   "oi": 266194.042,
+   "oi_usd": 161606402.8982,
+   "vol": 92537687.02459992,
+   "rsi14": 48.77167826203416,
+   "ema20": 607.8479269027566,
+   "ema50": 613.4918206746366,
    "hi24": 624.7,
    "lo24": 587.51
   },
   "SPCX": {
-   "stale": [],
+   "stale": [
+    "vntl:SPACEX"
+   ],
    "market": "xyz:SPCX",
-   "mark": 129.35,
-   "oracle": 129.24,
-   "prev": 124.21,
+   "mark": 129.28,
+   "oracle": 129.27,
+   "prev": 124.22,
    "funding": 6.25e-06,
-   "oi": 902715.42,
-   "oi_usd": 116766239.577,
-   "vol": 58286805.270899996
+   "oi": 902232.1,
+   "oi_usd": 116640565.888,
+   "vol": 55641838.4012,
+   "rsi14": 58.61711893248579,
+   "ema20": 128.46881823741387,
+   "ema50": 127.78492666394982,
+   "hi24": 130.07,
+   "lo24": 124.81
   },
   "TSLA": {
    "stale": [
+    "flx:TSLA",
+    "km:TSLA",
+    "cash:TSLA",
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 381.92,
-   "oracle": 381.7,
-   "prev": 377.17,
+   "mark": 382.11,
+   "oracle": 381.84,
+   "prev": 378.92,
    "funding": 6.25e-06,
-   "oi": 116248.468,
-   "oi_usd": 44397614.89856,
-   "vol": 19043455.20142998,
-   "rsi14": 53.5720600983135,
-   "ema20": 381.48619280948265,
-   "ema50": 379.79538728663147,
+   "oi": 116223.496,
+   "oi_usd": 44410160.05656,
+   "vol": 17615228.11843999,
+   "rsi14": 53.696933861087714,
+   "ema20": 381.4900023332921,
+   "ema50": 379.79695591408245,
    "hi24": 385.24,
    "lo24": 378.5
   },
@@ -682,18 +718,25 @@
   },
   "BTC-USD": {
    "stale": [
-    "hyna:BTC"
+    "flx:BTC",
+    "hyna:BTC",
+    "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 60674.0,
-   "oracle": 60704.0,
-   "prev": 59685.0,
-   "funding": 2.43e-06,
-   "oi": 35467.56972,
-   "oi_usd": 2151959325.19128,
-   "vol": 2399723236.557947
+   "mark": 60585.7,
+   "oracle": 60616.4,
+   "prev": 59652.0,
+   "funding": 1.8604e-06,
+   "oi": 35462.2693,
+   "oi_usd": 2148506409.1290097,
+   "vol": 2359888988.0041223,
+   "rsi14": 54.35241649500195,
+   "ema20": 60491.230272839886,
+   "ema50": 60250.21929901581,
+   "hi24": 61643.0,
+   "lo24": 59679.0
   },
-  "_at": 1795717725
+  "_at": 1795718526
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
