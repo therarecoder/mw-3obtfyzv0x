@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T13:24:05.956910-07:00",
- "generated_mt": "Thu Nov 26 2026, 1:24pm MT",
+ "generated_at": "2026-11-26T13:32:02.131973-07:00",
+ "generated_mt": "Thu Nov 26 2026, 1:32pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -394,7 +394,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60604.61,
+   "price": 60621.59,
    "chg_pct": null,
    "chg": null,
    "lo52": 55149.566,
@@ -640,16 +640,21 @@
  "hl": {
   "MU": {
    "stale": [
-    "km:MU"
+    "mkts:MU"
    ],
    "market": "io:MU",
-   "mark": 611.3,
-   "oracle": 611.49,
-   "prev": 598.36,
+   "mark": 611.54,
+   "oracle": 611.72,
+   "prev": 596.57,
    "funding": 6.25e-06,
-   "oi": 344.248,
-   "oi_usd": 210438.8024,
-   "vol": 759272.35497
+   "oi": 343.106,
+   "oi_usd": 209823.04323999997,
+   "vol": 768466.61578,
+   "rsi14": 52.64309403884177,
+   "ema20": 608.776874530701,
+   "ema50": 613.5144399811569,
+   "hi24": 622.46,
+   "lo24": 601.19
   },
   "SPCX": {
    "stale": [
@@ -659,7 +664,7 @@
   "TSLA": {
    "stale": [
     "flx:TSLA",
-    "km:TSLA"
+    "mkts:TSLA"
    ]
   },
   "LMND": {
@@ -679,11 +684,10 @@
   },
   "BTC-USD": {
    "stale": [
-    "flx:BTC",
-    "hyna:BTC"
+    "flx:BTC"
    ]
   },
-  "_at": 1795724664
+  "_at": 1795725139
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
