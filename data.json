@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:53:43.000373-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:53am MT",
+ "generated_at": "2026-11-26T09:58:46.267775-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:58am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "SK Hynix Just Revealed the Next Generation of DRAM. Can It Beat Micron in the Next Memory Supercycle?",
+     "link": "https://247wallst.com/investing/2026/11/26/sk-hynix-just-revealed-the-next-generation-of-dram-can-it-beat-micron-in-the-next-memory-supercycle/?.tsrc=rss",
+     "when": "Thu Nov 26, 9:44am MT"
+    },
+    {
      "title": "Jim Cramer Says Micron Stock Is \u201cComically Cheap\u201d at About 3 Times Earnings",
      "link": "https://247wallst.com/investing/2026/11/26/jim-cramer-says-micron-stock-is-comically-cheap-at-about-3-times-earnings/?.tsrc=rss",
      "when": "Thu Nov 26, 6:53am MT"
@@ -47,11 +52,6 @@
      "title": "Micron May Now Face a Threat From Two Chinese Rivals but Shouldn\u2019t Sweat It",
      "link": "https://finance.yahoo.com/m/75ebee7a-b584-3441-9bac-c4a6ec75020e/micron-may-now-face-a-threat.html?.tsrc=rss",
      "when": "Thu Nov 26, 6:01am MT"
-    },
-    {
-     "title": "Micron Can\u2019t Stop Sliding. UBS Cut Its Target, but Still Sees 83% Upside",
-     "link": "https://www.tikr.com/blog/micron-cant-stop-sliding-ubs-cut-its-target-but-still-sees-83-upside?ref=yahoofinance&tlnk=yf-261126-5mxg7gm6&.tsrc=rss",
-     "when": "Thu Nov 26, 5:21am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -404,12 +404,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60443.24,
-   "chg_pct": 3.267314,
-   "chg": 1912.3867,
+   "price": 60451.08,
+   "chg_pct": 3.2807086,
+   "chg": 1920.2266,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1216000425984,
+   "mcap": 1216278822912,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -418,7 +418,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:53am MT",
+   "as_of": "Thu Nov 26, 9:58am MT",
    "news": [
     {
      "title": "Galaxy Research Warns Bitcoin Could Fall to $28,200 if June Low Breaks",
@@ -482,10 +482,10 @@
    "as_of": "Thu Nov 26, 9:30am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.784,
-   "chg_pct": 0.11478755,
-   "chg": 0.11899567,
-   "as_of": "Thu Nov 26, 9:43am MT"
+   "price": 103.789,
+   "chg_pct": 0.11961775,
+   "chg": 0.12400055,
+   "as_of": "Thu Nov 26, 9:48am MT"
   },
   "^GSPC": {
    "price": 7182.78,
@@ -500,7 +500,9 @@
    "as_of": "Wed Nov 25, 3:15pm MT"
   }
  },
- "errors": [],
+ "errors": [
+  "Hyperliquid snapshot: unavailable"
+ ],
  "treasury": {
   "date": "11/25/2026",
   "3 Mo": 4.34,
@@ -645,90 +647,6 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
- },
- "hl": {
-  "MU": {
-   "stale": [
-    "km:MU",
-    "mkts:MU"
-   ],
-   "market": "xyz:MU",
-   "mark": 605.76,
-   "oracle": 606.99,
-   "prev": 554.58,
-   "funding": -4.89335e-05,
-   "oi": 266747.2560000001,
-   "oi_usd": 161584817.79456007,
-   "vol": 115506067.41760989
-  },
-  "SPCX": {
-   "stale": [],
-   "market": "xyz:SPCX",
-   "mark": 129.33,
-   "oracle": 129.33,
-   "prev": 119.69,
-   "funding": -2.3762e-06,
-   "oi": 902547.3000000002,
-   "oi_usd": 116726442.30900003,
-   "vol": 102769196.60070004
-  },
-  "TSLA": {
-   "stale": [
-    "flx:TSLA",
-    "km:TSLA",
-    "cash:TSLA",
-    "mkts:TSLA"
-   ],
-   "market": "xyz:TSLA",
-   "mark": 381.66,
-   "oracle": 381.91,
-   "prev": 365.74,
-   "funding": 6.25e-06,
-   "oi": 116106.24,
-   "oi_usd": 44313107.558400005,
-   "vol": 25086104.276350018,
-   "rsi14": 52.2645510565646,
-   "ema20": 381.39004886798307,
-   "ema50": 379.61693713264674,
-   "hi24": 385.24,
-   "lo24": 364.95
-  },
-  "LMND": {
-   "stale": []
-  },
-  "UPST": {
-   "stale": []
-  },
-  "UMAC": {
-   "stale": []
-  },
-  "BLZE": {
-   "stale": []
-  },
-  "OSCR": {
-   "stale": []
-  },
-  "BTC-USD": {
-   "stale": [
-    "flx:BTC",
-    "hyna:BTC",
-    "cash:BTC"
-   ],
-   "market": "BTC",
-   "mark": 60497.0,
-   "oracle": 60529.5,
-   "prev": 58591.0,
-   "funding": -5.2678e-06,
-   "oi": 35285.46528,
-   "oi_usd": 2134664793.04416,
-   "vol": 2914222718.784643,
-   "rsi14": 52.55386417016571,
-   "ema20": 60478.554637567926,
-   "ema50": 60224.68111174175,
-   "hi24": 61643.0,
-   "lo24": 58440.0
-  },
-  "_at": 1795712025
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
