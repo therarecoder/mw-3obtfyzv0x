@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T09:19:31.261946-07:00",
- "generated_mt": "Thu Nov 26 2026, 9:19am MT",
+ "generated_at": "2026-11-26T09:24:34.080700-07:00",
+ "generated_mt": "Thu Nov 26 2026, 9:24am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -409,12 +409,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60537.28,
-   "chg_pct": 3.4279864,
-   "chg": 2006.4297,
+   "price": 60416.98,
+   "chg_pct": 3.2224524,
+   "chg": 1886.1289,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1217627291648,
+   "mcap": 1215166676992,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -423,8 +423,13 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 9:19am MT",
+   "as_of": "Thu Nov 26, 9:23am MT",
    "news": [
+    {
+     "title": "BTC News Today: US Bitcoin Strategic Reserve Bill Moves Closer as BTC Reclaims $60K",
+     "link": "https://www.coinspeaker.com/btc-news-today-us-bitcoin-strategic-reserve-bill-moves-closer-as-btc-reclaims-60k/?.tsrc=rss",
+     "when": "Thu Nov 26, 9:09am MT"
+    },
     {
      "title": "Before the bell: gold, oil, and Bitcoin skip the Thanksgiving break",
      "link": "https://www.thestreet.com/crypto/markets/before-the-bell-gold-oil-and-bitcoin-skip-the-thanksgiving-break-?.tsrc=rss",
@@ -439,11 +444,6 @@
      "title": "Could CleanSpark Actually Climb 286%? Or Is Canaccord Genuity Totally Wrong?",
      "link": "https://www.tikr.com/blog/could-cleanspark-actually-climb-286-or-is-canaccord-genuity-totally-wrong?ref=yahoofinance&tlnk=yf-261126-9p928vf7&.tsrc=rss",
      "when": "Thu Nov 26, 8:18am MT"
-    },
-    {
-     "title": "What TeraWulf (WULF) Long Term Data Center Contracts Mean For Shareholders",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-long-term-data-150921107.html?.tsrc=rss",
-     "when": "Thu Nov 26, 8:09am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -481,16 +481,16 @@
    "as_of": "Wed Nov 25, 12:59pm MT"
   },
   "^VIX": {
-   "price": 26.6,
-   "chg_pct": -5.9738445,
-   "chg": -1.6900005,
-   "as_of": "Thu Nov 26, 9:04am MT"
+   "price": 26.61,
+   "chg_pct": -5.9363966,
+   "chg": -1.6800003,
+   "as_of": "Thu Nov 26, 9:09am MT"
   },
   "DX-Y.NYB": {
-   "price": 103.772,
-   "chg_pct": 0.10322027,
-   "chg": 0.10700226,
-   "as_of": "Thu Nov 26, 9:09am MT"
+   "price": 103.771,
+   "chg_pct": 0.10225615,
+   "chg": 0.10600281,
+   "as_of": "Thu Nov 26, 9:14am MT"
   },
   "^GSPC": {
    "price": 7182.78,
