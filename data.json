@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-26T14:04:19.548322-07:00",
- "generated_mt": "Thu Nov 26 2026, 2:04pm MT",
- "market_open": true,
+ "generated_at": "2026-11-26T14:33:02.618828-07:00",
+ "generated_mt": "Thu Nov 26 2026, 2:33pm MT",
+ "market_open": false,
  "watchlist": [
   {
    "symbol": "MU",
@@ -17,22 +17,25 @@
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
    "price": 601.25,
-   "chg_pct": -4.57453,
-   "chg": -28.8229,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 221.69,
    "hi52": 1255.0,
-   "mcap": 682379247616,
-   "pe": 8.088927,
-   "fpe": 2.933074,
-   "post": 615.26,
-   "post_pct": 2.3301473,
+   "mcap": null,
+   "pe": null,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 548.1301,
-   "day_hi": 604.94,
-   "next_earnings": "Thu Dec 17, 2026",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
+    {
+     "title": "Why It\u2019s Hard to Write Off Micron (MU) Even with a Memory Peak in Sight",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-hard-write-off-micron-210000375.html?.tsrc=rss",
+     "when": "Thu Nov 26, 2:00pm MT"
+    },
     {
      "title": "Micron Stock Faces Surprising New Threat From Huawei",
      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-faces-surprising-threat-180348513.html?.tsrc=rss",
@@ -47,11 +50,6 @@
      "title": "SK Hynix Just Revealed the Next Generation of DRAM. Can It Beat Micron in the Next Memory Supercycle?",
      "link": "https://247wallst.com/investing/2026/11/26/sk-hynix-just-revealed-the-next-generation-of-dram-can-it-beat-micron-in-the-next-memory-supercycle/?.tsrc=rss",
      "when": "Thu Nov 26, 9:44am MT"
-    },
-    {
-     "title": "Jim Cramer Says Micron Stock Is \u201cComically Cheap\u201d at About 3 Times Earnings",
-     "link": "https://247wallst.com/investing/2026/11/26/jim-cramer-says-micron-stock-is-comically-cheap-at-about-3-times-earnings/?.tsrc=rss",
-     "when": "Thu Nov 26, 6:53am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -68,21 +66,19 @@
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
    "price": 127.44,
-   "chg_pct": 1.29561,
-   "chg": 1.63,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 1730770894848,
-   "pe": 554.087,
-   "fpe": 46.47143,
-   "post": 128.96,
-   "post_pct": 1.1927215,
+   "mcap": null,
+   "pe": null,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 113.93,
-   "day_hi": 128.183,
-   "next_earnings": "Tue Feb 9, 2027 (est.)",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "SpaceX Is a Great Company. Is It a Great Stock at This Price?",
@@ -115,21 +111,19 @@
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
    "price": 380.14,
-   "chg_pct": -1.1802,
-   "chg": -4.53998,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 297.38,
    "hi52": 498.83,
-   "mcap": 1502601543680,
-   "pe": 417.73627,
-   "fpe": 176.05432,
-   "post": 383.23,
-   "post_pct": 0.81285745,
+   "mcap": null,
+   "pe": null,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 357.64,
-   "day_hi": 383.7299,
-   "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Tesla Stocks Slip 1.18% as EU Delays Self-Driving Vote to December 15",
@@ -164,21 +158,19 @@
    ],
    "watch": "Price & news",
    "price": 37.99,
-   "chg_pct": 5.73337,
-   "chg": 2.06,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 33.88,
    "hi52": 99.9,
-   "mcap": 2960227072,
+   "mcap": null,
    "pe": null,
-   "fpe": -43.666668,
-   "post": 38.0,
-   "post_pct": 0.026318297,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 33.88,
-   "day_hi": 38.575,
-   "next_earnings": "Thu Feb 18, 2027 (est.)",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Where Lemonade Goes After A 53% Drop",
@@ -214,21 +206,19 @@
    ],
    "watch": "Price, yields & news",
    "price": 17.26,
-   "chg_pct": 2.92188,
-   "chg": 0.49,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 15.541,
    "hi52": 52.1,
-   "mcap": 1707163392,
-   "pe": 28.295082,
-   "fpe": 5.870748,
-   "post": 17.36,
-   "post_pct": 0.57937646,
+   "mcap": null,
+   "pe": null,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 15.5903,
-   "day_hi": 17.6,
-   "next_earnings": "Tue Feb 9, 2027 (est.)",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Upstart Holdings, Inc. (UPST) Is a Trending Stock: Facts to Know Before Betting on It",
@@ -263,20 +253,19 @@
    ],
    "watch": "Price & news",
    "price": 9.07,
-   "chg_pct": 2.3702,
-   "chg": 0.21,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 7.94,
    "hi52": 34.926,
-   "mcap": 470839136,
+   "mcap": null,
    "pe": null,
-   "fpe": -122.56756,
-   "post": 9.2,
-   "post_pct": 1.4332979,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 7.94,
-   "day_hi": 9.36,
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Unusual Machines Is Down 47% in a Month. Can UMAC Stock Hit Oppenheimer\u2019s $30 Target by 2030?",
@@ -311,21 +300,19 @@
    ],
    "watch": "Price & news",
    "price": 6.77,
-   "chg_pct": -6.49171,
-   "chg": -0.47,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 427864000,
+   "mcap": null,
    "pe": null,
-   "fpe": 21.838709,
-   "post": 6.9176,
-   "post_pct": 2.1802094,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 6.4,
-   "day_hi": 6.95,
-   "next_earnings": "Tue Feb 23, 2027 (est.)",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Backblaze (BLZE) Stock Is Down 10.5% Today in AI-Driven Tech Selloff",
@@ -361,21 +348,19 @@
    ],
    "watch": "Price & news",
    "price": 27.12,
-   "chg_pct": 4.06754,
-   "chg": 1.06,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 8425804800,
-   "pe": 12.053333,
-   "fpe": 10.633126,
-   "post": 27.4,
-   "post_pct": 1.0324439,
+   "mcap": null,
+   "pe": null,
+   "fpe": null,
+   "post": null,
+   "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 24.75,
-   "day_hi": 27.265,
-   "next_earnings": "Wed Feb 10, 2027",
-   "as_of": "Wed Nov 25, 2:00pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
     {
      "title": "Oscar Health (OSCR) Stock May Still Be A Bargain Despite Raised Outlook",
@@ -409,22 +394,26 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60712.09,
-   "chg_pct": 0.9146491,
-   "chg": 550.26953,
+   "price": 60865.73,
+   "chg_pct": null,
+   "chg": null,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1221799182336,
+   "mcap": null,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 60040.082,
-   "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 2:04pm MT",
+   "day_lo": null,
+   "day_hi": null,
    "news": [
+    {
+     "title": "Bitcoin, XRP, Ethereum face brutal crash risk as key levels crack",
+     "link": "https://www.thestreet.com/crypto/markets/bitcoin-xrp-ethereum-face-brutal-crash-risk-as-key-levels-crack?.tsrc=rss",
+     "when": "Thu Nov 26, 2:00pm MT"
+    },
     {
      "title": "Is Bitcoin a Good Investment for Building Wealth After a 50% Drop?",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/11/26/is-bitcoin-a-good-investment-for-building-wealth-after-a-50-drop/?.tsrc=rss",
@@ -439,11 +428,6 @@
      "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
      "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery?.tsrc=rss",
      "when": "Thu Nov 26, 11:15am MT"
-    },
-    {
-     "title": "Why Strategy Can Rebound to $175 in 2027 Even If Bitcoin Stays Below Peak",
-     "link": "https://247wallst.com/investing/2026/11/26/why-strategy-can-rebound-to-175-in-2027-even-if-bitcoin-stays-below-peak/?.tsrc=rss",
-     "when": "Thu Nov 26, 10:45am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -451,62 +435,62 @@
  ],
  "macro": {
   "SMH": {
-   "price": 422.46,
-   "chg_pct": -1.00527,
-   "chg": -4.29001,
-   "as_of": "Wed Nov 25, 2:00pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^TNX": {
-   "price": 4.848,
-   "chg_pct": -1.1419296,
-   "chg": -0.056000233,
-   "as_of": "Wed Nov 25, 12:59pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^TYX": {
-   "price": 5.2349997,
-   "chg_pct": -1.0771005,
-   "chg": -0.05700016,
-   "as_of": "Wed Nov 25, 12:59pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^FVX": {
-   "price": 4.66,
-   "chg_pct": -1.1035664,
-   "chg": -0.052000046,
-   "as_of": "Wed Nov 25, 12:59pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^IRX": {
-   "price": 4.1549997,
-   "chg_pct": -0.31191188,
-   "chg": -0.013000488,
-   "as_of": "Wed Nov 25, 12:59pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^VIX": {
-   "price": 26.8,
-   "chg_pct": -5.2668843,
-   "chg": -1.4900017,
-   "as_of": "Thu Nov 26, 9:30am MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "DX-Y.NYB": {
-   "price": 103.775,
-   "chg_pct": 0.106111616,
-   "chg": 0.11000061,
-   "as_of": "Thu Nov 26, 1:54pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^GSPC": {
-   "price": 7182.78,
-   "chg_pct": -0.25426787,
-   "chg": -18.310059,
-   "as_of": "Wed Nov 25, 2:32pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   },
   "^NDX": {
-   "price": 26046.896,
-   "chg_pct": -0.63809574,
-   "chg": -167.27148,
-   "as_of": "Wed Nov 25, 3:15pm MT"
+   "price": null,
+   "chg_pct": null,
+   "chg": null,
+   "as_of": null
   }
  },
  "errors": [
-  "Hyperliquid snapshot: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "11/25/2026",
@@ -652,6 +636,41 @@
    "window": "2026-09-30T20:00Z (Sep 30 2pm MT) to 2026-10-10T03:55Z",
    "count": 36
   }
+ },
+ "hl": {
+  "MU": {
+   "stale": []
+  },
+  "SPCX": {
+   "stale": []
+  },
+  "TSLA": {
+   "stale": [
+    "flx:TSLA"
+   ]
+  },
+  "LMND": {
+   "stale": []
+  },
+  "UPST": {
+   "stale": []
+  },
+  "UMAC": {
+   "stale": []
+  },
+  "BLZE": {
+   "stale": []
+  },
+  "OSCR": {
+   "stale": []
+  },
+  "BTC-USD": {
+   "stale": [
+    "flx:BTC",
+    "hyna:BTC"
+   ]
+  },
+  "_at": 1795728800
  },
  "xdrivers": {
   "generated_mt": "Thu Nov 26, 7:30am MT",
