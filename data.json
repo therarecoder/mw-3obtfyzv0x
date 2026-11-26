@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-26T11:00:44.808245-07:00",
- "generated_mt": "Thu Nov 26 2026, 11:00am MT",
+ "generated_at": "2026-11-26T11:12:26.343654-07:00",
+ "generated_mt": "Thu Nov 26 2026, 11:12am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Wed Nov 25, 2:00pm MT",
    "news": [
     {
+     "title": "Micron Stock Faces Surprising New Threat From Huawei",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-faces-surprising-threat-180348513.html?.tsrc=rss",
+     "when": "Thu Nov 26, 11:03am MT"
+    },
+    {
      "title": "Micron Stocks Fall 4.53% as TrendForce Cuts 2027 Memory Forecasts",
      "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html?.tsrc=rss",
      "when": "Thu Nov 26, 10:26am MT"
@@ -47,11 +52,6 @@
      "title": "Jim Cramer Says Micron Stock Is \u201cComically Cheap\u201d at About 3 Times Earnings",
      "link": "https://247wallst.com/investing/2026/11/26/jim-cramer-says-micron-stock-is-comically-cheap-at-about-3-times-earnings/?.tsrc=rss",
      "when": "Thu Nov 26, 6:53am MT"
-    },
-    {
-     "title": "Is Micron Stock a Buy After HPE Said Memory Will Stay Scarce Into 2028?",
-     "link": "https://www.fool.com/investing/2026/11/26/is-micron-stock-a-buy-after-hpe-said-memory-will-stay-scarce-into-2028/?.tsrc=rss",
-     "when": "Thu Nov 26, 6:37am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -404,12 +404,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 60475.99,
-   "chg_pct": 1.6019288,
-   "chg": 953.5078,
+   "price": 60450.83,
+   "chg_pct": 1.3409988,
+   "chg": 799.91797,
    "lo52": 55149.566,
    "hi52": 97860.6,
-   "mcap": 1216223641600,
+   "mcap": 1217226342400,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -418,7 +418,7 @@
    "pre_pct": null,
    "day_lo": 60040.082,
    "day_hi": 61040.945,
-   "as_of": "Thu Nov 26, 11:00am MT",
+   "as_of": "Thu Nov 26, 11:12am MT",
    "news": [
     {
      "title": "Why Strategy Can Rebound to $175 in 2027 Even If Bitcoin Stays Below Peak",
@@ -485,7 +485,7 @@
    "price": 103.777,
    "chg_pct": 0.10803985,
    "chg": 0.11199951,
-   "as_of": "Thu Nov 26, 10:50am MT"
+   "as_of": "Thu Nov 26, 11:02am MT"
   },
   "^GSPC": {
    "price": 7182.78,
