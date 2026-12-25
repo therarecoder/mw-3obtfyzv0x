@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:46:36.213800-07:00",
- "generated_mt": "Fri Dec 25 2026, 12:46pm MT",
+ "generated_at": "2026-12-25T12:57:11.393934-07:00",
+ "generated_mt": "Fri Dec 25 2026, 12:57pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49400.9,
-   "chg_pct": 2.2101376,
-   "chg": 1068.2188,
+   "price": 49424.02,
+   "chg_pct": 2.257975,
+   "chg": 1091.3398,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 994922135552,
+   "mcap": 995038461952,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,8 +429,13 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 12:46pm MT",
+   "as_of": "Fri Dec 25, 12:57pm MT",
    "news": [
+    {
+     "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
+     "link": "https://www.cryptoprowl.com/releases/two-thirds-of-us-crypto-etfs-earn-too-little-to-break-even-8542?.tsrc=rss",
+     "when": "Fri Dec 25, 12:37pm MT"
+    },
     {
      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
      "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss",
@@ -440,11 +445,6 @@
      "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
      "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
      "when": "Fri Dec 25, 11:03am MT"
-    },
-    {
-     "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
-     "when": "Fri Dec 25, 10:53am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 755.56,
-   "oracle": 755.72,
-   "prev": 757.05,
+   "mark": 755.75,
+   "oracle": 755.71,
+   "prev": 756.55,
    "funding": 6.25e-06,
-   "oi": 102460.276,
-   "oi_usd": 77414886.13455999,
-   "vol": 7188882.488519998,
-   "rsi14": 40.81024459625658,
-   "ema20": 758.2755006026405,
-   "ema50": 762.7736486450244,
+   "oi": 102463.028,
+   "oi_usd": 77436433.411,
+   "vol": 7124413.183739999,
+   "rsi14": 41.28767036397234,
+   "ema20": 758.2955006026405,
+   "ema50": 762.7818839391421,
    "hi24": 763.27,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.51,
-   "oracle": 154.48,
-   "prev": 154.67,
-   "funding": 1.20116e-05,
-   "oi": 923472.38,
-   "oi_usd": 142685717.43379998,
-   "vol": 6300317.028000002,
-   "rsi14": 47.57694613012598,
-   "ema20": 154.54686547342536,
-   "ema50": 154.6528131349985,
+   "mark": 154.49,
+   "oracle": 154.49,
+   "prev": 154.71,
+   "funding": 9.0693e-06,
+   "oi": 923611.1200000001,
+   "oi_usd": 142688681.92880002,
+   "vol": 6204109.8826,
+   "rsi14": 47.19966667295931,
+   "ema20": 154.5449607115206,
+   "ema50": 154.652028821273,
    "hi24": 155.33,
    "lo24": 153.86
   },
@@ -697,14 +697,14 @@
    "market": "xyz:TSLA",
    "mark": 391.01,
    "oracle": 391.01,
-   "prev": 392.1,
+   "prev": 391.97,
    "funding": 6.25e-06,
-   "oi": 143017.96,
-   "oi_usd": 55921452.53959999,
-   "vol": 1727312.14243,
-   "rsi14": 41.676353576252545,
-   "ema20": 391.73057391003465,
-   "ema50": 392.33372698895585,
+   "oi": 143017.886,
+   "oi_usd": 55921423.60486,
+   "vol": 1722717.4297700003,
+   "rsi14": 41.76880923308066,
+   "ema20": 391.731526290987,
+   "ema50": 392.3341191458186,
    "hi24": 392.89,
    "lo24": 390.09
   },
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49417.0,
-   "oracle": 49434.0,
-   "prev": 48349.0,
+   "mark": 49436.0,
+   "oracle": 49453.9,
+   "prev": 48344.0,
    "funding": 1.25e-05,
-   "oi": 49800.39758,
-   "oi_usd": 2460986247.21086,
-   "vol": 2757323623.678159,
-   "rsi14": 51.18296449594283,
-   "ema20": 49517.93749230814,
-   "ema50": 48824.7680886677,
+   "oi": 49766.1476,
+   "oi_usd": 2460239272.7535996,
+   "vol": 2749223155.2250433,
+   "rsi14": 51.494509573800045,
+   "ema20": 49519.27082564148,
+   "ema50": 48825.31710827554,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798227999
+  "_at": 1798228634
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
