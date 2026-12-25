@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T09:39:30.496169-07:00",
- "generated_mt": "Fri Dec 25 2026, 9:39am MT",
+ "generated_at": "2026-12-25T09:44:35.775307-07:00",
+ "generated_mt": "Fri Dec 25 2026, 9:44am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -85,6 +85,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "So Your Kid Owns SpaceX Stock in a Trump Account. Now What?",
+     "link": "https://www.fool.com/investing/2026/12/25/so-your-kid-owns-spacex-stock-in-a-trump-account-what-now/?.tsrc=rss",
+     "when": "Fri Dec 25, 9:35am MT"
+    },
+    {
      "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
      "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone?.tsrc=rss",
      "when": "Fri Dec 25, 8:07am MT"
@@ -98,11 +103,6 @@
      "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
      "link": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/?.tsrc=rss",
      "when": "Fri Dec 25, 7:26am MT"
-    },
-    {
-     "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-     "link": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/?.tsrc=rss",
-     "when": "Fri Dec 25, 7:22am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49350.62,
-   "chg_pct": -0.82804745,
-   "chg": -412.0586,
+   "price": 49353.06,
+   "chg_pct": -0.8231492,
+   "chg": -409.6211,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 993703428096,
+   "mcap": 993746419712,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,7 +424,7 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 9:39am MT",
+   "as_of": "Fri Dec 25, 9:44am MT",
    "news": [
     {
      "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 755.05,
-   "oracle": 754.59,
+   "mark": 754.61,
+   "oracle": 754.61,
    "prev": 769.82,
-   "funding": 2.04897e-05,
+   "funding": 1.67261e-05,
    "oi": 102695.746,
-   "oi_usd": 77540423.0173,
-   "vol": 12727610.088520007,
-   "rsi14": 39.615675008151065,
-   "ema20": 759.2099924375227,
-   "ema50": 763.6607079852683,
+   "oi_usd": 77495236.88906,
+   "vol": 12731417.75182001,
+   "rsi14": 38.42716956788595,
+   "ema20": 759.1604686279989,
+   "ema50": 763.6403158284056,
    "hi24": 771.44,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.18,
+   "mark": 154.15,
    "oracle": 154.12,
    "prev": 156.29,
-   "funding": 6.4498e-06,
-   "oi": 921186.58,
-   "oi_usd": 142028546.9044,
-   "vol": 12051784.376300005,
-   "rsi14": 41.46101421805123,
-   "ema20": 154.58631849460838,
-   "ema50": 154.67497418605882,
+   "funding": 6.25e-06,
+   "oi": 921179.74,
+   "oi_usd": 141999856.921,
+   "vol": 12053675.674100008,
+   "rsi14": 40.70328661841203,
+   "ema20": 154.58250897079887,
+   "ema50": 154.6734055586078,
    "hi24": 156.48,
    "lo24": 153.86
   },
@@ -695,16 +695,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.08,
-   "oracle": 390.81,
+   "mark": 391.09,
+   "oracle": 390.85,
    "prev": 394.35,
-   "funding": 2.12589e-05,
-   "oi": 142731.732,
-   "oi_usd": 55819525.75055999,
-   "vol": 3923856.8906800025,
-   "rsi14": 41.27388584948122,
-   "ema20": 391.966249994408,
-   "ema50": 392.4893306423137,
+   "funding": 2.15692e-05,
+   "oi": 142733.382,
+   "oi_usd": 55821598.36638,
+   "vol": 3929924.887960002,
+   "rsi14": 41.44160903260396,
+   "ema20": 391.96815475631274,
+   "ema50": 392.4901149560392,
    "hi24": 395.14,
    "lo24": 390.09
   },
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49357.0,
-   "oracle": 49374.0,
+   "mark": 49361.0,
+   "oracle": 49378.0,
    "prev": 49727.0,
    "funding": 1.25e-05,
-   "oi": 49457.65046,
-   "oi_usd": 2441081253.75422,
-   "vol": 3079841879.6668453,
-   "rsi14": 50.36464487843372,
-   "ema20": 49533.988689995684,
-   "ema50": 48740.62274958877,
+   "oi": 49457.4593399999,
+   "oi_usd": 2441269650.481735,
+   "vol": 3081346718.4302044,
+   "rsi14": 50.22768284074352,
+   "ema20": 49533.32202332901,
+   "ema50": 48740.34823978485,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798216774
+  "_at": 1798217079
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
