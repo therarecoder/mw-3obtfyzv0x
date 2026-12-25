@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T09:50:04.754367-07:00",
- "generated_mt": "Fri Dec 25 2026, 9:50am MT",
+ "generated_at": "2026-12-25T09:56:10.021186-07:00",
+ "generated_mt": "Fri Dec 25 2026, 9:56am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -137,6 +137,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+     "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/?.tsrc=rss",
+     "when": "Fri Dec 25, 9:42am MT"
+    },
+    {
      "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
      "link": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/?.tsrc=rss",
      "when": "Fri Dec 25, 7:07am MT"
@@ -145,11 +150,6 @@
      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
      "link": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
      "when": "Fri Dec 25, 2:30am MT"
-    },
-    {
-     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-     "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss",
-     "when": "Thu Dec 24, 8:05pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49395.45,
-   "chg_pct": -0.7379636,
-   "chg": -367.23047,
+   "price": 49434.88,
+   "chg_pct": -0.6587281,
+   "chg": -327.80078,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 993417560064,
+   "mcap": 994915909632,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,7 +424,7 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 9:50am MT",
+   "as_of": "Fri Dec 25, 9:56am MT",
    "news": [
     {
      "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 754.76,
-   "oracle": 754.62,
+   "mark": 754.9,
+   "oracle": 754.66,
    "prev": 769.4,
-   "funding": 1.37451e-05,
-   "oi": 102679.02,
-   "oi_usd": 77498017.13520001,
-   "vol": 11199201.045390004,
-   "rsi14": 38.889782151649385,
-   "ema20": 759.1795162470464,
-   "ema50": 763.6481589656605,
+   "funding": 1.22106e-05,
+   "oi": 102666.838,
+   "oi_usd": 77503196.0062,
+   "vol": 11205707.810130004,
+   "rsi14": 39.570812302270355,
+   "ema20": 759.2080876756179,
+   "ema50": 763.6599236715429,
    "hi24": 771.44,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.15,
+   "mark": 154.16,
    "oracle": 154.13,
    "prev": 156.45,
    "funding": 6.25e-06,
-   "oi": 921082.92,
-   "oi_usd": 141984932.118,
-   "vol": 10907555.761900002,
-   "rsi14": 40.70328661841203,
-   "ema20": 154.58250897079887,
-   "ema50": 154.6734055586078,
+   "oi": 921083.08,
+   "oi_usd": 141994167.6128,
+   "vol": 10909337.735900002,
+   "rsi14": 40.894551588892284,
+   "ema20": 154.58346135175123,
+   "ema50": 154.67379771547056,
    "hi24": 156.48,
    "lo24": 153.86
   },
@@ -695,16 +695,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.19,
-   "oracle": 390.9,
+   "mark": 391.29,
+   "oracle": 390.96,
    "prev": 394.36,
-   "funding": 2.21188e-05,
-   "oi": 142717.7,
-   "oi_usd": 55829737.063,
-   "vol": 3918099.7100100014,
-   "rsi14": 42.58937189769136,
-   "ema20": 391.98148808964606,
-   "ema50": 392.4956051521176,
+   "funding": 2.33961e-05,
+   "oi": 142715.486,
+   "oi_usd": 55843142.516940005,
+   "vol": 3922033.483140001,
+   "rsi14": 43.4601003132885,
+   "ema20": 391.99196428012226,
+   "ema50": 392.49991887760785,
    "hi24": 395.14,
    "lo24": 390.09
   },
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49408.0,
-   "oracle": 49427.2,
+   "mark": 49435.1,
+   "oracle": 49451.3,
    "prev": 49784.0,
    "funding": 1.25e-05,
-   "oi": 49461.23402,
-   "oi_usd": 2443780650.4601603,
-   "vol": 3039745369.817979,
-   "rsi14": 51.30395219587344,
-   "ema20": 49538.464880471874,
-   "ema50": 48742.465886843675,
+   "oi": 49415.30256,
+   "oi_usd": 2442850423.5838556,
+   "vol": 3052018007.238778,
+   "rsi14": 52.11039400549143,
+   "ema20": 49542.17916618616,
+   "ema50": 48743.99529860838,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798217408
+  "_at": 1798217773
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
