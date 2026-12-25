@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T10:58:06.073989-07:00",
- "generated_mt": "Fri Dec 25 2026, 10:58am MT",
+ "generated_at": "2026-12-25T11:07:51.329435-07:00",
+ "generated_mt": "Fri Dec 25 2026, 11:07am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -85,6 +85,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "SpaceX's $74 Billion AI Bet Is Only Phase One. Musk's Next Phase Is Even Bigger.",
+     "link": "https://finance.yahoo.com/technology/ai/articles/spacexs-74-billion-ai-bet-180000620.html?.tsrc=rss",
+     "when": "Fri Dec 25, 11:00am MT"
+    },
+    {
      "title": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
      "link": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/?.tsrc=rss",
      "when": "Fri Dec 25, 10:17am MT"
@@ -98,11 +103,6 @@
      "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone",
      "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone?.tsrc=rss",
      "when": "Fri Dec 25, 8:07am MT"
-    },
-    {
-     "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-     "link": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076?.tsrc=rss",
-     "when": "Fri Dec 25, 7:34am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49341.79,
-   "chg_pct": -0.48286483,
-   "chg": -239.41016,
+   "price": 49329.53,
+   "chg_pct": 1.3767922,
+   "chg": 669.9414,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 992714489856,
+   "mcap": 993467826176,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,8 +424,13 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 10:58am MT",
+   "as_of": "Fri Dec 25, 11:07am MT",
    "news": [
+    {
+     "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
+     "when": "Fri Dec 25, 10:53am MT"
+    },
     {
      "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
@@ -440,11 +445,6 @@
      "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse\u2014I Can\u2019t Stop Buying the Torque",
      "link": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss",
      "when": "Fri Dec 25, 8:13am MT"
-    },
-    {
-     "title": "What Has Bitcoin Historically Done in the 30 Days After Christmas?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/what-has-bitcoin-historically-done-in-the-30-days-after-christmas/?.tsrc=rss",
-     "when": "Fri Dec 25, 7:25am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 755.67,
-   "oracle": 755.33,
-   "prev": 760.35,
-   "funding": 8.4207e-06,
-   "oi": 102509.406,
-   "oi_usd": 77463282.83202,
-   "vol": 8735295.017390007,
-   "rsi14": 41.062917770234776,
-   "ema20": 758.8695943507037,
-   "ema50": 763.3593038505984,
+   "mark": 755.94,
+   "oracle": 755.49,
+   "prev": 758.83,
+   "funding": 2.70464e-05,
+   "oi": 102496.268,
+   "oi_usd": 77481028.83192,
+   "vol": 8050314.910639998,
+   "rsi14": 41.68285976429952,
+   "ema20": 758.5879947171827,
+   "ema50": 763.0591604331076,
    "hi24": 763.27,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.27,
-   "oracle": 154.23,
-   "prev": 155.04,
-   "funding": 6.25e-06,
-   "oi": 922079.0199999999,
-   "oi_usd": 142249130.4154,
-   "vol": 8359964.842200001,
-   "rsi14": 42.85083663892217,
-   "ema20": 154.55437974532083,
-   "ema50": 154.65958822269013,
+   "mark": 154.34,
+   "oracle": 154.25,
+   "prev": 155.06,
+   "funding": 1.476e-05,
+   "oi": 922806.2400000001,
+   "oi_usd": 142425915.0816,
+   "vol": 7423627.3857,
+   "rsi14": 44.790775452030395,
+   "ema20": 154.53931437582446,
+   "ema50": 154.649741875176,
    "hi24": 155.33,
    "lo24": 153.86
   },
@@ -695,17 +695,17 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.29,
-   "oracle": 391.22,
-   "prev": 393.25,
+   "mark": 391.07,
+   "oracle": 391.2,
+   "prev": 393.06,
    "funding": 6.25e-06,
-   "oi": 143058.0139999999,
-   "oi_usd": 55977170.29805997,
-   "vol": 2037441.2648399998,
-   "rsi14": 43.17300382234032,
-   "ema20": 391.90615444860646,
-   "ema50": 392.44536725168473,
-   "hi24": 393.49,
+   "oi": 143066.168,
+   "oi_usd": 55948886.31976,
+   "vol": 1854331.16285,
+   "rsi14": 41.12676946826508,
+   "ema20": 391.81794975835373,
+   "ema50": 392.3886130449267,
+   "hi24": 392.89,
    "lo24": 390.09
   },
   "LMND": {
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49347.0,
-   "oracle": 49363.4,
-   "prev": 49578.0,
+   "mark": 49337.0,
+   "oracle": 49354.4,
+   "prev": 49199.0,
    "funding": 1.25e-05,
-   "oi": 49903.4608,
-   "oi_usd": 2462586080.0976,
-   "vol": 3003779107.188736,
-   "rsi14": 49.78205083427818,
-   "ema20": 49530.052989523436,
-   "ema50": 48770.08118237945,
+   "oi": 49883.5474000001,
+   "oi_usd": 2461104578.073805,
+   "vol": 2955242762.5845766,
+   "rsi14": 49.520583746406245,
+   "ema20": 49514.59754880285,
+   "ema50": 48794.81914115314,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798221489
+  "_at": 1798222075
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
