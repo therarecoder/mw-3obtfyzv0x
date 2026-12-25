@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T12:37:50.319981-07:00",
- "generated_mt": "Fri Dec 25 2026, 12:37pm MT",
+ "generated_at": "2026-12-25T12:46:36.213800-07:00",
+ "generated_mt": "Fri Dec 25 2026, 12:46pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49418.74,
-   "chg_pct": 2.2470481,
-   "chg": 1086.0586,
+   "price": 49400.9,
+   "chg_pct": 2.2101376,
+   "chg": 1068.2188,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 995217506304,
+   "mcap": 994922135552,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,8 +429,13 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 12:37pm MT",
+   "as_of": "Fri Dec 25, 12:46pm MT",
    "news": [
+    {
+     "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms",
+     "link": "https://www.cryptoprowl.com/releases/china-moves-to-expand-bitcoin-mining-ban-to-hardware-makers-repair-firms-8540?.tsrc=rss",
+     "when": "Fri Dec 25, 12:32pm MT"
+    },
     {
      "title": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls",
      "link": "https://www.fool.com/investing/2026/12/25/shark-tank-star-kevin-o-leary-just-issued-a-blunt-warning-to-the-bitcoin-bulls/?.tsrc=rss",
@@ -440,16 +445,6 @@
      "title": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/?.tsrc=rss",
      "when": "Fri Dec 25, 10:53am MT"
-    },
-    {
-     "title": "Prediction: Can XRP Recover Its 2026 Losses in 2027?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-xrp-recover-its-2026-losses-in-2027/?.tsrc=rss",
-     "when": "Fri Dec 25, 10:01am MT"
-    },
-    {
-     "title": "UK crypto exchanges need customers\u2019 tax details by December 31 under HMRC rules",
-     "link": "https://99bitcoins.com/news/uk-crypto-exchanges-tax-details-deadline-december-31/?.tsrc=rss",
-     "when": "Fri Dec 25, 9:13am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -657,16 +652,17 @@
  "hl": {
   "MU": {
    "stale": [
-    "km:MU"
+    "km:MU",
+    "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 755.61,
-   "oracle": 755.77,
+   "mark": 755.56,
+   "oracle": 755.72,
    "prev": 757.05,
    "funding": 6.25e-06,
-   "oi": 102445.956,
-   "oi_usd": 77409188.81316,
-   "vol": 7179111.692959999,
+   "oi": 102460.276,
+   "oi_usd": 77414886.13455999,
+   "vol": 7188882.488519998,
    "rsi14": 40.81024459625658,
    "ema20": 758.2755006026405,
    "ema50": 762.7736486450244,
@@ -678,35 +674,37 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.53,
-   "oracle": 154.46,
+   "mark": 154.51,
+   "oracle": 154.48,
    "prev": 154.67,
-   "funding": 1.3879e-05,
-   "oi": 923519.42,
-   "oi_usd": 142711455.9726,
-   "vol": 6274001.1557,
-   "rsi14": 47.94887221464827,
-   "ema20": 154.5487702353301,
-   "ema50": 154.65359744872399,
+   "funding": 1.20116e-05,
+   "oi": 923472.38,
+   "oi_usd": 142685717.43379998,
+   "vol": 6300317.028000002,
+   "rsi14": 47.57694613012598,
+   "ema20": 154.54686547342536,
+   "ema50": 154.6528131349985,
    "hi24": 155.33,
    "lo24": 153.86
   },
   "TSLA": {
    "stale": [
     "flx:TSLA",
-    "km:TSLA"
+    "km:TSLA",
+    "cash:TSLA",
+    "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.03,
+   "mark": 391.01,
    "oracle": 391.01,
    "prev": 392.1,
    "funding": 6.25e-06,
-   "oi": 143018.294,
-   "oi_usd": 55924443.50281999,
-   "vol": 1725460.7295900001,
-   "rsi14": 42.04442578022278,
-   "ema20": 391.7343834338442,
-   "ema50": 392.3352956164068,
+   "oi": 143017.96,
+   "oi_usd": 55921452.53959999,
+   "vol": 1727312.14243,
+   "rsi14": 41.676353576252545,
+   "ema20": 391.73057391003465,
+   "ema50": 392.33372698895585,
    "hi24": 392.89,
    "lo24": 390.09
   },
@@ -728,23 +726,24 @@
   "BTC-USD": {
    "stale": [
     "flx:BTC",
-    "hyna:BTC"
+    "hyna:BTC",
+    "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49434.5,
-   "oracle": 49453.4,
+   "mark": 49417.0,
+   "oracle": 49434.0,
    "prev": 48349.0,
    "funding": 1.25e-05,
-   "oi": 49966.14184,
-   "oi_usd": 2470051238.7894797,
-   "vol": 2745081421.406945,
-   "rsi14": 51.696799187959414,
-   "ema20": 49520.127968498615,
-   "ema50": 48825.67004945201,
+   "oi": 49800.39758,
+   "oi_usd": 2460986247.21086,
+   "vol": 2757323623.678159,
+   "rsi14": 51.18296449594283,
+   "ema20": 49517.93749230814,
+   "ema50": 48824.7680886677,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798227563
+  "_at": 1798227999
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
