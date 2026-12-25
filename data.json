@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T09:34:24.880612-07:00",
- "generated_mt": "Fri Dec 25 2026, 9:34am MT",
+ "generated_at": "2026-12-25T09:39:30.496169-07:00",
+ "generated_mt": "Fri Dec 25 2026, 9:39am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "5 Stocks That Historically Rally After Christmas",
+     "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "when": "Fri Dec 25, 9:32am MT"
+    },
+    {
      "title": "Opinion: Buy \u201cthe Best Memory,\u201d Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
      "link": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr&.tsrc=rss",
      "when": "Fri Dec 25, 7:37am MT"
@@ -47,11 +52,6 @@
      "title": "Cathie Wood: AI Faces \u201cChip Shortages That Could Persist,\u201d Not the Telecom Bubble\u2019s Glut. Micron\u2019s Bears Should Listen",
      "link": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5&.tsrc=rss",
      "when": "Fri Dec 25, 7:37am MT"
-    },
-    {
-     "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-     "link": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/?.tsrc=rss",
-     "when": "Fri Dec 25, 3:29am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49395.83,
-   "chg_pct": -0.73720217,
-   "chg": -366.85156,
+   "price": 49350.62,
+   "chg_pct": -0.82804745,
+   "chg": -412.0586,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 995175759872,
+   "mcap": 993703428096,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,7 +424,7 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 9:34am MT",
+   "as_of": "Fri Dec 25, 9:39am MT",
    "news": [
     {
      "title": "Fidelity\u2019s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They?",
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 754.76,
-   "oracle": 754.52,
-   "prev": 770.53,
-   "funding": 2.10487e-05,
-   "oi": 102700.816,
-   "oi_usd": 77514467.88416,
-   "vol": 13992080.923740005,
-   "rsi14": 38.889782151649385,
-   "ema20": 759.1795162470464,
-   "ema50": 763.6481589656605,
+   "mark": 755.05,
+   "oracle": 754.59,
+   "prev": 769.82,
+   "funding": 2.04897e-05,
+   "oi": 102695.746,
+   "oi_usd": 77540423.0173,
+   "vol": 12727610.088520007,
+   "rsi14": 39.615675008151065,
+   "ema20": 759.2099924375227,
+   "ema50": 763.6607079852683,
    "hi24": 771.44,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.16,
-   "oracle": 154.11,
-   "prev": 156.2,
-   "funding": 6.25e-06,
-   "oi": 921183.5800000001,
-   "oi_usd": 142009660.69280002,
-   "vol": 12359363.939100005,
-   "rsi14": 40.51077976399779,
-   "ema20": 154.58155658984649,
-   "ema50": 154.67301340174507,
+   "mark": 154.18,
+   "oracle": 154.12,
+   "prev": 156.29,
+   "funding": 6.4498e-06,
+   "oi": 921186.58,
+   "oi_usd": 142028546.9044,
+   "vol": 12051784.376300005,
+   "rsi14": 41.46101421805123,
+   "ema20": 154.58631849460838,
+   "ema50": 154.67497418605882,
    "hi24": 156.48,
    "lo24": 153.86
   },
@@ -695,16 +695,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.04,
-   "oracle": 390.76,
-   "prev": 394.77,
-   "funding": 1.94701e-05,
-   "oi": 142732.536,
-   "oi_usd": 55814130.87744,
-   "vol": 3951189.3838,
-   "rsi14": 41.02049182635808,
-   "ema20": 391.96339285155085,
-   "ema50": 392.48815417172545,
+   "mark": 391.08,
+   "oracle": 390.81,
+   "prev": 394.35,
+   "funding": 2.12589e-05,
+   "oi": 142731.732,
+   "oi_usd": 55819525.75055999,
+   "vol": 3923856.8906800025,
+   "rsi14": 41.27388584948122,
+   "ema20": 391.966249994408,
+   "ema50": 392.4893306423137,
    "hi24": 395.14,
    "lo24": 390.09
   },
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49401.0,
-   "oracle": 49418.4,
-   "prev": 49635.0,
+   "mark": 49357.0,
+   "oracle": 49374.0,
+   "prev": 49727.0,
    "funding": 1.25e-05,
-   "oi": 49464.0895,
-   "oi_usd": 2443575485.3895,
-   "vol": 3109681722.59556,
-   "rsi14": 51.1011769324504,
-   "ema20": 49537.51249951949,
-   "ema50": 48742.073729980926,
+   "oi": 49457.65046,
+   "oi_usd": 2441081253.75422,
+   "vol": 3079841879.6668453,
+   "rsi14": 50.36464487843372,
+   "ema20": 49533.988689995684,
+   "ema50": 48740.62274958877,
    "hi24": 50665.0,
    "lo24": 48179.0
   },
-  "_at": 1798216468
+  "_at": 1798216774
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
