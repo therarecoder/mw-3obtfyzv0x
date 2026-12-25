@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T13:22:22.324454-07:00",
- "generated_mt": "Fri Dec 25 2026, 1:22pm MT",
+ "generated_at": "2026-12-25T13:27:27.480793-07:00",
+ "generated_mt": "Fri Dec 25 2026, 1:27pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "Three of 2025\u2019s Best S&P 500 Stocks Doubled Again in 2026",
+     "link": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
+     "when": "Fri Dec 25, 1:02pm MT"
+    },
+    {
      "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
      "link": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/?.tsrc=rss",
      "when": "Fri Dec 25, 12:26pm MT"
@@ -46,11 +51,6 @@
     {
      "title": "Opinion: Buy \u201cthe Best Memory,\u201d Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
      "link": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr&.tsrc=rss",
-     "when": "Fri Dec 25, 7:37am MT"
-    },
-    {
-     "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
-     "link": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23&.tsrc=rss",
      "when": "Fri Dec 25, 7:37am MT"
     }
    ],
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49331.43,
-   "chg_pct": 1.5744922,
-   "chg": 764.6797,
+   "price": 49392.84,
+   "chg_pct": 1.700937,
+   "chg": 826.08984,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 993033912320,
+   "mcap": 994190491648,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,7 +429,7 @@
    "pre_pct": null,
    "day_lo": 49099.426,
    "day_hi": 50582.84,
-   "as_of": "Fri Dec 25, 1:22pm MT",
+   "as_of": "Fri Dec 25, 1:27pm MT",
    "news": [
     {
      "title": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
@@ -656,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 755.64,
+   "mark": 755.67,
    "oracle": 755.64,
    "prev": 757.51,
    "funding": 6.25e-06,
-   "oi": 102456.91,
-   "oi_usd": 77420539.4724,
-   "vol": 6907992.691479998,
-   "rsi14": 41.18248705865876,
-   "ema20": 758.0542453883402,
-   "ema50": 762.4985670389281,
+   "oi": 102459.278,
+   "oi_usd": 77425402.60626,
+   "vol": 6911113.538049999,
+   "rsi14": 41.16273158669021,
+   "ema20": 758.0532930073878,
+   "ema50": 762.4981748820653,
    "hi24": 763.27,
    "lo24": 752.46
   },
@@ -674,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.47,
+   "mark": 154.48,
    "oracle": 154.47,
    "prev": 154.71,
-   "funding": 2.7203e-06,
-   "oi": 923895.04,
-   "oi_usd": 142714066.8288,
-   "vol": 6123921.889400002,
-   "rsi14": 46.12516789666498,
-   "ema20": 154.53228860624603,
-   "ema50": 154.64241021331375,
+   "funding": 6.25e-06,
+   "oi": 923887.66,
+   "oi_usd": 142722165.7168,
+   "vol": 6126128.265400002,
+   "rsi14": 47.24893289740746,
+   "ema20": 154.5380028919603,
+   "ema50": 154.64476315449022,
    "hi24": 155.33,
    "lo24": 153.86
   },
@@ -695,16 +695,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.13,
-   "oracle": 391.06,
+   "mark": 391.22,
+   "oracle": 391.08,
    "prev": 391.75,
    "funding": 6.25e-06,
-   "oi": 143021.706,
-   "oi_usd": 55940079.86778,
-   "vol": 1659160.7299300004,
-   "rsi14": 42.92058004712096,
-   "ema20": 391.67682189600777,
-   "ema50": 392.28629069225235,
+   "oi": 143024.352,
+   "oi_usd": 55953986.98944001,
+   "vol": 1660064.2864300003,
+   "rsi14": 43.76746723649819,
+   "ema20": 391.6853933245792,
+   "ema50": 392.28982010401705,
    "hi24": 392.89,
    "lo24": 390.09
   },
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49339.0,
-   "oracle": 49363.0,
+   "mark": 49407.0,
+   "oracle": 49428.0,
    "prev": 48339.0,
    "funding": 1.25e-05,
-   "oi": 49493.96842,
-   "oi_usd": 2441982907.8743796,
-   "vol": 2722555991.655155,
-   "rsi14": 49.20069571763834,
-   "ema20": 49502.78084062252,
-   "ema50": 48843.45405013966,
+   "oi": 49436.39452,
+   "oi_usd": 2442503944.04964,
+   "vol": 2725386059.2989364,
+   "rsi14": 50.65086308300283,
+   "ema20": 49508.87607871776,
+   "ema50": 48845.963854061236,
    "hi24": 50665.0,
    "lo24": 48400.0
   },
-  "_at": 1798230145
+  "_at": 1798230451
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 7:26am MT",
