@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T19:41:46.735349-07:00",
- "generated_mt": "Sat Dec 26 2026, 7:41pm MT",
+ "generated_at": "2026-12-26T20:41:51.898977-07:00",
+ "generated_mt": "Sat Dec 26 2026, 8:41pm MT",
  "market_open": false,
  "watchlist": [
   {
@@ -85,6 +85,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "After Its Big IPO, Is SpaceX Set Up for a Big 2027?",
+     "link": "https://www.fool.com/investing/2026/12/26/after-its-big-ipo-is-spacex-set-up-for-a-big-2027/?.tsrc=rss",
+     "when": "Sat Dec 26, 8:20pm MT"
+    },
+    {
      "title": "Warren Buffett Said Elon Musk Was Dedicated to \u2018Solving the Impossible\u2019 but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html?.tsrc=rss",
      "when": "Sat Dec 26, 2:30pm MT"
@@ -93,16 +98,6 @@
      "title": "4 Unstoppable Growth Stocks I'm Buying Right Now for 2027",
      "link": "https://www.fool.com/investing/2026/12/26/4-unstoppable-growth-stocks-im-buying-right-now-for-2027/?.tsrc=rss",
      "when": "Sat Dec 26, 2:20pm MT"
-    },
-    {
-     "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
-     "link": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
-     "when": "Sat Dec 26, 1:05pm MT"
-    },
-    {
-     "title": "This Space Stock Could Turn $10,000 Into $100,000 -- if 1 Thing Goes Right",
-     "link": "https://www.fool.com/investing/2026/12/26/space-stock-turn-10000-into-100000-if-1-thing-goes-right-spacex/?.tsrc=rss",
-     "when": "Sat Dec 26, 11:50am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -415,21 +410,21 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49148.07,
-   "chg_pct": -0.6999749,
-   "chg": -346.44922,
+   "price": 49239.6,
+   "chg_pct": 0.52646387,
+   "chg": 257.8711,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 988623536128,
+   "mcap": 991583404032,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 49110.664,
+   "day_lo": 49126.22,
    "day_hi": 49397.945,
-   "as_of": "Sat Dec 26, 7:41pm MT",
+   "as_of": "Sat Dec 26, 8:41pm MT",
    "news": [
     {
      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
@@ -661,16 +656,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 754.97,
-   "oracle": 755.43,
-   "prev": 756.07,
-   "funding": -3.02582e-05,
-   "oi": 101023.522,
-   "oi_usd": 76269728.40434,
-   "vol": 2511889.0165599994,
-   "rsi14": 43.712673040063024,
-   "ema20": 755.7081102154682,
-   "ema50": 757.6855368063808,
+   "mark": 755.81,
+   "oracle": 755.29,
+   "prev": 755.67,
+   "funding": 6.25e-06,
+   "oi": 101035.06,
+   "oi_usd": 76363308.6986,
+   "vol": 2528817.44166,
+   "rsi14": 48.07257245693544,
+   "ema20": 755.6814067338955,
+   "ema50": 757.5457827141885,
    "hi24": 757.18,
    "lo24": 753.54
   },
@@ -679,16 +674,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.78,
-   "oracle": 154.86,
-   "prev": 155.28,
-   "funding": -3.46435e-05,
-   "oi": 937836.1,
-   "oi_usd": 145158271.558,
-   "vol": 6470021.140600001,
-   "rsi14": 41.73370323733249,
-   "ema20": 155.03700230114669,
-   "ema50": 154.9450900673555,
+   "mark": 154.86,
+   "oracle": 154.8,
+   "prev": 155.16,
+   "funding": 6.25e-06,
+   "oi": 936861.4400000001,
+   "oi_usd": 145082362.59840003,
+   "vol": 6482250.8747,
+   "rsi14": 45.13809250810851,
+   "ema20": 155.01583610881778,
+   "ema50": 154.93923715501478,
    "hi24": 155.37,
    "lo24": 154.42
   },
@@ -700,16 +695,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 391.61,
-   "oracle": 391.66,
-   "prev": 391.77,
-   "funding": -1.79104e-05,
-   "oi": 142357.96,
-   "oi_usd": 55748800.7156,
-   "vol": 991594.2917900002,
-   "rsi14": 42.94915850735673,
-   "ema20": 392.01673378640044,
-   "ema50": 392.05812521348275,
+   "mark": 391.9,
+   "oracle": 391.75,
+   "prev": 391.67,
+   "funding": 6.25e-06,
+   "oi": 142288.94,
+   "oi_usd": 55763035.585999995,
+   "vol": 988317.9660700001,
+   "rsi14": 47.25637385551773,
+   "ema20": 392.0042977329616,
+   "ema50": 392.0466503624633,
    "hi24": 392.63,
    "lo24": 390.97
   },
@@ -735,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49169.0,
-   "oracle": 49194.0,
-   "prev": 49784.0,
-   "funding": 8.3866e-06,
-   "oi": 51123.23664,
-   "oi_usd": 2513678422.35216,
-   "vol": 1656523043.137969,
-   "rsi14": 45.53912801027891,
-   "ema20": 49314.08997180417,
-   "ema50": 49182.08747921146,
+   "mark": 49265.0,
+   "oracle": 49288.8,
+   "prev": 49443.0,
+   "funding": 1.25e-05,
+   "oi": 51217.42218,
+   "oi_usd": 2523226303.6977,
+   "vol": 1554609833.0342524,
+   "rsi14": 48.540258910184285,
+   "ema20": 49312.83176625056,
+   "ema50": 49189.780844588495,
    "hi24": 49728.0,
    "lo24": 48641.0
   },
-  "_at": 1798339310
+  "_at": 1798342915
  },
  "xdrivers": {
   "generated_mt": "Fri, Dec 25, 3:01pm MT",
