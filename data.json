@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T00:32:07.456849-07:00",
- "generated_mt": "Mon Dec 28 2026, 12:32am MT",
+ "generated_at": "2026-12-28T01:32:12.839128-07:00",
+ "generated_mt": "Mon Dec 28 2026, 1:32am MT",
  "market_open": false,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Thu Dec 24, 11:00am MT",
    "news": [
     {
+     "title": "Not Micron. Not AMD. The Hottest Stock in the S&P 500 Is a COVID-19 Darling Now Up Roughly 750% This Year",
+     "link": "https://www.fool.com/investing/2026/12/28/not-micron-not-amd-the-hottest-stock-in-the-s-and-p-500-is-a-covid-19-darling-now-up-roughly-750-this-year/?.tsrc=rss",
+     "when": "Mon Dec 28, 12:48am MT"
+    },
+    {
      "title": "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
      "link": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss",
      "when": "Sun Dec 27, 10:02pm MT"
@@ -47,11 +52,6 @@
      "title": "Where Will Micron Stock Be in 5 Years?",
      "link": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss",
      "when": "Sun Dec 27, 11:23am MT"
-    },
-    {
-     "title": "Why Micron Stock Could Soar in 2027",
-     "link": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/?.tsrc=rss",
-     "when": "Sun Dec 27, 11:05am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -415,22 +415,32 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48035.73,
-   "chg_pct": -3.089491,
-   "chg": -1531.3711,
+   "price": 47931.96,
+   "chg_pct": -3.6197662,
+   "chg": -1800.1875,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 965625643008,
+   "mcap": 964651843584,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 47741.953,
+   "day_lo": 47721.895,
    "day_hi": 49326.066,
-   "as_of": "Mon Dec 28, 12:32am MT",
+   "as_of": "Mon Dec 28, 1:32am MT",
    "news": [
+    {
+     "title": "US Money Supply Is Growing, But Bitcoin Isn\u2019t Biting Yet \u2014 Analysts See A Potential 2027\u20132029 Breakout",
+     "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/us-money-supply-is-growing-but-bitcoin-isn-t-biting-yet-analysts-see-a-potential-2027-2029-breakout/cNdMhWNRa9W?.tsrc=rss",
+     "when": "Mon Dec 28, 1:18am MT"
+    },
+    {
+     "title": "Company News for Dec 28, 2026",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-28-2026-070800222.html?.tsrc=rss",
+     "when": "Mon Dec 28, 12:08am MT"
+    },
     {
      "title": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html?.tsrc=rss",
@@ -440,11 +450,6 @@
      "title": "Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen",
      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/ghost-of-christmas-past-bitcoins-bear-market-ben-cowen/cNdMOzSRa92?.tsrc=rss",
      "when": "Sun Dec 27, 11:09pm MT"
-    },
-    {
-     "title": "Donald Trump Named America's Most Dangerous Enemy. It Isn't a Country",
-     "link": "https://beincrypto.com/trump-named-america-dangerous-enemy/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-     "when": "Sun Dec 27, 10:27pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -482,16 +487,16 @@
    "as_of": "Thu Dec 24, 12:59pm MT"
   },
   "^VIX": {
-   "price": 14.82,
-   "chg_pct": 0.0,
-   "chg": 0.0,
-   "as_of": "Thu Dec 24, 11:15am MT"
+   "price": 17.13,
+   "chg_pct": 15.587041,
+   "chg": 2.3099995,
+   "as_of": "Mon Dec 28, 1:17am MT"
   },
   "DX-Y.NYB": {
-   "price": 106.367,
-   "chg_pct": 0.28567338,
-   "chg": 0.30299377,
-   "as_of": "Mon Dec 28, 12:22am MT"
+   "price": 106.38,
+   "chg_pct": 0.29793072,
+   "chg": 0.31599426,
+   "as_of": "Mon Dec 28, 1:22am MT"
   },
   "^GSPC": {
    "price": 7430.93,
@@ -656,36 +661,36 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 734.55,
-   "oracle": 734.36,
-   "prev": 758.5,
+   "mark": 735.25,
+   "oracle": 734.91,
+   "prev": 758.55,
    "funding": 6.25e-06,
-   "oi": 93986.242,
-   "oi_usd": 69037594.06109999,
-   "vol": 23700283.58765998,
-   "rsi14": 26.10025248259207,
-   "ema20": 750.5200348973173,
-   "ema50": 754.4481888813658,
+   "oi": 94003.902,
+   "oi_usd": 69116368.9455,
+   "vol": 25116867.430240005,
+   "rsi14": 30.636464625996027,
+   "ema20": 748.8335972245281,
+   "ema50": 753.5365497861255,
    "hi24": 766.48,
-   "lo24": 733.04
+   "lo24": 730.72
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 152.28,
-   "oracle": 152.28,
-   "prev": 155.03,
+   "mark": 152.07,
+   "oracle": 152.07,
+   "prev": 155.39,
    "funding": 6.25e-06,
-   "oi": 922848.6600000001,
-   "oi_usd": 140531393.94480002,
-   "vol": 22362427.968899988,
-   "rsi14": 23.484491331419264,
-   "ema20": 154.45342075827534,
-   "ema50": 154.80131177677373,
+   "oi": 918051.02,
+   "oi_usd": 139608018.6114,
+   "vol": 23904314.19549999,
+   "rsi14": 28.597430893177417,
+   "ema20": 154.14973472488978,
+   "ema50": 154.65458375170132,
    "hi24": 156.3,
-   "lo24": 152.21
+   "lo24": 151.16
   },
   "TSLA": {
    "stale": [
@@ -695,18 +700,18 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 386.32,
-   "oracle": 386.36,
-   "prev": 392.26,
-   "funding": -3.7943e-06,
-   "oi": 140616.724,
-   "oi_usd": 54323052.81568,
-   "vol": 4636197.77894,
-   "rsi14": 22.8585722720466,
-   "ema20": 390.30685315024266,
-   "ema50": 391.2978633038479,
+   "mark": 385.0,
+   "oracle": 385.06,
+   "prev": 392.01,
+   "funding": 6.25e-06,
+   "oi": 142176.06,
+   "oi_usd": 54737783.1,
+   "vol": 5753137.78241,
+   "rsi14": 21.8625118271857,
+   "ema20": 389.67553973581306,
+   "ema50": 390.991359169417,
    "hi24": 393.38,
-   "lo24": 386.0
+   "lo24": 383.78
   },
   "LMND": {
    "stale": []
@@ -730,20 +735,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48057.9,
-   "oracle": 48079.0,
-   "prev": 49530.0,
-   "funding": 1.25e-05,
-   "oi": 50768.75598,
-   "oi_usd": 2439839798.0112424,
-   "vol": 2779340323.748824,
-   "rsi14": 25.401359162868133,
-   "ema20": 49010.03128066159,
-   "ema50": 49226.52953439663,
+   "mark": 47953.0,
+   "oracle": 47976.9,
+   "prev": 49762.0,
+   "funding": 6.9103e-06,
+   "oi": 50637.84856,
+   "oi_usd": 2428236751.9976797,
+   "vol": 2816915450.6824784,
+   "rsi14": 24.5120535845589,
+   "ema20": 48904.7168239103,
+   "ema50": 49173.37674469194,
    "hi24": 50381.0,
-   "lo24": 47726.0
+   "lo24": 47668.0
   },
-  "_at": 1798443131
+  "_at": 1798446736
  },
  "xdrivers": {
   "generated_mt": "Sun, Dec 27, 7:02pm MT",
