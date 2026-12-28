@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T23:32:02.436537-07:00",
- "generated_mt": "Sun Dec 27 2026, 11:32pm MT",
+ "generated_at": "2026-12-28T00:32:07.456849-07:00",
+ "generated_mt": "Mon Dec 28 2026, 12:32am MT",
  "market_open": false,
  "watchlist": [
   {
@@ -415,22 +415,27 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48343.73,
-   "chg_pct": -1.9240363,
-   "chg": -948.39844,
+   "price": 48035.73,
+   "chg_pct": -3.089491,
+   "chg": -1531.3711,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 973530529792,
+   "mcap": 965625643008,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 48210.383,
+   "day_lo": 47741.953,
    "day_hi": 49326.066,
-   "as_of": "Sun Dec 27, 11:32pm MT",
+   "as_of": "Mon Dec 28, 12:32am MT",
    "news": [
+    {
+     "title": "Bitcoin slips below $48,500 as China chip curbs weigh on risk appetite",
+     "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html?.tsrc=rss",
+     "when": "Sun Dec 27, 11:30pm MT"
+    },
     {
      "title": "Bitcoin Could Be Near Its Bear-Market Bottom, But History Warns Of Another Possible Dip, Says Analyst Ben Cowen",
      "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/ghost-of-christmas-past-bitcoins-bear-market-ben-cowen/cNdMOzSRa92?.tsrc=rss",
@@ -440,11 +445,6 @@
      "title": "Donald Trump Named America's Most Dangerous Enemy. It Isn't a Country",
      "link": "https://beincrypto.com/trump-named-america-dangerous-enemy/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
      "when": "Sun Dec 27, 10:27pm MT"
-    },
-    {
-     "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked",
-     "link": "https://beincrypto.com/coinbase-satoshi-whitepaper-pdf-discovery/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-     "when": "Sun Dec 27, 9:06pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -488,10 +488,10 @@
    "as_of": "Thu Dec 24, 11:15am MT"
   },
   "DX-Y.NYB": {
-   "price": 106.316,
-   "chg_pct": 0.23759136,
-   "chg": 0.2519989,
-   "as_of": "Sun Dec 27, 11:22pm MT"
+   "price": 106.367,
+   "chg_pct": 0.28567338,
+   "chg": 0.30299377,
+   "as_of": "Mon Dec 28, 12:22am MT"
   },
   "^GSPC": {
    "price": 7430.93,
@@ -656,36 +656,36 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 742.68,
-   "oracle": 742.48,
-   "prev": 756.72,
+   "mark": 734.55,
+   "oracle": 734.36,
+   "prev": 758.5,
    "funding": 6.25e-06,
-   "oi": 94029.622,
-   "oi_usd": 69833919.66696,
-   "vol": 21838451.892389942,
-   "rsi14": 33.04655909890752,
-   "ema20": 752.339979748254,
-   "ema50": 755.2380680258929,
+   "oi": 93986.242,
+   "oi_usd": 69037594.06109999,
+   "vol": 23700283.58765998,
+   "rsi14": 26.10025248259207,
+   "ema20": 750.5200348973173,
+   "ema50": 754.4481888813658,
    "hi24": 766.48,
-   "lo24": 741.72
+   "lo24": 733.04
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.74,
-   "oracle": 153.74,
-   "prev": 154.85,
+   "mark": 152.28,
+   "oracle": 152.28,
+   "prev": 155.03,
    "funding": 6.25e-06,
-   "oi": 940486.8399999999,
-   "oi_usd": 144590446.7816,
-   "vol": 19227406.165899996,
-   "rsi14": 33.63702763651172,
-   "ema20": 154.67607991122134,
-   "ema50": 154.89275856627762,
+   "oi": 922848.6600000001,
+   "oi_usd": 140531393.94480002,
+   "vol": 22362427.968899988,
+   "rsi14": 23.484491331419264,
+   "ema20": 154.45342075827534,
+   "ema50": 154.80131177677373,
    "hi24": 156.3,
-   "lo24": 153.26
+   "lo24": 152.21
   },
   "TSLA": {
    "stale": [
@@ -695,18 +695,18 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 388.21,
-   "oracle": 388.3,
-   "prev": 391.67,
-   "funding": -4.4487e-06,
-   "oi": 140859.504,
-   "oi_usd": 54683068.04783999,
-   "vol": 4331455.531320001,
-   "rsi14": 30.498087007175016,
-   "ema20": 390.75943817464645,
-   "ema50": 391.4925100420501,
+   "mark": 386.32,
+   "oracle": 386.36,
+   "prev": 392.26,
+   "funding": -3.7943e-06,
+   "oi": 140616.724,
+   "oi_usd": 54323052.81568,
+   "vol": 4636197.77894,
+   "rsi14": 22.8585722720466,
+   "ema20": 390.30685315024266,
+   "ema50": 391.2978633038479,
    "hi24": 393.38,
-   "lo24": 387.6
+   "lo24": 386.0
   },
   "LMND": {
    "stale": []
@@ -730,20 +730,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48370.0,
-   "oracle": 48389.0,
-   "prev": 49237.0,
+   "mark": 48057.9,
+   "oracle": 48079.0,
+   "prev": 49530.0,
    "funding": 1.25e-05,
-   "oi": 50350.36638,
-   "oi_usd": 2435447221.8006,
-   "vol": 2614177710.488439,
-   "rsi14": 29.626904702966286,
-   "ema20": 49111.68263773044,
-   "ema50": 49273.3353745647,
+   "oi": 50768.75598,
+   "oi_usd": 2439839798.0112424,
+   "vol": 2779340323.748824,
+   "rsi14": 25.401359162868133,
+   "ema20": 49010.03128066159,
+   "ema50": 49226.52953439663,
    "hi24": 50381.0,
-   "lo24": 48220.0
+   "lo24": 47726.0
   },
-  "_at": 1798439525
+  "_at": 1798443131
  },
  "xdrivers": {
   "generated_mt": "Sun, Dec 27, 7:02pm MT",
