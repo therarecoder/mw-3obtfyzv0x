@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T09:08:26.931821-07:00",
- "generated_mt": "Tue Dec 29 2026, 9:08am MT",
+ "generated_at": "2026-12-29T09:16:00.158863-07:00",
+ "generated_mt": "Tue Dec 29 2026, 9:16am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,7 +16,7 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 729.245,
+   "price": 729.24,
    "chg_pct": null,
    "chg": null,
    "lo52": 284.18,
@@ -30,7 +30,28 @@
    "pre_pct": null,
    "day_lo": null,
    "day_hi": null,
-   "news": [],
+   "news": [
+    {
+     "title": "The biggest stock winners of 2026",
+     "link": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html?.tsrc=rss",
+     "when": "Tue Dec 29, 7:09am MT"
+    },
+    {
+     "title": "\u2018A Qualified Fourth Supplier Gives Buyers Real Leverage,\u2019 Says Counterpoint\u2019s Neil Shah. Micron Has Tumbled 8% in a Week. Here\u2019s What It Means for a 65-Year-Old With $200,000 in MU",
+     "link": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/?.tsrc=rss",
+     "when": "Tue Dec 29, 7:11am MT"
+    },
+    {
+     "title": "Micron's AI boom carries a costly warning for shoppers",
+     "link": "https://www.thestreet.com/investing/microns-ai-boom-carries-a-costly-warning-for-shoppers?.tsrc=rss",
+     "when": "Tue Dec 29, 7:03am MT"
+    },
+    {
+     "title": "Plot Twist: Trump\u2019s Pentagon Drops China\u2019s CXMT From Its Blacklist. Micron Falls, but CXMT\u2019s HBM Trails by a Generation",
+     "link": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
+     "when": "Tue Dec 29, 6:51am MT"
+    }
+   ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -44,7 +65,7 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 157.33,
+   "price": 157.39,
    "chg_pct": null,
    "chg": null,
    "lo52": 104.83,
@@ -60,6 +81,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "SpaceX stock rises after seeking approval to bring Starlink-like network to the moon",
+     "link": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-seeking-approval-to-bring-starlink-like-network-to-the-moon-161004502.html?.tsrc=rss",
+     "when": "Tue Dec 29, 9:10am MT"
+    },
+    {
      "title": "Did Elon Musk just unlock a secret weapon for SpaceX in the AI arms race?",
      "link": "https://finance.yahoo.com/video/did-elon-musk-just-unlock-a-secret-weapon-for-spacex-in-the-ai-arms-race-150534994.html?.tsrc=rss",
      "when": "Tue Dec 29, 8:05am MT"
@@ -73,11 +99,6 @@
      "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
      "link": "https://www.fool.com/investing/2026/12/29/is-spacex-stock-a-buy-near-150-heres-my-honest-answer/?.tsrc=rss",
      "when": "Tue Dec 29, 8:35am MT"
-    },
-    {
-     "title": "Should You Forget SpaceX and Buy This Other IPO Stock Instead?",
-     "link": "https://www.fool.com/investing/2026/12/29/should-you-forget-spacex-and-buy-this-other-ipo-stock-instead/?.tsrc=rss",
-     "when": "Tue Dec 29, 8:11am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -94,7 +115,7 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 385.75,
+   "price": 385.88,
    "chg_pct": null,
    "chg": null,
    "lo52": 297.38,
@@ -141,7 +162,7 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 42.447,
+   "price": 42.545,
    "chg_pct": null,
    "chg": null,
    "lo52": 33.88,
@@ -189,7 +210,7 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 17.356,
+   "price": 17.32,
    "chg_pct": null,
    "chg": null,
    "lo52": 15.395,
@@ -236,7 +257,7 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 12.336,
+   "price": 12.28,
    "chg_pct": null,
    "chg": null,
    "lo52": 7.94,
@@ -283,7 +304,7 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 10.39,
+   "price": 10.44,
    "chg_pct": null,
    "chg": null,
    "lo52": 3.261,
@@ -331,7 +352,7 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 25.709,
+   "price": 25.74,
    "chg_pct": null,
    "chg": null,
    "lo52": 10.69,
@@ -378,7 +399,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48116.29,
+   "price": 48102.09,
    "chg_pct": null,
    "chg": null,
    "lo52": 40863.93,
@@ -474,8 +495,7 @@
   }
  },
  "errors": [
-  "Yahoo quote API: unavailable",
-  "MU news RSS: unavailable"
+  "Yahoo quote API: unavailable"
  ],
  "treasury": {
   "date": "12/28/2026",
@@ -626,16 +646,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 729.41,
-   "oracle": 729.35,
+   "mark": 729.26,
+   "oracle": 729.22,
    "prev": 735.84,
    "funding": 6.25e-06,
-   "oi": 97601.274,
-   "oi_usd": 71191345.26834,
-   "vol": 47166758.22097013,
-   "rsi14": 29.985019114829825,
-   "ema20": 741.5806600638222,
-   "ema50": 745.3131339918933,
+   "oi": 97014.968,
+   "oi_usd": 70749135.56368,
+   "vol": 47648393.66941998,
+   "rsi14": 29.825156342043073,
+   "ema20": 741.562564825727,
+   "ema50": 745.3056830115012,
    "hi24": 753.2,
    "lo24": 726.8
   },
@@ -644,16 +664,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 157.34,
-   "oracle": 157.33,
+   "mark": 157.39,
+   "oracle": 157.39,
    "prev": 153.87,
    "funding": 6.25e-06,
-   "oi": 949745.8199999997,
-   "oi_usd": 149433007.31879997,
-   "vol": 37016067.41289994,
-   "rsi14": 66.74616450983963,
-   "ema20": 155.14778958148335,
-   "ema50": 154.88936747507677,
+   "oi": 943513.6000000004,
+   "oi_usd": 148499605.50400007,
+   "vol": 38005984.32950002,
+   "rsi14": 67.96700043995605,
+   "ema20": 155.16017053386432,
+   "ema50": 154.89446551429248,
    "hi24": 158.26,
    "lo24": 153.16
   },
@@ -665,16 +685,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 385.64,
-   "oracle": 385.77,
+   "mark": 385.75,
+   "oracle": 385.86,
    "prev": 382.12,
-   "funding": -5.7445e-06,
-   "oi": 134192.12,
-   "oi_usd": 51749849.156799994,
-   "vol": 7231051.700739995,
-   "rsi14": 49.435108131390166,
-   "ema20": 385.69831248514924,
-   "ema50": 386.87966414464995,
+   "funding": -5.1638e-06,
+   "oi": 134175.262,
+   "oi_usd": 51758107.31649999,
+   "vol": 7264543.1991399955,
+   "rsi14": 49.69687404135938,
+   "ema20": 385.7049791518159,
+   "ema50": 386.88240924268916,
    "hi24": 389.5,
    "lo24": 381.94
   },
@@ -700,20 +720,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48145.0,
-   "oracle": 48164.0,
+   "mark": 48138.0,
+   "oracle": 48153.0,
    "prev": 48457.0,
    "funding": 1.25e-05,
-   "oi": 54933.29878,
-   "oi_usd": 2644763669.7630997,
-   "vol": 2500440037.194632,
-   "rsi14": 37.06535070340811,
-   "ema20": 48522.03127375808,
-   "ema50": 48755.16014190815,
+   "oi": 54512.53402,
+   "oi_usd": 2624124362.65476,
+   "vol": 2526119784.497719,
+   "rsi14": 36.907396163638474,
+   "ema20": 48521.269368996174,
+   "ema50": 48754.84641641795,
    "hi24": 49283.0,
    "lo24": 47881.0
   },
-  "_at": 1798560540
+  "_at": 1798561016
  },
  "xdrivers": {
   "generated_mt": "Tue, Dec 29, 7:35am MT",
