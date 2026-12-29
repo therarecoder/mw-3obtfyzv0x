@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T14:25:37.806825-07:00",
- "generated_mt": "Mon Dec 28 2026, 2:25pm MT",
+ "generated_at": "2026-12-28T17:11:16.376989-07:00",
+ "generated_mt": "Mon Dec 28 2026, 5:11pm MT",
  "market_open": false,
  "watchlist": [
   {
@@ -17,24 +17,31 @@
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
    "price": 746.26,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -1.8130584,
+   "chg": -13.779968,
    "lo52": 278.5,
    "hi52": 1255.0,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "mcap": 843762696192,
+   "pe": 6.7315536,
+   "fpe": 3.6271799,
+   "post": 745.9361,
+   "post_pct": -0.043404922,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 725.3201,
+   "day_hi": 752.85,
+   "next_earnings": "Wed Mar 24, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "Chip stocks are booming, but are they predictable?",
      "link": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
      "when": "Mon Dec 28, 10:08am MT"
+    },
+    {
+     "title": "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-price-forecast-financial-222944784.html?.tsrc=rss",
+     "when": "Mon Dec 28, 3:29pm MT"
     },
     {
      "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
@@ -45,11 +52,6 @@
      "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here\u2019s Why",
      "link": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html?.tsrc=rss",
      "when": "Mon Dec 28, 12:56pm MT"
-    },
-    {
-     "title": "Micron Stock Looks Incredibly Cheap Heading Into 2027. Here's What Investors Might Be Missing.",
-     "link": "https://www.fool.com/investing/2026/12/28/micron-stock-looks-incredibly-cheap-heading-into-2027-here-s-what-investors-might-be-missing/?.tsrc=rss",
-     "when": "Mon Dec 28, 12:22pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -66,19 +68,21 @@
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
    "price": 154.47,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -0.43828082,
+   "chg": -0.6799927,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "mcap": 2097866997760,
+   "pe": 643.625,
+   "fpe": 56.32801,
+   "post": 154.6,
+   "post_pct": 0.0841619,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 152.48,
+   "day_hi": 156.75,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "The gigawatt club: How Big Tech hyperscalers win either way on AI in 2027",
@@ -86,19 +90,19 @@
      "when": "Mon Dec 28, 11:47am MT"
     },
     {
-     "title": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
-     "link": "https://www.tikr.com/blog/spacex-has-stalled-since-june-why-jefferies-sees-35-upside?ref=yahoofinance&tlnk=yf-261228-39rj992f&.tsrc=rss",
-     "when": "Mon Dec 28, 1:50pm MT"
+     "title": "Musk Admits SpaceX\u2019s Deeper Grok Looping Code Doesn\u2019t \u201cYet Show Confidence.\u201d Grok 3.6T\u2019s Payoff Rides on the Fix",
+     "link": "https://www.tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?ref=yahoofinance&tlnk=yf-261228-3j5ph6h8&.tsrc=rss",
+     "when": "Mon Dec 28, 3:43pm MT"
     },
     {
-     "title": "How Data Center Power Deals Will Impact Bloom Energy Stock",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/data-center-power-deals-impact-200702520.html?.tsrc=rss",
-     "when": "Mon Dec 28, 1:07pm MT"
+     "title": "The Only Person Elon Musk Says \"Yes, Sir\" To",
+     "link": "https://myfirstmillion.videonest.co/videos/2732250/the-only-person-elon-musk-says-yes-sir-to-qzZfjSNGG1?.tsrc=rss",
+     "when": "Mon Dec 28, 3:34pm MT"
     },
     {
-     "title": "Amazon Has 285 Ways to Get to Orbit",
-     "link": "https://www.fool.com/investing/2026/12/28/amazon-has-285-ways-to-get-to-orbit/?.tsrc=rss",
-     "when": "Mon Dec 28, 12:05pm MT"
+     "title": "Top Stock Picks for Week of December 28, 2026",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-picks-week-december-221700554.html?.tsrc=rss",
+     "when": "Mon Dec 28, 3:17pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -116,20 +120,27 @@
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
    "price": 385.83,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -1.9541581,
+   "chg": -7.6900024,
    "lo52": 297.38,
    "hi52": 469.4,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "mcap": 1525092581376,
+   "pe": 428.69998,
+   "fpe": 178.21329,
+   "post": 384.9,
+   "post_pct": -0.2410369,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 379.78,
+   "day_hi": 391.25,
+   "next_earnings": "Wed Jan 27, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
+    {
+     "title": "Tesla Built the Cybercab\u2019s Manual Controls \u201cin Collaboration With First Responders.\u201d That Eases One Robotaxi Risk",
+     "link": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8&.tsrc=rss",
+     "when": "Mon Dec 28, 4:10pm MT"
+    },
     {
      "title": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
      "link": "https://www.tikr.com/blog/musk-china-is-making-a-lot-of-smart-moves-on-solar-teslas-100gw-factory-has-to-catch-up?ref=yahoofinance&tlnk=yf-261228-xvx9gx3m&.tsrc=rss",
@@ -144,11 +155,6 @@
      "title": "Tesla faces unexpected twist as 20 EVs disappear",
      "link": "https://www.thestreet.com/automotive/tesla-faces-unexpected-twist-as-20-evs-disappear?.tsrc=rss",
      "when": "Mon Dec 28, 12:33pm MT"
-    },
-    {
-     "title": "Tesla\u2019s New 96-Stall Robotaxi Charging Hub Has Investors Betting on a Massive Fleet Expansion: \u2018The Tsunami Is Building\u2019",
-     "link": "https://finance.yahoo.com/technology/articles/tesla-96-stall-robotaxi-charging-193005783.html?.tsrc=rss",
-     "when": "Mon Dec 28, 12:30pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -163,19 +169,21 @@
    ],
    "watch": "Price & news",
    "price": 43.75,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 0.922726,
+   "chg": 0.400002,
    "lo52": 33.88,
    "hi52": 99.9,
-   "mcap": null,
+   "mcap": 3409053184,
    "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "fpe": -50.287357,
+   "post": 43.75,
+   "post_pct": 0.0,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 42.6801,
+   "day_hi": 44.71,
+   "next_earnings": "Thu Feb 18, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "Lemonade Stock Has The Bull Case Changed After AI Claims Automation",
@@ -211,19 +219,21 @@
    ],
    "watch": "Price, yields & news",
    "price": 17.85,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -2.8835626,
+   "chg": -0.5299988,
    "lo52": 15.395,
    "hi52": 52.1,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "mcap": 1765519488,
+   "pe": 29.262295,
+   "fpe": 6.072296,
+   "post": 17.76,
+   "post_pct": -0.50420254,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 17.7601,
+   "day_hi": 18.34,
+   "next_earnings": "Tue Feb 9, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "SoFi Technologies vs. Upstart: Which FinTech Stock Is a Better Buy for 2027?",
@@ -258,19 +268,21 @@
    ],
    "watch": "Price & news",
    "price": 12.32,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": 0.900898,
+   "chg": 0.11,
    "lo52": 7.94,
    "hi52": 34.926,
-   "mcap": null,
+   "mcap": 639552192,
    "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "fpe": -129.6842,
+   "post": 12.36,
+   "post_pct": 0.32467502,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 11.86,
+   "day_hi": 12.75,
+   "next_earnings": "Mon Mar 15, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "Can First Breach Turn An Ammo Factory Into A Drone Business?",
@@ -305,19 +317,21 @@
    ],
    "watch": "Price & news",
    "price": 10.23,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -2.1052656,
+   "chg": -0.22000027,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": null,
+   "mcap": 646536000,
    "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "fpe": 33.0,
+   "post": 10.24,
+   "post_pct": 0.09775395,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 10.055,
+   "day_hi": 10.47,
+   "next_earnings": "Tue Feb 23, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "Backblaze Named a Major Player in the IDC MarketScape for North America Public Cloud Object Storage",
@@ -353,19 +367,21 @@
    ],
    "watch": "Price & news",
    "price": 25.61,
-   "chg_pct": null,
-   "chg": null,
+   "chg_pct": -1.5,
+   "chg": -0.389999,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": null,
-   "pe": null,
-   "fpe": null,
-   "post": null,
-   "post_pct": null,
+   "mcap": 7956668928,
+   "pe": 11.382222,
+   "fpe": 9.900377,
+   "post": 25.65,
+   "post_pct": 0.1561851,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 25.24,
+   "day_hi": 26.106,
+   "next_earnings": "Wed Feb 10, 2027 (est.)",
+   "as_of": "Mon Dec 28, 2:00pm MT",
    "news": [
     {
      "title": "Is Oscar Health (OSCR) Stock Undervalued Right Now?",
@@ -399,40 +415,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48740.56,
-   "chg_pct": null,
-   "chg": null,
+   "price": 48861.77,
+   "chg_pct": -0.64742017,
+   "chg": -318.40234,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": null,
+   "mcap": 984323653632,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": null,
-   "day_hi": null,
+   "day_lo": 48894.793,
+   "day_hi": 49030.832,
+   "as_of": "Mon Dec 28, 5:11pm MT",
    "news": [
     {
-     "title": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
-     "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss",
-     "when": "Mon Dec 28, 2:10pm MT"
+     "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+     "link": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
+     "when": "Mon Dec 28, 5:00pm MT"
     },
     {
-     "title": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss",
-     "when": "Mon Dec 28, 1:57pm MT"
+     "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/?.tsrc=rss",
+     "when": "Mon Dec 28, 3:46pm MT"
     },
     {
-     "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-     "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss",
-     "when": "Mon Dec 28, 1:16pm MT"
+     "title": "Underdog coin outperforms Bitcoin in 2026",
+     "link": "https://www.thestreet.com/crypto/markets/underdog-coin-outperforms-bitcoin-in-2026?.tsrc=rss",
+     "when": "Mon Dec 28, 3:29pm MT"
     },
     {
-     "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
-     "link": "https://beincrypto.com/peter-schiff-microstrategy-strc-bitcoin-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-     "when": "Mon Dec 28, 12:51pm MT"
+     "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
+     "when": "Mon Dec 28, 3:16pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -440,63 +457,61 @@
  ],
  "macro": {
   "SMH": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 451.88,
+   "chg_pct": 0.71994007,
+   "chg": 3.230011,
+   "as_of": "Mon Dec 28, 2:00pm MT"
   },
   "^TNX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 5.0360003,
+   "chg_pct": 0.15911643,
+   "chg": 0.008000374,
+   "as_of": "Mon Dec 28, 12:59pm MT"
   },
   "^TYX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 5.438,
+   "chg_pct": 0.11045732,
+   "chg": 0.006000042,
+   "as_of": "Mon Dec 28, 12:59pm MT"
   },
   "^FVX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.87,
+   "chg_pct": 0.16453922,
+   "chg": 0.007999897,
+   "as_of": "Mon Dec 28, 12:59pm MT"
   },
   "^IRX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 4.31,
+   "chg_pct": -0.46189332,
+   "chg": -0.01999998,
+   "as_of": "Mon Dec 28, 12:59pm MT"
   },
   "^VIX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 15.43,
+   "chg_pct": 4.1160636,
+   "chg": 0.6100006,
+   "as_of": "Mon Dec 28, 2:15pm MT"
   },
   "DX-Y.NYB": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 106.422,
+   "chg_pct": 0.020672504,
+   "chg": 0.021995544,
+   "as_of": "Mon Dec 28, 4:04pm MT"
   },
   "^GSPC": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 7418.97,
+   "chg_pct": -0.16094837,
+   "chg": -11.959961,
+   "as_of": "Mon Dec 28, 2:36pm MT"
   },
   "^NDX": {
-   "price": null,
-   "chg_pct": null,
-   "chg": null,
-   "as_of": null
+   "price": 27924.635,
+   "chg_pct": -0.28166807,
+   "chg": -78.87695,
+   "as_of": "Mon Dec 28, 3:15pm MT"
   }
  },
- "errors": [
-  "Yahoo quote API: unavailable"
- ],
+ "errors": [],
  "treasury": {
   "date": "12/28/2026",
   "3 Mo": 4.5,
@@ -646,17 +661,17 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 745.49,
-   "oracle": 745.19,
-   "prev": 763.83,
-   "funding": 1.47384e-05,
-   "oi": 104509.224,
-   "oi_usd": 77910581.39976001,
-   "vol": 68096849.98068996,
-   "rsi14": 52.08558919684853,
-   "ema20": 742.2248201904026,
-   "ema50": 747.501436052848,
-   "hi24": 766.48,
+   "mark": 746.49,
+   "oracle": 745.89,
+   "prev": 756.07,
+   "funding": 3.16217e-05,
+   "oi": 106790.124,
+   "oi_usd": 79717759.66476,
+   "vol": 67317802.30367996,
+   "rsi14": 53.573883486924586,
+   "ema20": 742.9837159400644,
+   "ema50": 747.1691476914186,
+   "hi24": 759.66,
    "lo24": 713.73
   },
   "SPCX": {
@@ -664,16 +679,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.29,
-   "oracle": 154.23,
-   "prev": 156.05,
-   "funding": 6.6627e-06,
-   "oi": 932991.3600000001,
-   "oi_usd": 143951236.93440002,
-   "vol": 50582805.34289999,
-   "rsi14": 49.98845935070466,
-   "ema20": 154.2594636252317,
-   "ema50": 154.51775447846734,
+   "mark": 154.67,
+   "oracle": 154.6,
+   "prev": 155.46,
+   "funding": 7.2773e-06,
+   "oi": 933615.2000000001,
+   "oi_usd": 144402262.984,
+   "vol": 47882719.48020001,
+   "rsi14": 53.13058722205012,
+   "ema20": 154.35959998827806,
+   "ema50": 154.53034063236663,
    "hi24": 156.68,
    "lo24": 151.16
   },
@@ -685,18 +700,13 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 385.36,
-   "oracle": 385.36,
-   "prev": 392.88,
+   "mark": 384.77,
+   "oracle": 384.8,
+   "prev": 392.84,
    "funding": 6.25e-06,
-   "oi": 138953.262,
-   "oi_usd": 53547029.044319995,
-   "vol": 12261218.50427,
-   "rsi14": 45.79635502445427,
-   "ema20": 385.81784921142986,
-   "ema50": 388.33212647675686,
-   "hi24": 393.38,
-   "lo24": 379.65
+   "oi": 138242.144,
+   "oi_usd": 53191429.746879995,
+   "vol": 11465782.05568
   },
   "LMND": {
    "stale": []
@@ -720,377 +730,369 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48773.0,
-   "oracle": 48793.0,
-   "prev": 49566.0,
+   "mark": 48906.0,
+   "oracle": 48924.9,
+   "prev": 49046.0,
    "funding": 1.25e-05,
-   "oi": 52259.2740600001,
-   "oi_usd": 2548841573.728385,
-   "vol": 2964039312.937171,
-   "rsi14": 51.796493458869804,
-   "ema20": 48643.32955955978,
-   "ema50": 48906.14699302389,
-   "hi24": 49917.0,
+   "oi": 52315.21408,
+   "oi_usd": 2558527859.7964797,
+   "vol": 2914975418.847941,
+   "rsi14": 56.45482536687211,
+   "ema20": 48698.47369217147,
+   "ema50": 48899.59747704574,
+   "hi24": 49432.0,
    "lo24": 47668.0
   },
-  "_at": 1798493823
+  "_at": 1798503445
  },
  "xdrivers": {
-  "generated_mt": "Mon, Dec 28, 7:25am MT",
-  "window": "Dec 23 \u2013 Dec 28, 2026",
-  "method": "X search (relevancy, last ~3\u20135 days) + X posts; explanations are likely, inferred, not confirmed. Monday pre-market refresh: US stock markets were closed Dec 25\u201327, so equity moves are Thursday Dec 24 half-day closes vs Wednesday Dec 23 closes, with 5-day changes vs Thursday Dec 17 closes, from Yahoo. Bitcoin trades 24/7 and is live Dec 28 vs the Dec 27 UTC daily close and 5-day vs the Dec 23 UTC close.",
+  "generated_mt": "Mon, Dec 28, 3:02pm MT",
+  "window": "Dec 24 \u2013 Dec 28, 2026",
+  "method": "X search (relevancy, last ~3\u20135 days plus Monday Dec 28 targeted queries) + X posts; explanations are likely, inferred, not confirmed. Monday post-close refresh: equity moves are Monday Dec 28 closes vs Thursday Dec 24 half-day closes, with 5-day changes vs Friday Dec 18 closes, from Yahoo. Bitcoin trades 24/7 and is live Dec 28 vs the Dec 27 UTC daily close and 5-day vs the Dec 23 UTC close.",
   "tickers": {
    "MU": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": -1.41,
-     "d5_pct": -11.59
+     "last_date": "Dec 28",
+     "last_pct": -1.83,
+     "d5_pct": -7.45
     },
-    "explanation": "Likely: MU edged down -1.41% on Thursday's half-day to $760.19, extending its 5-session post-earnings slide to -11.59% despite record $63.61B Q1 FY2027 revenue and $19.12B in mid-December buybacks at an average of $765. X commentary attributes the dip to post-earnings consolidation, margin stress-testing, and a technical test near its 50-week moving average rather than weakening AI-memory demand (likely, inferred).",
+    "explanation": "Likely: MU slipped -1.83% on Monday to $746.26 (-7.45% over 5 sessions), extending its post-earnings pullback despite bullish AI memory fundamentals. X discussion points to conflicting Monday headlines\u2014selling pressure around reports of a Chinese memory rival being removed from a Pentagon list alongside broad tech weakness\u2014offsetting a UBS note projecting $400B+ in 2027\u20132029 free cash flow and up to ~40% stock buybacks by end-2028 (likely, inferred).",
     "sources": [
      {
-      "handle": "anni_sen",
-      "mt": "Dec 26, 8:08pm",
-      "url": "https://x.com/anni_sen/status/2137022677193998745",
-      "likes": 110,
-      "views": 13473,
-      "gist": "Stress-tested Micron's post-Q1 FY2027 margins and valuation under downside pricing scenarios following the record earnings report"
+      "handle": "MarcusWallStX",
+      "mt": "Dec 28, 8:11am",
+      "url": "https://x.com/MarcusWallStX/status/2137567159295660308",
+      "likes": 30,
+      "views": 8865,
+      "gist": "Noted competing Monday headlines pulling MU in opposite directions: a Chinese rival's removal from a Pentagon list pressuring the stock vs. UBS's massive buyback projection"
      },
      {
-      "handle": "52Evergreen",
-      "mt": "Dec 24, 6:35am",
-      "url": "https://x.com/52Evergreen/status/2136093365687209991",
-      "likes": 26,
-      "views": 5641,
-      "gist": "Framed MU's pullback near $771 as a key consolidation test holding just above its 50-week moving average"
+      "handle": "josenajarro",
+      "mt": "Dec 28, 6:33am",
+      "url": "https://x.com/josenajarro/status/2137542513179160821",
+      "likes": 15,
+      "views": 2526,
+      "gist": "Highlighted a UBS note projecting Micron could generate over $400B in 2027\u20132029 free cash flow and buy back ~40% of its stock (~$344B) by end-2028"
      },
      {
-      "handle": "QuantAlphaXXX",
-      "mt": "Dec 27, 1:41am",
-      "url": "https://x.com/QuantAlphaXXX/status/2137106630902735170",
-      "likes": 14,
-      "views": 2377,
-      "gist": "Noted Micron repurchased $19.12B of stock in mid-December at an average of $765 and added $36B to its buyback authorization, yet MU closed at $760.19 (-1.41%) on Dec 24"
+      "handle": "SemiconductorsX",
+      "mt": "Dec 28, 8:48am",
+      "url": "https://x.com/SemiconductorsX/status/2137576422013358111",
+      "likes": 9,
+      "views": 1078,
+      "gist": "Summarized UBS analyst Timothy Arcuri's view of persistent HBM/DRAM tight supply through 2028 and ~35%\u201340% stock retirement after CHIPS Act buyback limits expired Dec 9"
      },
      {
-      "handle": "KatyHuntxxx",
-      "mt": "Dec 25, 1:46am",
-      "url": "https://x.com/KatyHuntxxx/status/2136383106055815406",
-      "likes": 10,
-      "views": 900,
-      "gist": "Highlighted MU slipping another 1.41% on Dec 24 despite record $63.61B Q1 FY2027 revenue"
+      "handle": "memommo78",
+      "mt": "Dec 25, 7:34am",
+      "url": "https://x.com/memommo78/status/2136470719441834018",
+      "likes": 12,
+      "views": 411,
+      "gist": "Highlighted Micron's record $63.6B quarterly revenue (+366% YoY) and sold-out 2027 HBM supply"
      }
     ]
    },
    "SPCX": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": 0.15,
-     "d5_pct": 1.8
+     "last_date": "Dec 28",
+     "last_pct": -0.44,
+     "d5_pct": 0.31
     },
-    "explanation": "Likely: SPCX ticked up +0.15% on Thursday's half-day to $155.15 (+1.80% over 5 sessions), holding gains near a ~$2.1T market cap. X discussion centers on SpaceX's milestone Starship Flight 16 full orbital double catch, 24 Starlink V3 satellite deployments, and institutional framing of SpaceX's launch dominance alongside top-three ETF weightings (likely, inferred).",
+    "explanation": "Likely: SPCX edged down -0.44% on Monday to $154.47 (+0.31% over 5 sessions), consolidating near $155 after Thursday's half-day close above that mark. X chatter weighs bullish reaction to Starship Flight 16's full two-stage catch, strong Starlink/Q1 revenue projections, and retail Trump Account enthusiasm against mild Monday tech softness and scrutiny over Starlink Ukraine connection limits (likely, inferred).",
     "sources": [
      {
-      "handle": "antibearthesis",
-      "mt": "Dec 27, 4:04pm",
-      "url": "https://x.com/antibearthesis/status/2137323645781565721",
-      "likes": 139,
-      "views": 22952,
-      "gist": "Highlighted SpaceX's launch moat as rival satellite constellations still rely on SpaceX rockets to deploy hardware"
-     },
-     {
-      "handle": "ArkkDaily",
-      "mt": "Dec 27, 12:12pm",
-      "url": "https://x.com/ArkkDaily/status/2137265256514912361",
-      "likes": 64,
-      "views": 12524,
-      "gist": "Noted SpaceX (SPCX) ranks as the #3 holding in ARK Next Generation Technology ETF (ARKW) at 5.81%"
+      "handle": "NeoTSX",
+      "mt": "Dec 27, 6:19am",
+      "url": "https://x.com/NeoTSX/status/2137176611266957451",
+      "likes": 108,
+      "views": 25147,
+      "gist": "Noted heavy retail demand as families rushed to claim SpaceX-seeded youth accounts, contrasting with earlier Senate pushback on retirement accounts"
      },
      {
       "handle": "SpaceAlphaX11",
       "mt": "Dec 27, 8:54am",
       "url": "https://x.com/SpaceAlphaX11/status/2137215545103745216",
-      "likes": 43,
-      "views": 4624,
-      "gist": "Cited Morgan Stanley noting combined non-SPCX space coverage equals less than 5% of SpaceX's implied equity value"
+      "likes": 45,
+      "views": 4901,
+      "gist": "Cited Morgan Stanley noting that all other covered space companies combined represent under 5% of SpaceX's implied equity value"
      },
      {
-      "handle": "Ginasassyass",
-      "mt": "Dec 25, 4:54pm",
-      "url": "https://x.com/Ginasassyass/status/2136611664216678674",
-      "likes": 12,
-      "views": 567,
-      "gist": "Recapped SpaceX's milestone week: first full orbital double catch on Starship Flight 16 and 24 Starlink V3 satellites deployed with SPCX holding near $155"
+      "handle": "ren_stocks",
+      "mt": "Dec 28, 1:47pm",
+      "url": "https://x.com/ren_stocks/status/2137651771635830793",
+      "likes": 22,
+      "views": 4468,
+      "gist": "Highlighted 161% YoY quarterly sales growth to $14.6B, Q1 guidance of $33B\u2013$37B, 13.6M Starlink subscribers, and Starship Flight 16's full two-stage catch"
+     },
+     {
+      "handle": "Andrew1Parke",
+      "mt": "Dec 28, 5:27am",
+      "url": "https://x.com/Andrew1Parke/status/2137525967342252117",
+      "likes": 6,
+      "views": 566,
+      "gist": "Flagged governance debate after SpaceX acknowledged restricting satellite connections in Ukraine, raising Starlink and Starshield oversight questions"
      }
     ]
    },
    "TSLA": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": -0.13,
-     "d5_pct": 4.65
+     "last_date": "Dec 28",
+     "last_pct": -1.95,
+     "d5_pct": -1.91
     },
-    "explanation": "Likely: TSLA finished nearly flat at -0.13% on Thursday's half-day to $393.52 while preserving a +4.65% 5-day advance. X sentiment ties the weekly strength to Tesla's first private Cybercab handovers in Austin and a Texas DMV fleet update, with attention now shifting toward Jan 2 Q4 delivery figures (likely, inferred).",
+    "explanation": "Likely: TSLA fell -1.95% on Monday to $385.83 (-1.91% over 5 sessions), underperforming the broader market. X traders attribute the slide to pre-release caution around Q4 deliveries\u2014where ~479.6K consensus sits below the ~483.9K needed to top 2023's annual record\u2014alongside the ongoing Texas Cybercab pause after a December incident and faded SpaceX merger speculation (likely, inferred).",
     "sources": [
      {
-      "handle": "DrivenByNikiG",
-      "mt": "Dec 23, 10:06am",
-      "url": "https://x.com/DrivenByNikiG/status/2135784023981187508",
-      "likes": 47,
-      "views": 3431,
-      "gist": "Flagged Tesla's first personal Cybercab handovers in Austin and 416 Cybercabs added in a Texas DMV update as key robotaxi catalysts near $391"
+      "handle": "Gate",
+      "mt": "Dec 28, 7:30am",
+      "url": "https://x.com/Gate/status/2137556708457173188",
+      "likes": 11,
+      "views": 14009,
+      "gist": "Flagged Tesla Q4 deliveries alongside Fed minutes, Treasury auctions, and AI chip export controls as key market catalysts for Dec 28\u2013Jan 3"
      },
      {
-      "handle": "BacklogAlpha",
-      "mt": "Dec 28, 4:30am",
-      "url": "https://x.com/BacklogAlpha/status/2137511385273639342",
-      "likes": 23,
-      "views": 750,
-      "gist": "Highlighted Tesla's expected Jan 2 release of Q4 and full-year vehicle delivery numbers as the next major catalyst"
+      "handle": "Katiexnay",
+      "mt": "Dec 28, 1:02pm",
+      "url": "https://x.com/Katiexnay/status/2137640279742329089",
+      "likes": 11,
+      "views": 429,
+      "gist": "Cited Monday selling pressure from failed SpaceX merger talk, the ongoing Cybercab pause after an incident, and upcoming Q4 deliveries"
      },
      {
-      "handle": "DroppedCurb",
-      "mt": "Dec 26, 7:29am",
-      "url": "https://x.com/DroppedCurb/status/2136831691599581582",
-      "likes": 5,
-      "views": 199,
-      "gist": "Contrasted Wall Street's wide TSLA valuation split around $393, spanning from $500 (Wedbush) down to $25 (GLJ Research)"
+      "handle": "MarketObsHQ",
+      "mt": "Dec 28, 11:35am",
+      "url": "https://x.com/MarketObsHQ/status/2137618406421541221",
+      "likes": 7,
+      "views": 926,
+      "gist": "Noted Tesla could beat Q4 consensus (~479.6K) and still finish 2026 below 2023's annual record (483.9K), keeping focus on Robotaxi and Optimus"
      },
      {
-      "handle": "Tickeron",
-      "mt": "Dec 25, 7:05am",
-      "url": "https://x.com/Tickeron/status/2136463222962102286",
-      "likes": 2,
-      "views": 351,
-      "gist": "Framed Tesla's first private Cybercab delivery as a tangible robotaxi commercialization milestone supporting the stock"
+      "handle": "ExpectedThrill",
+      "mt": "Dec 28, 10:37am",
+      "url": "https://x.com/ExpectedThrill/status/2137603866979881362",
+      "likes": 7,
+      "views": 458,
+      "gist": "Linked TSLA's Monday lag vs. Nasdaq to Q4 delivery consensus trailing the 2023 record and Cybercab rides remaining suspended in Texas"
      }
     ]
    },
    "LMND": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": 0.05,
-     "d5_pct": 5.96
+     "last_date": "Dec 28",
+     "last_pct": 0.92,
+     "d5_pct": 0.85
     },
-    "explanation": "Likely: LMND held flat at +0.05% on Thursday's half-day to $43.35, locking in a +5.96% 5-day gain. X commentary points to lingering momentum from President Shai Wininger's ~$1.01M insider purchase at $36.08 alongside bullish 2027 AI-adopter narratives and Q3 revenue/reinsurance breakdowns (likely, inferred).",
+    "explanation": "Likely: LMND gained +0.92% on Monday to $43.75 (+0.85% over 5 sessions), holding up against a softer tech tape. X discussion centers on constructive 2027 AI-application rotation, President Shai Wininger's ~$1.01M insider purchase, and recent 34% in-force premium and 73% revenue growth, with no single Monday headline driving the move (likely, inferred).",
     "sources": [
      {
       "handle": "VanquishTrader",
       "mt": "Dec 24, 8:26am",
       "url": "https://x.com/VanquishTrader/status/2136121467788263876",
-      "likes": 68,
-      "views": 3138,
-      "gist": "Called LMND one of the most underappreciated AI-adopter equities heading into 2027"
-     },
-     {
-      "handle": "WallStreetplt",
-      "mt": "Dec 23, 10:16am",
-      "url": "https://x.com/WallStreetplt/status/2135786613032595794",
-      "likes": 13,
-      "views": 2020,
-      "gist": "Highlighted President Shai Wininger's $1.01M open-market purchase at $36.08, with LMND rebounding over 20% above that level"
+      "likes": 69,
+      "views": 3173,
+      "gist": "Highlighted LMND as an underappreciated AI-adoption beneficiary heading into 2027"
      },
      {
       "handle": "Soulwandering15",
       "mt": "Dec 27, 5:47am",
       "url": "https://x.com/Soulwandering15/status/2137168367945388269",
-      "likes": 13,
-      "views": 677,
-      "gist": "Noted Wininger's ~$1.01M insider purchase at $36.08 attracted attention while cautioning insider buying alone does not guarantee sustained upside"
+      "likes": 15,
+      "views": 968,
+      "gist": "Noted Lemonade President Shai Wininger's ~$1.01M open-market stock purchase (28,000 units at $36.08) as a sentiment signal"
      },
      {
       "handle": "HeimdallrInvest",
       "mt": "Dec 25, 9:02am",
       "url": "https://x.com/HeimdallrInvest/status/2136492686127333739",
       "likes": 12,
-      "views": 1097,
-      "gist": "Broke down Lemonade's 34% in-force premium growth and 73% revenue growth alongside lower reinsurance ceding (19.0% vs 55.1%)"
+      "views": 1108,
+      "gist": "Broke down 34% in-force premium growth and 73% revenue growth, noting lower ceded reinsurance (19.0% vs. 55.1%) alongside retained claims risk"
+     },
+     {
+      "handle": "XJasonChris",
+      "mt": "Dec 28, 6:50am",
+      "url": "https://x.com/XJasonChris/status/2137546748780527903",
+      "likes": 9,
+      "views": 436,
+      "gist": "Pointed to investor rotation away from AI infrastructure toward AI-application names including LMND"
      }
     ]
    },
    "UPST": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": 0.71,
-     "d5_pct": 5.51
+     "last_date": "Dec 28",
+     "last_pct": -2.88,
+     "d5_pct": -0.67
     },
-    "explanation": "No clear X driver. UPST rose +0.71% on Thursday's half-day to $18.38 (+5.51% over 5 sessions) on light holiday-week trade. X chatter is sparse, limited to general fintech watchlists and occasional recaps of last quarter's $4.1B loan origination volume with no new company-specific catalyst (likely, inferred).",
+    "explanation": "No clear X driver. UPST fell -2.88% on Monday to $17.85 (-0.67% over 5 sessions) amid light, mixed retail chatter debating whether fintech lenders have bottomed for 2027 versus skeptical watchlist calls, with no company-specific catalyst on X (likely, inferred).",
     "sources": [
-     {
-      "handle": "Biotech2k1",
-      "mt": "Dec 26, 11:38am",
-      "url": "https://x.com/Biotech2k1/status/2136894392715595818",
-      "likes": 25,
-      "views": 4087,
-      "gist": "Listed UPST among fintech names being watched alongside SOFI, AFRM, and LMND in a rotation out of biotech"
-     },
      {
       "handle": "ankushtasildar",
       "mt": "Dec 24, 7:31pm",
       "url": "https://x.com/ankushtasildar/status/2136288679765348781",
       "likes": 7,
-      "views": 497,
-      "gist": "Highlighted Upstart originating $4.1B across 574,089 loans last quarter (+44%), arguing AI lending volume is returning"
+      "views": 517,
+      "gist": "Highlighted Upstart's $4.1B prior-quarter loan originations (+44% across 574K loans) as evidence AI lending volume is returning"
+     },
+     {
+      "handle": "macro_guru",
+      "mt": "Dec 28, 8:29am",
+      "url": "https://x.com/macro_guru/status/2137571757548806360",
+      "likes": 4,
+      "views": 419,
+      "gist": "Asked whether fintech names like UPST and SOFI have bottomed heading into 2027 on easing inflation and potential rate cuts"
+     },
+     {
+      "handle": "xstreamecho",
+      "mt": "Dec 28, 5:45am",
+      "url": "https://x.com/xstreamecho/status/2137530468107268547",
+      "likes": 2,
+      "views": 410,
+      "gist": "Criticized recycled 2027 bull theses on UPST following its difficult 2026 performance"
      }
     ]
    },
    "UMAC": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": 4.99,
-     "d5_pct": 13.9
+     "last_date": "Dec 28",
+     "last_pct": 0.9,
+     "d5_pct": 6.48
     },
-    "explanation": "Likely: UMAC surged +4.99% on Thursday's half-day to $12.21, capping a +13.90% 5-day rally. X traders point to a Politico report of an imminent White House drone executive order and FAA BVLOS flight rule, reinforced by institutional Q3 accumulation and fresh overnight defense-sector momentum heading into Monday (likely, inferred).",
+    "explanation": "Likely: UMAC rose +0.90% on Monday to $12.32 (+6.48% over 5 sessions), extending a strong week for U.S. drone stocks. X traders link Monday's relative strength to overnight defense-sector buying following news of a U.S. strike on Cuba, reinforced by bullish discussion of UMAC's Q3 institutional accumulation, 35.4% gross margin, and 551% YoY revenue growth (likely, inferred).",
     "sources": [
-     {
-      "handle": "OracleNYSE",
-      "mt": "Dec 24, 9:23am",
-      "url": "https://x.com/OracleNYSE/status/2136135716367389072",
-      "likes": 141,
-      "views": 12060,
-      "gist": "Cited a Politico report that the White House could issue a new drone executive order as soon as next week alongside a landmark FAA rule expanding beyond-visual-line-of-sight flights"
-     },
      {
       "handle": "marco__reed",
       "mt": "Dec 28, 2:11am",
       "url": "https://x.com/marco__reed/status/2137476636115349846",
-      "likes": 31,
-      "views": 7189,
-      "gist": "Noted defense and drone equities including UMAC (+4% overnight) catching a bid following weekend geopolitical headlines"
+      "likes": 35,
+      "views": 9428,
+      "gist": "Reported defense and drone stocks rallying overnight after a U.S. strike on Cuba, with UMAC up ~4% premarket alongside RCAT, AVAV, and KTOS"
      },
      {
       "handle": "HedgeFollow",
       "mt": "Dec 24, 10:54am",
       "url": "https://x.com/HedgeFollow/status/2136158692466999598",
       "likes": 22,
-      "views": 1440,
-      "gist": "Flagged that all top 10 institutional holders of UMAC increased their stakes in Q3 with zero sellers"
+      "views": 1469,
+      "gist": "Noted all top 10 institutional holders of UMAC added to their positions in Q3 with zero sellers"
      },
      {
-      "handle": "EllisKryla",
-      "mt": "Dec 27, 3:19am",
-      "url": "https://x.com/EllisKryla/status/2137131165106450754",
-      "likes": 13,
-      "views": 712,
-      "gist": "Highlighted UMAC's weekly technical curl (MACD and RSI turning higher) alongside a broader rebound across drone equities"
+      "handle": "SmokeySnipe",
+      "mt": "Dec 27, 9:27pm",
+      "url": "https://x.com/SmokeySnipe/status/2137404947515998621",
+      "likes": 19,
+      "views": 923,
+      "gist": "Compared UMAC against drone peers (RCAT, AVAV, ONDS, KTOS), highlighting its peer-leading 35.4% gross margin despite a richer sales multiple"
+     },
+     {
+      "handle": "StonkValue",
+      "mt": "Dec 26, 2:16pm",
+      "url": "https://x.com/StonkValue/status/2136934119569608712",
+      "likes": 2,
+      "views": 574,
+      "gist": "Highlighted UMAC's 551% YoY Q3 2026 revenue growth as an NDAA-compliant U.S. drone component supplier targeting positive adjusted EBITDA in 2027"
      }
     ]
    },
    "BLZE": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": 1.06,
-     "d5_pct": 4.4
+     "last_date": "Dec 28",
+     "last_pct": -2.11,
+     "d5_pct": -4.12
     },
-    "explanation": "No clear X driver. BLZE gained +1.06% on Thursday's half-day to $10.45 (+4.40% over 5 sessions) on quiet holiday volume. X mentions are mostly product-focused around Backblaze B2 startup credits and developer tooling, with no stock-specific catalyst (likely, inferred).",
+    "explanation": "No clear X driver. BLZE fell -2.11% on Monday to $10.23 (-4.12% over 5 sessions); recent X mentions of Backblaze are limited to developer and product chatter around B2 object storage and backup tools rather than stock catalysts (likely, inferred).",
     "sources": [
      {
-      "handle": "Vidur2302",
-      "mt": "Dec 23, 10:03am",
-      "url": "https://x.com/Vidur2302/status/2135783366876340602",
-      "likes": 10,
-      "views": 384,
-      "gist": "Highlighted Backblaze's Flamethrower startup program offering AI startups up to $100K in free B2 cloud storage credits"
+      "handle": "The_HappyPath",
+      "mt": "Dec 24, 1:59pm",
+      "url": "https://x.com/The_HappyPath/status/2136205020144300309",
+      "likes": 15,
+      "views": 571,
+      "gist": "Compared Backblaze B2 alongside Cloudflare R2 and DigitalOcean Spaces as S3-compatible alternatives to hyperscaler object storage"
      },
      {
-      "handle": "t_willekens",
-      "mt": "Dec 27, 10:47am",
-      "url": "https://x.com/t_willekens/status/2137243939593708009",
-      "likes": 3,
-      "views": 61,
-      "gist": "Compared Backblaze B2's 47% quarterly cloud storage revenue growth favorably against Azure (48%) and AWS (39%)"
-     },
-     {
-      "handle": "sansynx",
-      "mt": "Dec 23, 11:16am",
-      "url": "https://x.com/sansynx/status/2135801700250501456",
-      "likes": 3,
-      "views": 64,
-      "gist": "Shared joining Backblaze's startup program with $5,000 in cloud storage credits"
+      "handle": "JoeBeOne",
+      "mt": "Dec 28, 9:12am",
+      "url": "https://x.com/JoeBeOne/status/2137582416214552581",
+      "likes": 2,
+      "views": 141,
+      "gist": "Criticized Backblaze and DigitalOcean for lacking passkey or hardware security key support"
      }
     ]
    },
    "OSCR": {
     "move": {
-     "last_date": "Dec 24",
-     "last_pct": -0.31,
-     "d5_pct": 1.68
+     "last_date": "Dec 28",
+     "last_pct": -1.5,
+     "d5_pct": 2.07
     },
-    "explanation": "No clear X driver. OSCR dipped -0.31% on Thursday's half-day to $26.00 (+1.68% over 5 sessions), consolidating above its prior $22\u2013$25 breakout range. X commentary is mixed between bullish profitability recaps and technical support calls versus KFF claim-denial scrutiny, with no fresh company news (likely, inferred).",
+    "explanation": "Likely: OSCR slipped -1.50% on Monday to $25.61, though it remains up +2.07% over 5 sessions. There is no clear Monday-specific negative catalyst on X; recent discussion is largely constructive around CEO Mark Bertolini's three 2026 operating profit guidance hikes (to $850M\u2013$950M) and $19B+ revenue scale, alongside minor scrutiny over KFF ACA claim-denial data (likely, inferred).",
     "sources": [
+     {
+      "handle": "lordcoal1",
+      "mt": "Dec 28, 10:23am",
+      "url": "https://x.com/lordcoal1/status/2137600259349942434",
+      "likes": 60,
+      "views": 5688,
+      "gist": "Praised CEO Mark Bertolini for raising 2026 operating profit guidance three times (from $250M\u2013$450M up to $850M\u2013$950M) while scaling revenue past $19B"
+     },
      {
       "handle": "ankushtasildar",
       "mt": "Dec 24, 7:49pm",
       "url": "https://x.com/ankushtasildar/status/2136293280451375249",
       "likes": 38,
-      "views": 1741,
-      "gist": "Highlighted Oscar Health's $167.3M quarterly earnings and raised full-year operating profit guidance ($850M\u2013$950M vs $600M\u2013$800M)"
-     },
-     {
-      "handle": "Abigail_sight",
-      "mt": "Dec 24, 12:34am",
-      "url": "https://x.com/Abigail_sight/status/2136002554534166873",
-      "likes": 32,
-      "views": 1620,
-      "gist": "Set a bullish $32 price target (~23% upside) calling OSCR a holiday-season value pick"
+      "views": 1772,
+      "gist": "Highlighted Oscar Health's $167.3M quarterly earnings and raised $850M\u2013$950M full-year operating earnings guide"
      },
      {
       "handle": "TheHealthcareg",
       "mt": "Dec 25, 2:14pm",
       "url": "https://x.com/TheHealthcareg/status/2136571255616598122",
       "likes": 13,
-      "views": 1611,
-      "gist": "Cited KFF ACA Marketplace data showing Oscar Health had a 24.9% in-network claim denial rate versus the 19% industry average"
-     },
-     {
-      "handle": "Thefundinvest",
-      "mt": "Dec 25, 2:38am",
-      "url": "https://x.com/Thefundinvest/status/2136396137019900060",
-      "likes": 12,
-      "views": 656,
-      "gist": "Noted OSCR closed at $26, holding above its 2024\u20132025 $22\u2013$25 resistance zone as new technical support"
+      "views": 1618,
+      "gist": "Cited KFF ACA Marketplace data showing Oscar Health's 24.9% in-network claim denial rate above the 19% industry average"
      }
     ]
    },
    "BTC": {
     "move": {
      "last_date": "Dec 28",
-     "last_pct": -1.68,
-     "d5_pct": 3
+     "last_pct": -1.29,
+     "d5_pct": 3.41
     },
-    "explanation": "Likely: BTC slid -1.68% on Monday morning to ~$48,408 (+3.00% over 5 days), extending its pullback from Christmas Day's brief push above $50,000. X traders cite repeated technical rejections at the $50K\u2013$50.5K resistance zone, thin post-holiday liquidity, and lingering extreme fear (sentiment in the low teens) outweighing earlier $281.7M spot Bitcoin ETF inflows (likely, inferred).",
+    "explanation": "Likely: BTC pulled back -1.29% on Monday to ~$48,603 (+3.41% over 5 days) after briefly reclaiming $50K over the holiday weekend. X commentary points to rejection at $50K resistance on thin year-end liquidity and broader Monday risk-off tone following news of the U.S. strike on Cuba, cooling the post-expiry Christmas bounce (likely, inferred).",
     "sources": [
      {
-      "handle": "BlockDogg777",
-      "mt": "Dec 26, 1:49pm",
-      "url": "https://x.com/BlockDogg777/status/2136927523917201498",
-      "likes": 172,
-      "views": 11962,
-      "gist": "Noted Bitcoin broke $50K on Christmas Day before giving back the move while crypto sentiment stayed stuck at 13/100 despite record equity strength"
+      "handle": "nehalzzzz1",
+      "mt": "Dec 27, 10:27pm",
+      "url": "https://x.com/nehalzzzz1/status/2137420194377023662",
+      "likes": 33,
+      "views": 7745,
+      "gist": "Reported renewed selling pressure after BTC briefly touched ~$50.6K and failed to hold above $50K resistance despite a ~+6.1% weekly gain"
      },
      {
-      "handle": "SebyCore",
-      "mt": "Dec 26, 10:10am",
-      "url": "https://x.com/SebyCore/status/2136872245117010155",
-      "likes": 57,
-      "views": 1571,
-      "gist": "Flagged BTC retracing its Christmas $50K push on thin holiday volume while traders watch for reported Fed liquidity injections before US markets reopen"
+      "handle": "Chiondefi",
+      "mt": "Dec 27, 11:08pm",
+      "url": "https://x.com/Chiondefi/status/2137430535634883012",
+      "likes": 14,
+      "views": 278,
+      "gist": "Highlighted BTC sliding from an intraday peak near $50,469 back to ~$48,347 as buyers failed to hold above $50K"
      },
      {
-      "handle": "stitchdegen",
-      "mt": "Dec 25, 3:31am",
-      "url": "https://x.com/stitchdegen/status/2136409462055563534",
-      "likes": 51,
-      "views": 11505,
-      "gist": "Cited $281.7M in Dec 24 spot Bitcoin ETF inflows fueling the initial Christmas break above $50K on light liquidity"
+      "handle": "Cryptodonnet",
+      "mt": "Dec 25, 11:18pm",
+      "url": "https://x.com/Cryptodonnet/status/2136708219128922335",
+      "likes": 10,
+      "views": 436,
+      "gist": "Noted Christmas-session strength lifting BTC over $50K as the year's final major options expiry cleared cleanly alongside returning ETF inflows"
      },
      {
-      "handle": "alexmas155",
-      "mt": "Dec 27, 4:56am",
-      "url": "https://x.com/alexmas155/status/2137155725231358093",
-      "likes": 8,
-      "views": 1146,
-      "gist": "Pointed to repeated rejections at $50,000\u2013$50,500 amid thin post-Christmas liquidity and Extreme Fear"
+      "handle": "Armypiper",
+      "mt": "Dec 28, 7:39am",
+      "url": "https://x.com/Armypiper/status/2137558987117563938",
+      "likes": 7,
+      "views": 303,
+      "gist": "Cited Monday risk-off pressure across markets as the U.S. strike on Cuba added geopolitical uncertainty alongside elevated yields"
      }
     ]
    }
