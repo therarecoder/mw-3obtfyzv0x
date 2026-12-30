@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T10:30:51.857772-07:00",
- "generated_mt": "Wed Dec 30 2026, 10:30am MT",
+ "generated_at": "2026-12-30T10:35:57.463066-07:00",
+ "generated_mt": "Wed Dec 30 2026, 10:35am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -16,14 +16,14 @@
     "Street: D.A. Davidson $3,000 Buy (10/7); consensus ~$1,520-1,630"
    ],
    "watch": "MU levels & catalysts, Gil Luria coverage, Gavin Baker memory views",
-   "price": 700.04,
-   "chg_pct": -1.7281313,
-   "chg": -12.309998,
+   "price": 700.7839,
+   "chg_pct": -1.6236178,
+   "chg": -11.566101,
    "lo52": 284.18,
    "hi52": 1255.0,
-   "mcap": 791503765504,
-   "pe": 6.314631,
-   "fpe": 3.372445,
+   "mcap": 792344854528,
+   "pe": 6.321341,
+   "fpe": 3.3760288,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -31,7 +31,7 @@
    "day_lo": 698.88,
    "day_hi": 720.25,
    "next_earnings": "Wed Mar 24, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?",
@@ -67,14 +67,14 @@
     "Watch: Starship milestones, lock-up/unlock dates, merger-process filings"
    ],
    "watch": "Tesla merger committee watch; Gavin Baker replies",
-   "price": 149.875,
-   "chg_pct": -2.9935274,
-   "chg": -4.625,
+   "price": 150.3372,
+   "chg_pct": -2.6943665,
+   "chg": -4.162796,
    "lo52": 104.83,
    "hi52": 225.64,
-   "mcap": 2035462045696,
-   "pe": 624.4792,
-   "fpe": 54.652428,
+   "mcap": 2041739214848,
+   "pe": 626.405,
+   "fpe": 54.820972,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -82,7 +82,7 @@
    "day_lo": 148.905,
    "day_hi": 155.24,
    "next_earnings": "Tue Feb 9, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",
@@ -95,13 +95,13 @@
      "when": "Wed Dec 30, 8:08am MT"
     },
     {
-     "title": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
-     "link": "https://stocktwits.com/news-articles/markets/equity/space-x-reportedly-cut-off-from-anthropic-ai-models-after-using-claude-to-train-grok/cNdz43FRaQt?.tsrc=rss",
-     "when": "Wed Dec 30, 10:20am MT"
-    },
-    {
      "title": "Elon Musk Called AI \u2018Labs\u2019 \u2018Extremely Pretentious\u2019 This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic\u2019s AI to Train Grok",
      "link": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
+     "when": "Wed Dec 30, 9:57am MT"
+    },
+    {
+     "title": "Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf",
+     "link": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/?.tsrc=rss",
      "when": "Wed Dec 30, 9:57am MT"
     }
    ],
@@ -119,14 +119,14 @@
     "View: merger committee in 2026, deal in 2027, ~$600 on merger + Robotaxi"
    ],
    "watch": "Tesla merger committee watch; Robotaxi watch",
-   "price": 384.41,
-   "chg_pct": 0.044246677,
-   "chg": 0.17001343,
+   "price": 384.425,
+   "chg_pct": 0.048146356,
+   "chg": 0.18499756,
    "lo52": 297.38,
    "hi52": 458.34,
-   "mcap": 1519479685120,
-   "pe": 427.12222,
-   "fpe": 177.5574,
+   "mcap": 1519538929664,
+   "pe": 427.1389,
+   "fpe": 177.56433,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -134,7 +134,7 @@
    "day_lo": 383.34,
    "day_hi": 390.5,
    "next_earnings": "Wed Jan 27, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Tesla is headed for its biggest annual stock decline since 2022",
@@ -168,14 +168,14 @@
     "Watch: loss ratio, gross written premium growth, car insurance ramp"
    ],
    "watch": "Price & news",
-   "price": 42.3,
-   "chg_pct": 0.023642283,
-   "chg": 0.0099983215,
+   "price": 42.35,
+   "chg_pct": 0.14187174,
+   "chg": 0.05999756,
    "lo52": 33.88,
    "hi52": 99.9,
-   "mcap": 3296067328,
+   "mcap": 3299963392,
    "pe": null,
-   "fpe": -48.62069,
+   "fpe": -48.678158,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -183,7 +183,7 @@
    "day_lo": 41.74,
    "day_hi": 42.615,
    "next_earnings": "Thu Feb 18, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Should Investors Buy LMND for Growth Despite Its Valuation Premium?",
@@ -218,14 +218,14 @@
     "Watch: origination volume, conversion, guidance"
    ],
    "watch": "Price, yields & news",
-   "price": 17.025,
-   "chg_pct": -0.23440325,
-   "chg": -0.040000916,
+   "price": 17.055,
+   "chg_pct": -0.058600813,
+   "chg": -0.010000229,
    "lo52": 15.395,
    "hi52": 52.1,
-   "mcap": 1683919872,
-   "pe": 27.909834,
-   "fpe": 5.8576207,
+   "mcap": 1686887168,
+   "pe": 27.959017,
+   "fpe": 5.867943,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -233,7 +233,7 @@
    "day_lo": 16.82,
    "day_hi": 17.15,
    "next_earnings": "Tue Feb 9, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Upstart Is Down 66% From Its January High. What Will It Take to Get Back to $50?",
@@ -267,14 +267,14 @@
     "Watch: drone-component orders, US defense/drone policy headlines"
    ],
    "watch": "Price & news",
-   "price": 11.56,
-   "chg_pct": -2.44829,
-   "chg": -0.28999996,
+   "price": 11.58,
+   "chg_pct": -2.2784848,
+   "chg": -0.27000046,
    "lo52": 7.94,
    "hi52": 34.926,
-   "mcap": 600099328,
+   "mcap": 601137536,
    "pe": null,
-   "fpe": -121.68422,
+   "fpe": -121.89474,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -282,7 +282,7 @@
    "day_lo": 11.4,
    "day_hi": 12.12,
    "next_earnings": "Mon Mar 15, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Can First Breach Turn An Ammo Factory Into A Drone Business?",
@@ -316,14 +316,14 @@
     "Watch: B2 cloud storage growth, AI storage demand, net revenue retention"
    ],
    "watch": "Price & news",
-   "price": 10.55,
-   "chg_pct": 2.1235547,
-   "chg": 0.22000027,
+   "price": 10.57,
+   "chg_pct": 2.323328,
+   "chg": 0.23999977,
    "lo52": 3.261,
    "hi52": 23.99,
-   "mcap": 666760000,
+   "mcap": 668024000,
    "pe": null,
-   "fpe": 34.032257,
+   "fpe": 34.09677,
    "post": null,
    "post_pct": null,
    "pre": null,
@@ -331,7 +331,7 @@
    "day_lo": 10.4,
    "day_hi": 10.92,
    "next_earnings": "Tue Feb 23, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Backblaze Named a Major Player in the IDC MarketScape for North America Public Cloud Object Storage",
@@ -366,22 +366,22 @@
     "Watch: ACA subsidy policy, medical loss ratio"
    ],
    "watch": "Price & news",
-   "price": 24.78,
-   "chg_pct": -3.1274405,
-   "chg": -0.79999924,
+   "price": 24.745,
+   "chg_pct": -3.2642653,
+   "chg": -0.8349991,
    "lo52": 10.69,
    "hi52": 38.5,
-   "mcap": 7698799616,
-   "pe": 11.013333,
-   "fpe": 9.5795145,
+   "mcap": 7687925760,
+   "pe": 10.997778,
+   "fpe": 9.565984,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 24.77,
+   "day_lo": 24.74,
    "day_hi": 25.53,
    "next_earnings": "Wed Feb 10, 2027 (est.)",
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
     {
      "title": "Best Growth Stocks to Buy for December 30th",
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48616.37,
-   "chg_pct": 1.2841889,
-   "chg": 616.41016,
+   "price": 48602.48,
+   "chg_pct": 1.2552501,
+   "chg": 602.51953,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 979280396288,
+   "mcap": 978600525824,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,8 +429,13 @@
    "pre_pct": null,
    "day_lo": 47681.387,
    "day_hi": 49124.6,
-   "as_of": "Wed Dec 30, 10:30am MT",
+   "as_of": "Wed Dec 30, 10:35am MT",
    "news": [
+    {
+     "title": "How Stocks and Bitcoin Reacted to Trump\u2019s Ukraine Peace Signal",
+     "link": "https://beincrypto.com/trump-ukraine-peace-oil-airline-stocks-bitcoin/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "when": "Wed Dec 30, 10:01am MT"
+    },
     {
      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs?.tsrc=rss",
@@ -445,11 +450,6 @@
      "title": "Cipher Digital COO Patrick Kelly Sold About $750,000 of Stock Last Week. Today Cipher Is Falling 5% as Its Anthropic Rally Fades",
      "link": "https://247wallst.com/investing/2026/12/30/cipher-digital-coo-patrick-kelly-sold-about-750000-of-stock-last-week-today-cipher-is-falling-5-as-its-anthropic-rally-fades/?.tsrc=rss",
      "when": "Wed Dec 30, 9:52am MT"
-    },
-    {
-     "title": "Strategy Is Down 21% in a Month. What Will It Take to Get MSTR Stock Back to $80?",
-     "link": "https://www.tikr.com/blog/strategy-is-down-23-in-a-month-what-will-it-take-to-get-mstr-stock-back-to-80?ref=yahoofinance&tlnk=yf-261230-6365wj92&.tsrc=rss",
-     "when": "Wed Dec 30, 9:40am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -457,58 +457,58 @@
  ],
  "macro": {
   "SMH": {
-   "price": 438.885,
-   "chg_pct": -1.158703,
-   "chg": -5.144989,
-   "as_of": "Wed Dec 30, 10:30am MT"
+   "price": 438.95,
+   "chg_pct": -1.1440638,
+   "chg": -5.0799866,
+   "as_of": "Wed Dec 30, 10:35am MT"
   },
   "^TNX": {
-   "price": 5.058,
-   "chg_pct": -0.11848424,
-   "chg": -0.006000042,
-   "as_of": "Wed Dec 30, 10:15am MT"
+   "price": 5.062,
+   "chg_pct": -0.039501023,
+   "chg": -0.0020003319,
+   "as_of": "Wed Dec 30, 10:20am MT"
   },
   "^TYX": {
-   "price": 5.468,
-   "chg_pct": 0.14657195,
-   "chg": 0.007999897,
-   "as_of": "Wed Dec 30, 10:15am MT"
+   "price": 5.4709997,
+   "chg_pct": 0.20142242,
+   "chg": 0.01099968,
+   "as_of": "Wed Dec 30, 10:20am MT"
   },
   "^FVX": {
-   "price": 4.877,
-   "chg_pct": -0.38823158,
-   "chg": -0.019000053,
-   "as_of": "Wed Dec 30, 10:15am MT"
+   "price": 4.88,
+   "chg_pct": -0.3267932,
+   "chg": -0.015999794,
+   "as_of": "Wed Dec 30, 10:20am MT"
   },
   "^IRX": {
    "price": 4.313,
    "chg_pct": -0.27744758,
    "chg": -0.011999607,
-   "as_of": "Wed Dec 30, 10:15am MT"
-  },
-  "^VIX": {
-   "price": 16.33,
-   "chg_pct": 4.9808407,
-   "chg": 0.77999973,
-   "as_of": "Wed Dec 30, 10:15am MT"
-  },
-  "DX-Y.NYB": {
-   "price": 106.982,
-   "chg_pct": 0.16478863,
-   "chg": 0.1760025,
    "as_of": "Wed Dec 30, 10:20am MT"
   },
+  "^VIX": {
+   "price": 16.36,
+   "chg_pct": 5.2090063,
+   "chg": 0.8100004,
+   "as_of": "Wed Dec 30, 10:20am MT"
+  },
+  "DX-Y.NYB": {
+   "price": 106.97,
+   "chg_pct": 0.15355223,
+   "chg": 0.16400146,
+   "as_of": "Wed Dec 30, 10:25am MT"
+  },
   "^GSPC": {
-   "price": 7345.96,
-   "chg_pct": -0.6416361,
-   "chg": -47.43994,
-   "as_of": "Wed Dec 30, 10:30am MT"
+   "price": 7345.06,
+   "chg_pct": -0.65382075,
+   "chg": -48.339844,
+   "as_of": "Wed Dec 30, 10:35am MT"
   },
   "^NDX": {
-   "price": 27609.68,
-   "chg_pct": -0.5263262,
-   "chg": -146.08984,
-   "as_of": "Wed Dec 30, 10:30am MT"
+   "price": 27610.852,
+   "chg_pct": -0.52214766,
+   "chg": -144.91797,
+   "as_of": "Wed Dec 30, 10:35am MT"
   }
  },
  "errors": [],
@@ -661,16 +661,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 700.22,
-   "oracle": 700.15,
-   "prev": 718.81,
+   "mark": 700.92,
+   "oracle": 700.77,
+   "prev": 719.25,
    "funding": 6.25e-06,
-   "oi": 95283.69,
-   "oi_usd": 66719545.411800005,
-   "vol": 62996982.73569,
-   "rsi14": 24.089389425936105,
-   "ema20": 714.3613827897117,
-   "ema50": 724.8137503935781,
+   "oi": 95238.012,
+   "oi_usd": 66754227.37104,
+   "vol": 60516086.33556,
+   "rsi14": 24.52831723854898,
+   "ema20": 714.4213827897117,
+   "ema50": 724.838456275931,
    "hi24": 721.96,
    "lo24": 699.13
   },
@@ -679,16 +679,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 149.96,
-   "oracle": 149.88,
-   "prev": 158.28,
-   "funding": 1.44849e-05,
-   "oi": 916973.92,
-   "oi_usd": 137509409.04320002,
-   "vol": 66871987.5034,
-   "rsi14": 25.759216914871615,
-   "ema20": 153.76541986391004,
-   "ema50": 154.45913548016293,
+   "mark": 150.4,
+   "oracle": 150.35,
+   "prev": 157.99,
+   "funding": 1.53501e-05,
+   "oi": 920092.5399999998,
+   "oi_usd": 138381918.01599997,
+   "vol": 68143310.66619992,
+   "rsi14": 29.16983766697146,
+   "ema20": 153.8073246258148,
+   "ema50": 154.47639038212372,
    "hi24": 158.02,
    "lo24": 148.93
   },
@@ -700,16 +700,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 384.42,
-   "oracle": 384.39,
-   "prev": 385.38,
+   "mark": 384.41,
+   "oracle": 384.42,
+   "prev": 385.41,
    "funding": 6.25e-06,
-   "oi": 125123.862,
-   "oi_usd": 48100115.030039996,
-   "vol": 11140436.408009999,
-   "rsi14": 44.24115546032513,
-   "ema20": 385.34034960922116,
-   "ema50": 385.7262149156124,
+   "oi": 125038.234,
+   "oi_usd": 48065947.53194,
+   "vol": 11134175.56731,
+   "rsi14": 44.75926698443117,
+   "ema20": 385.349873418745,
+   "ema50": 385.73013648423984,
    "hi24": 390.44,
    "lo24": 382.7
   },
@@ -735,20 +735,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48653.0,
-   "oracle": 48674.0,
-   "prev": 48208.0,
+   "mark": 48642.5,
+   "oracle": 48660.8,
+   "prev": 48064.0,
    "funding": 1.25e-05,
-   "oi": 53144.14478,
-   "oi_usd": 2585622075.98134,
-   "vol": 2148676757.421749,
-   "rsi14": 52.452056544323675,
-   "ema20": 48601.277200098615,
-   "ema50": 48589.27375720682,
+   "oi": 53166.47308,
+   "oi_usd": 2586150166.7939,
+   "vol": 2140582843.4263186,
+   "rsi14": 51.95776757393565,
+   "ema20": 48599.37243819385,
+   "ema50": 48588.48944348133,
    "hi24": 49235.0,
    "lo24": 47683.0
   },
-  "_at": 1798651855
+  "_at": 1798652161
  },
  "xdrivers": {
   "generated_mt": "Wed, Dec 30, 7:34am MT",
