@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:26:34.522234-07:00",
- "generated_mt": "Fri Jan 1 2027, 1:26pm MT",
+ "generated_at": "2027-01-01T13:31:39.134963-07:00",
+ "generated_mt": "Fri Jan 1 2027, 1:31pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -90,6 +90,11 @@
      "when": "Fri Jan 1, 5:00am MT"
     },
     {
+     "title": "SpaceX Celebrates \u201cFive Starship Flights\u201d in 2026. UBS\u2019s $230 Target Needs 1,500 a Year by 2031",
+     "link": "https://www.tikr.com/blog/spacex-celebrates-five-starship-flights-in-2026-ubss-230-target-needs-1500-a-year-by-2031?ref=yahoofinance&tlnk=yf-270101-jhqc6h3j&.tsrc=rss",
+     "when": "Fri Jan 1, 1:16pm MT"
+    },
+    {
      "title": "Is SpaceX Stock a Buy Below $160?",
      "link": "https://www.fool.com/investing/2027/01/01/is-spacex-stock-a-buy-below-160/?.tsrc=rss",
      "when": "Fri Jan 1, 11:20am MT"
@@ -98,11 +103,6 @@
      "title": "Is Bloom Energy (BE) Undervalued As SpaceX Data Center Plans Refocus Attention?",
      "link": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-undervalued-spacex-data-180706576.html?.tsrc=rss",
      "when": "Fri Jan 1, 11:07am MT"
-    },
-    {
-     "title": "\u201cYou Can\u2019t Compete Against a Terrestrial Network With Satellite\u201d: Verizon\u2019s CEO on SpaceX",
-     "link": "https://247wallst.com/investing/2027/01/01/you-cant-compete-against-a-terrestrial-network-with-satellite-verizons-ceo-on-spacex/?.tsrc=rss",
-     "when": "Fri Jan 1, 10:28am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48919.2,
-   "chg_pct": -0.58734,
-   "chg": -289.01953,
+   "price": 48855.23,
+   "chg_pct": -0.71733606,
+   "chg": -352.98828,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 984307335168,
+   "mcap": 983824138240,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,7 +429,7 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 1:26pm MT",
+   "as_of": "Fri Jan 1, 1:31pm MT",
    "news": [
     {
      "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
@@ -646,16 +646,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 679.63,
-   "oracle": 679.98,
+   "mark": 679.39,
+   "oracle": 679.91,
    "prev": 682.98,
    "funding": 6.25e-06,
-   "oi": 109120.242,
-   "oi_usd": 74161390.07045999,
-   "vol": 8539390.668710006,
-   "rsi14": 39.15840715677868,
-   "ema20": 681.5642803965768,
-   "ema50": 688.7126469752252,
+   "oi": 109112.31,
+   "oi_usd": 74129812.29089999,
+   "vol": 8543827.889550004,
+   "rsi14": 37.555938967752134,
+   "ema20": 681.5014232537197,
+   "ema50": 688.686764622284,
    "hi24": 684.62,
    "lo24": 675.2
   },
@@ -664,16 +664,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.79,
+   "mark": 153.78,
    "oracle": 153.81,
    "prev": 151.95,
    "funding": 6.25e-06,
-   "oi": 1068221.4199999997,
-   "oi_usd": 164281772.18179995,
-   "vol": 27126509.17300002,
-   "rsi14": 61.41942687277994,
-   "ema20": 153.36722289130154,
-   "ema50": 153.0131681821565,
+   "oi": 1068190.66,
+   "oi_usd": 164266359.6948,
+   "vol": 27137837.77220002,
+   "rsi14": 60.54893774091358,
+   "ema20": 153.363413367492,
+   "ema50": 153.01159955470553,
    "hi24": 154.37,
    "lo24": 151.83
   },
@@ -689,9 +689,9 @@
    "oracle": 394.03,
    "prev": 391.21,
    "funding": 6.25e-06,
-   "oi": 128759.816,
-   "oi_usd": 50732655.10216,
-   "vol": 7392553.328190003,
+   "oi": 128746.87,
+   "oi_usd": 50727554.2487,
+   "vol": 7406664.333690002,
    "rsi14": 67.40707124475026,
    "ema20": 392.90210163269825,
    "ema50": 390.52304082451366,
@@ -720,20 +720,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48954.0,
-   "oracle": 48975.6,
+   "mark": 48895.0,
+   "oracle": 48917.1,
    "prev": 49323.0,
-   "funding": 1.25e-05,
-   "oi": 55667.18616,
-   "oi_usd": 2725131431.27664,
-   "vol": 1723243303.3541996,
-   "rsi14": 40.31547250691802,
-   "ema20": 49267.112994867566,
-   "ema50": 49393.08635730524,
+   "funding": 1.24779e-05,
+   "oi": 55681.56632,
+   "oi_usd": 2722550185.2163997,
+   "vol": 1729562753.5126617,
+   "rsi14": 39.34744371538848,
+   "ema20": 49262.160613915185,
+   "ema50": 49391.04714161897,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798835197
+  "_at": 1798835502
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
