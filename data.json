@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:21:30.079455-07:00",
- "generated_mt": "Fri Jan 1 2027, 1:21pm MT",
+ "generated_at": "2027-01-01T13:26:34.522234-07:00",
+ "generated_mt": "Fri Jan 1 2027, 1:26pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48962.19,
-   "chg_pct": -0.49997205,
-   "chg": -246.02734,
+   "price": 48919.2,
+   "chg_pct": -0.58734,
+   "chg": -289.01953,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 986310705152,
+   "mcap": 984307335168,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,8 +429,13 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 1:21pm MT",
+   "as_of": "Fri Jan 1, 1:26pm MT",
    "news": [
+    {
+     "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
+     "when": "Fri Jan 1, 1:13pm MT"
+    },
     {
      "title": "Gemini Predicts Where Solana Could Be by the End of January",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
@@ -445,11 +450,6 @@
      "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
      "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss",
      "when": "Fri Jan 1, 11:33am MT"
-    },
-    {
-     "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-     "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
-     "when": "Fri Jan 1, 11:01am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -646,16 +646,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 679.92,
-   "oracle": 680.04,
+   "mark": 679.63,
+   "oracle": 679.98,
    "prev": 682.98,
    "funding": 6.25e-06,
-   "oi": 109123.122,
-   "oi_usd": 74194993.11024,
-   "vol": 8536515.121350005,
-   "rsi14": 39.41321259500001,
-   "ema20": 681.5738042061007,
-   "ema50": 688.7165685438526,
+   "oi": 109120.242,
+   "oi_usd": 74161390.07045999,
+   "vol": 8539390.668710006,
+   "rsi14": 39.15840715677868,
+   "ema20": 681.5642803965768,
+   "ema50": 688.7126469752252,
    "hi24": 684.62,
    "lo24": 675.2
   },
@@ -664,13 +664,13 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.8,
+   "mark": 153.79,
    "oracle": 153.81,
    "prev": 151.95,
    "funding": 6.25e-06,
-   "oi": 1068212.1199999999,
-   "oi_usd": 164291024.056,
-   "vol": 27124588.086100016,
+   "oi": 1068221.4199999997,
+   "oi_usd": 164281772.18179995,
+   "vol": 27126509.17300002,
    "rsi14": 61.41942687277994,
    "ema20": 153.36722289130154,
    "ema50": 153.0131681821565,
@@ -689,12 +689,12 @@
    "oracle": 394.03,
    "prev": 391.21,
    "funding": 6.25e-06,
-   "oi": 128806.904,
-   "oi_usd": 50751208.24504,
-   "vol": 7381050.498190002,
-   "rsi14": 67.52945903311293,
-   "ema20": 392.9030540136506,
-   "ema50": 390.5234329813764,
+   "oi": 128759.816,
+   "oi_usd": 50732655.10216,
+   "vol": 7392553.328190003,
+   "rsi14": 67.40707124475026,
+   "ema20": 392.90210163269825,
+   "ema50": 390.52304082451366,
    "hi24": 394.61,
    "lo24": 389.42
   },
@@ -720,20 +720,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49005.0,
-   "oracle": 49026.8,
+   "mark": 48954.0,
+   "oracle": 48975.6,
    "prev": 49323.0,
    "funding": 1.25e-05,
-   "oi": 55675.11866,
-   "oi_usd": 2728359189.9333,
-   "vol": 1701479324.0075688,
-   "rsi14": 41.31229518044388,
-   "ema20": 49271.970137724704,
-   "ema50": 49395.08635730524,
+   "oi": 55667.18616,
+   "oi_usd": 2725131431.27664,
+   "vol": 1723243303.3541996,
+   "rsi14": 40.31547250691802,
+   "ema20": 49267.112994867566,
+   "ema50": 49393.08635730524,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798834893
+  "_at": 1798835197
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
