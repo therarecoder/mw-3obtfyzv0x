@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:51:58.134973-07:00",
- "generated_mt": "Fri Jan 1 2027, 1:51pm MT",
+ "generated_at": "2027-01-01T13:57:02.740307-07:00",
+ "generated_mt": "Fri Jan 1 2027, 1:57pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48889.45,
-   "chg_pct": -0.64779735,
-   "chg": -318.76953,
+   "price": 48749.95,
+   "chg_pct": -0.9312865,
+   "chg": -458.26953,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 984301109248,
+   "mcap": 981265350656,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,8 +429,13 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 1:51pm MT",
+   "as_of": "Fri Jan 1, 1:56pm MT",
    "news": [
+    {
+     "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/?.tsrc=rss",
+     "when": "Fri Jan 1, 1:41pm MT"
+    },
     {
      "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
@@ -445,11 +450,6 @@
      "title": "Shiba Inu\u2019s RSI Is Below 35: Here\u2019s What History Suggests Happens Next",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss",
      "when": "Fri Jan 1, 12:18pm MT"
-    },
-    {
-     "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
-     "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss",
-     "when": "Fri Jan 1, 11:33am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -646,16 +646,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 679.23,
-   "oracle": 679.44,
+   "mark": 677.87,
+   "oracle": 679.22,
    "prev": 680.55,
-   "funding": -1.22588e-05,
-   "oi": 109096.418,
-   "oi_usd": 74101559.99814,
-   "vol": 5746400.889470001,
-   "rsi14": 37.90851148350172,
-   "ema20": 681.5157089680054,
-   "ema50": 688.6926469752252,
+   "funding": -2.02914e-05,
+   "oi": 109106.816,
+   "oi_usd": 73960237.36192,
+   "vol": 5774076.11427,
+   "rsi14": 34.61550330465295,
+   "ema20": 681.3709470632435,
+   "ema50": 688.633039132088,
    "hi24": 684.62,
    "lo24": 675.2
   },
@@ -664,16 +664,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.82,
-   "oracle": 153.8,
+   "mark": 153.59,
+   "oracle": 153.77,
    "prev": 152.4,
    "funding": 6.25e-06,
-   "oi": 1068389.4799999995,
-   "oi_usd": 164339669.8135999,
-   "vol": 23411697.27080002,
-   "rsi14": 62.226143238461106,
-   "ema20": 153.37103241511105,
-   "ema50": 153.01473680960748,
+   "oi": 1064922.94,
+   "oi_usd": 163561514.35459998,
+   "vol": 23908991.114800017,
+   "rsi14": 56.72982361431249,
+   "ema20": 153.34531812939676,
+   "ema50": 153.00414857431338,
    "hi24": 154.37,
    "lo24": 151.83
   },
@@ -685,16 +685,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.03,
-   "oracle": 394.02,
+   "mark": 393.39,
+   "oracle": 393.94,
    "prev": 389.52,
    "funding": 6.25e-06,
-   "oi": 128743.334,
-   "oi_usd": 50728735.896019995,
-   "vol": 5534111.664759999,
-   "rsi14": 68.01608298868518,
-   "ema20": 392.90781591841255,
-   "ema50": 390.5253937656901,
+   "oi": 128362.366,
+   "oi_usd": 50496471.160739996,
+   "vol": 5936022.396760002,
+   "rsi14": 59.05833707361195,
+   "ema20": 392.8278159184125,
+   "ema50": 390.49245258921957,
    "hi24": 394.61,
    "lo24": 389.42
   },
@@ -720,20 +720,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48929.0,
-   "oracle": 48952.0,
+   "mark": 48787.0,
+   "oracle": 48812.0,
    "prev": 49285.0,
-   "funding": 9.7391e-06,
-   "oi": 55703.04808,
-   "oi_usd": 2725494439.50632,
-   "vol": 1700175716.2860296,
-   "rsi14": 39.78838496606321,
-   "ema20": 49264.446328200895,
-   "ema50": 49391.988318089556,
+   "funding": 8.8886e-06,
+   "oi": 55732.3613600001,
+   "oi_usd": 2719014713.670325,
+   "vol": 1730481740.3664517,
+   "rsi14": 37.42901967600755,
+   "ema20": 49251.58918534375,
+   "ema50": 49386.6942004425,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798836721
+  "_at": 1798837025
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
