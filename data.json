@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T12:11:36.528487-07:00",
- "generated_mt": "Fri Jan 1 2027, 12:11pm MT",
+ "generated_at": "2027-01-01T12:16:42.105975-07:00",
+ "generated_mt": "Fri Jan 1 2027, 12:16pm MT",
  "market_open": true,
  "watchlist": [
   {
@@ -39,6 +39,11 @@
      "when": "Fri Jan 1, 11:50am MT"
     },
     {
+     "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
+     "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+     "when": "Fri Jan 1, 11:36am MT"
+    },
+    {
      "title": "Memory Makers\u2019 Gains \u201cExceed the Total Market Cap Creation of Anthropic,\u201d per Chamath Palihapitiya. Micron\u2019s Profits Back Him Up",
      "link": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv&.tsrc=rss",
      "when": "Fri Jan 1, 11:06am MT"
@@ -47,11 +52,6 @@
      "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave",
      "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7&.tsrc=rss",
      "when": "Fri Jan 1, 10:56am MT"
-    },
-    {
-     "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
-     "link": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss",
-     "when": "Fri Jan 1, 9:07am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -147,14 +147,14 @@
      "when": "Fri Jan 1, 5:00am MT"
     },
     {
+     "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+     "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "when": "Fri Jan 1, 12:08pm MT"
+    },
+    {
      "title": "Tesla faces a looming test that could redefine its future",
      "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test?.tsrc=rss",
      "when": "Fri Jan 1, 12:03pm MT"
-    },
-    {
-     "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
-     "link": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/?.tsrc=rss",
-     "when": "Fri Jan 1, 10:50am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/TSLA"
@@ -415,12 +415,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48925.41,
-   "chg_pct": -0.6932654,
-   "chg": -341.55078,
+   "price": 48972.63,
+   "chg_pct": -0.5974228,
+   "chg": -294.33203,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 984998543360,
+   "mcap": 985625329664,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -429,7 +429,7 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 12:11pm MT",
+   "as_of": "Fri Jan 1, 12:16pm MT",
    "news": [
     {
      "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
@@ -646,16 +646,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.36,
-   "oracle": 680.36,
+   "mark": 680.04,
+   "oracle": 680.31,
    "prev": 678.12,
    "funding": 6.25e-06,
-   "oi": 109101.598,
-   "oi_usd": 74228363.21528,
-   "vol": 9246580.258870006,
-   "rsi14": 40.619242916362694,
-   "ema20": 681.7690506227382,
-   "ema50": 689.0957991710274,
+   "oi": 109112.626,
+   "oi_usd": 74200950.18504,
+   "vol": 9258771.533550002,
+   "rsi14": 39.94534892277523,
+   "ema20": 681.7500030036905,
+   "ema50": 689.0879560337725,
    "hi24": 684.62,
    "lo24": 675.16
   },
@@ -664,16 +664,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 154.19,
-   "oracle": 153.78,
+   "mark": 153.82,
+   "oracle": 153.82,
    "prev": 151.25,
-   "funding": 7.69076e-05,
-   "oi": 1064707.3599999996,
-   "oi_usd": 164167227.83839995,
-   "vol": 27959546.933900025,
-   "rsi14": 66.69802870456024,
-   "ema20": 153.36176747431244,
-   "ema50": 152.9972924579796,
+   "funding": 7.51439e-05,
+   "oi": 1066786.2600000002,
+   "oi_usd": 164093062.51320004,
+   "vol": 28244697.778300047,
+   "rsi14": 62.091147183126516,
+   "ema20": 153.3227198552648,
+   "ema50": 152.98121402660703,
    "hi24": 154.37,
    "lo24": 151.29
   },
@@ -685,16 +685,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.06,
+   "mark": 394.02,
    "oracle": 394.06,
    "prev": 387.29,
    "funding": 6.25e-06,
-   "oi": 128803.804,
-   "oi_usd": 50756427.00424,
-   "vol": 9085595.65048,
-   "rsi14": 67.62122554548435,
-   "ema20": 392.782726292893,
-   "ema50": 390.3828452881954,
+   "oi": 128804.964,
+   "oi_usd": 50751731.91528,
+   "vol": 9097824.08576,
+   "rsi14": 67.73644664838308,
+   "ema20": 392.78367867384543,
+   "ema50": 390.38323744505817,
    "hi24": 394.61,
    "lo24": 388.68
   },
@@ -720,20 +720,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48966.0,
-   "oracle": 48985.5,
+   "mark": 49014.0,
+   "oracle": 49034.6,
    "prev": 49157.0,
-   "funding": 1.09496e-05,
-   "oi": 55372.47692,
-   "oi_usd": 2711368704.86472,
-   "vol": 1760993398.2145374,
-   "rsi14": 39.94367777916408,
-   "ema20": 49289.4082734149,
-   "ema50": 49410.24308844809,
+   "funding": 1.16421e-05,
+   "oi": 55606.62266,
+   "oi_usd": 2725503003.05724,
+   "vol": 1780433790.481838,
+   "rsi14": 41.07227953548929,
+   "ema20": 49293.78922579585,
+   "ema50": 49412.04701001672,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798830700
+  "_at": 1798831005
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
