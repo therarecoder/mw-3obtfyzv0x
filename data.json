@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:39:56.127367-07:00",
- "generated_mt": "Fri Jan 1 2027, 11:39am MT",
+ "generated_at": "2027-01-01T11:48:13.394256-07:00",
+ "generated_mt": "Fri Jan 1 2027, 11:48am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -30,7 +30,28 @@
    "pre_pct": null,
    "day_lo": null,
    "day_hi": null,
-   "news": [],
+   "news": [
+    {
+     "title": "Memory Makers\u2019 Gains \u201cExceed the Total Market Cap Creation of Anthropic,\u201d per Chamath Palihapitiya. Micron\u2019s Profits Back Him Up",
+     "link": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv&.tsrc=rss",
+     "when": "Fri Jan 1, 11:06am MT"
+    },
+    {
+     "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave",
+     "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7&.tsrc=rss",
+     "when": "Fri Jan 1, 10:56am MT"
+    },
+    {
+     "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+     "link": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss",
+     "when": "Fri Jan 1, 9:07am MT"
+    },
+    {
+     "title": "The \u201cMemory Chip Oligopoly\u201d Was 2026\u2019s Biggest Winner, per Chamath Palihapitiya. Can Micron Keep It?",
+     "link": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2&.tsrc=rss",
+     "when": "Fri Jan 1, 8:06am MT"
+    }
+   ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
   },
   {
@@ -378,7 +399,7 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49026.0,
+   "price": 49047.79,
    "chg_pct": null,
    "chg": null,
    "lo52": 40863.93,
@@ -394,6 +415,11 @@
    "day_hi": null,
    "news": [
     {
+     "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+     "link": "https://www.cryptoprowl.com/releases/bitcoin-starts-2027-below-50k-as-etfs-post-record-729b-annual-outflows-8595?.tsrc=rss",
+     "when": "Fri Jan 1, 11:33am MT"
+    },
+    {
      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
      "when": "Fri Jan 1, 11:01am MT"
@@ -407,11 +433,6 @@
      "title": "Could Ethereum Reach $2,000 After Reclaiming Its 50-Day Average?",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-ethereum-reach-2000-after-reclaiming-its-50-day-average/?.tsrc=rss",
      "when": "Fri Jan 1, 10:57am MT"
-    },
-    {
-     "title": "Prediction: Could XRP Fall Below 70 Cents in January?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-xrp-fall-below-70-cents-in-january/?.tsrc=rss",
-     "when": "Fri Jan 1, 10:40am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -475,7 +496,6 @@
  },
  "errors": [
   "Yahoo quote API: unavailable",
-  "MU news RSS: unavailable",
   "Treasury nominal curve: unavailable",
   "Treasury real (TIPS) curve: unavailable"
  ],
@@ -610,16 +630,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.3,
-   "oracle": 680.59,
-   "prev": 679.76,
-   "funding": -7.014e-06,
-   "oi": 109218.37,
-   "oi_usd": 74301257.11099999,
-   "vol": 9293074.495780002,
-   "rsi14": 40.716610413034395,
-   "ema20": 681.9621290226144,
-   "ema50": 689.4640629778416,
+   "mark": 680.15,
+   "oracle": 680.42,
+   "prev": 678.45,
+   "funding": -1.00942e-05,
+   "oi": 109123.592,
+   "oi_usd": 74220411.0988,
+   "vol": 9411985.25126001,
+   "rsi14": 40.40495159457249,
+   "ema20": 681.9497480702335,
+   "ema50": 689.458964938626,
    "hi24": 684.62,
    "lo24": 675.16
   },
@@ -628,16 +648,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.68,
-   "oracle": 153.67,
-   "prev": 150.83,
-   "funding": 1.63915e-05,
-   "oi": 1059338.52,
-   "oi_usd": 162799143.7536,
-   "vol": 27654003.914700028,
-   "rsi14": 60.76972654582837,
-   "ema20": 153.27037427272234,
-   "ema50": 152.94656664040608,
+   "mark": 153.75,
+   "oracle": 153.68,
+   "prev": 150.66,
+   "funding": 1.25567e-05,
+   "oi": 1060090.0999999996,
+   "oi_usd": 162988852.87499994,
+   "vol": 27709517.343300026,
+   "rsi14": 61.27205545590781,
+   "ema20": 153.27418379653187,
+   "ema50": 152.94813526785705,
    "hi24": 153.87,
    "lo24": 150.63
   },
@@ -649,16 +669,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.01,
-   "oracle": 394.08,
-   "prev": 385.64,
+   "mark": 394.03,
+   "oracle": 394.07,
+   "prev": 386.55,
    "funding": 6.25e-06,
-   "oi": 128762.056,
-   "oi_usd": 50733537.68456,
-   "vol": 9443887.63801,
-   "rsi14": 67.73865978039845,
-   "ema20": 392.6545933133982,
-   "ema50": 390.2366867268444,
+   "oi": 128797.564,
+   "oi_usd": 50750104.142919995,
+   "vol": 9234224.457480002,
+   "rsi14": 67.95370380145866,
+   "ema20": 392.6564980753029,
+   "ema50": 390.2374710405699,
    "hi24": 394.61,
    "lo24": 386.55
   },
@@ -684,20 +704,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49068.0,
-   "oracle": 49090.7,
-   "prev": 49131.0,
-   "funding": 4.1301e-06,
-   "oi": 55749.85274,
-   "oi_usd": 2735533774.2463202,
-   "vol": 1732177110.9922478,
-   "rsi14": 41.83318046970503,
-   "ema20": 49330.564074099624,
-   "ema50": 49431.36940531799,
+   "mark": 49079.0,
+   "oracle": 49106.0,
+   "prev": 49132.0,
+   "funding": 4.9543e-06,
+   "oi": 55700.48954,
+   "oi_usd": 2733724326.1336603,
+   "vol": 1740612696.202441,
+   "rsi14": 41.75469661325278,
+   "ema20": 49330.18312171867,
+   "ema50": 49431.21254257289,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798828829
+  "_at": 1798829591
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
