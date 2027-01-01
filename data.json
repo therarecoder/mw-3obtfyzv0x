@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:08:10.753463-07:00",
- "generated_mt": "Fri Jan 1 2027, 11:08am MT",
+ "generated_at": "2027-01-01T11:15:22.952166-07:00",
+ "generated_mt": "Fri Jan 1 2027, 11:15am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49114.48,
-   "chg_pct": 0.11662071,
-   "chg": 57.210938,
+   "price": 49008.73,
+   "chg_pct": -0.098943666,
+   "chg": -48.539062,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 988885745664,
+   "mcap": 986886242304,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,7 +424,7 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 11:08am MT",
+   "as_of": "Fri Jan 1, 11:15am MT",
    "news": [
     {
      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -432,19 +432,19 @@
      "when": "Fri Jan 1, 11:01am MT"
     },
     {
+     "title": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly",
+     "link": "https://247wallst.com/investing/2027/01/01/buy-coinbase-near-95-users-are-fleeing-binance-giving-patient-investors-one-reason-to-size-in-slowly/?.tsrc=rss",
+     "when": "Fri Jan 1, 10:57am MT"
+    },
+    {
+     "title": "Could Ethereum Reach $2,000 After Reclaiming Its 50-Day Average?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/could-ethereum-reach-2000-after-reclaiming-its-50-day-average/?.tsrc=rss",
+     "when": "Fri Jan 1, 10:57am MT"
+    },
+    {
      "title": "Prediction: Could XRP Fall Below 70 Cents in January?",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-xrp-fall-below-70-cents-in-january/?.tsrc=rss",
      "when": "Fri Jan 1, 10:40am MT"
-    },
-    {
-     "title": "Relay Starts Restoring Cross-Chain Swaps in Stages After New Year\u2019s Day Shutdown",
-     "link": "https://unchainedcrypto.com/relay-starts-restoring-cross-chain-swaps-in-stages-after-new-years-day-shutdown/?.tsrc=rss",
-     "when": "Fri Jan 1, 10:31am MT"
-    },
-    {
-     "title": "Has Buying Bitcoin on New Year\u2019s Day Historically Paid Off?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/?.tsrc=rss",
-     "when": "Fri Jan 1, 10:29am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -641,16 +641,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.6,
-   "oracle": 680.84,
+   "mark": 680.54,
+   "oracle": 680.79,
    "prev": 678.78,
-   "funding": -1.60997e-05,
-   "oi": 109226.95,
-   "oi_usd": 74339862.17,
-   "vol": 9687988.397670005,
-   "rsi14": 41.30479438123114,
-   "ema20": 681.9849861654716,
-   "ema50": 689.4734747425475,
+   "funding": -1.11069e-05,
+   "oi": 109230.988,
+   "oi_usd": 74336056.57351999,
+   "vol": 9689554.4273,
+   "rsi14": 41.32967105285393,
+   "ema20": 681.985938546424,
+   "ema50": 689.4738668994103,
    "hi24": 684.62,
    "lo24": 675.16
   },
@@ -659,16 +659,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.63,
-   "oracle": 153.57,
+   "mark": 153.66,
+   "oracle": 153.59,
    "prev": 150.38,
-   "funding": 7.2336e-06,
-   "oi": 1055935.9399999997,
-   "oi_usd": 162223438.46219996,
-   "vol": 27366859.364900034,
-   "rsi14": 59.59040917171759,
-   "ema20": 153.2618028441509,
-   "ema50": 152.94303722864137,
+   "funding": 9.2979e-06,
+   "oi": 1055955.02,
+   "oi_usd": 162258048.3732,
+   "vol": 27418830.556300025,
+   "rsi14": 59.724934205724196,
+   "ema20": 153.2627552251033,
+   "ema50": 152.94342938550412,
    "hi24": 153.87,
    "lo24": 150.63
   },
@@ -680,16 +680,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.1,
-   "oracle": 394.15,
+   "mark": 394.06,
+   "oracle": 394.13,
    "prev": 384.8,
    "funding": 6.25e-06,
-   "oi": 128767.234,
-   "oi_usd": 50747166.9194,
-   "vol": 9695610.070099998,
-   "rsi14": 68.9276206227012,
-   "ema20": 392.66602188482676,
-   "ema50": 390.24139260919736,
+   "oi": 128753.66,
+   "oi_usd": 50736667.2596,
+   "vol": 9706833.488869999,
+   "rsi14": 68.2788421378448,
+   "ema20": 392.6593552181601,
+   "ema50": 390.23864751115815,
    "hi24": 394.61,
    "lo24": 386.55
   },
@@ -715,20 +715,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49152.0,
-   "oracle": 49175.3,
+   "mark": 49051.0,
+   "oracle": 49076.4,
    "prev": 49145.0,
-   "funding": 6.0136e-06,
-   "oi": 55523.87392,
-   "oi_usd": 2729109450.91584,
-   "vol": 1741495046.2988296,
-   "rsi14": 43.55229718896901,
-   "ema20": 49338.564074099624,
-   "ema50": 49434.66352296505,
+   "funding": 1.2925e-06,
+   "oi": 55618.03074,
+   "oi_usd": 2728120025.82774,
+   "vol": 1751612602.0082688,
+   "rsi14": 41.482307091470794,
+   "ema20": 49328.84978838534,
+   "ema50": 49430.66352296505,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798826894
+  "_at": 1798827326
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
