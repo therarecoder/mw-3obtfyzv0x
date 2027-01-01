@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T09:01:31.417603-07:00",
- "generated_mt": "Fri Jan 1 2027, 9:01am MT",
+ "generated_at": "2027-01-01T09:08:07.418868-07:00",
+ "generated_mt": "Fri Jan 1 2027, 9:08am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49021.94,
-   "chg_pct": -1.1275429,
-   "chg": -559.0469,
+   "price": 49046.19,
+   "chg_pct": -0.11414322,
+   "chg": -56.046875,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 987097923584,
+   "mcap": 986843250688,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,8 +424,13 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 9:01am MT",
+   "as_of": "Fri Jan 1, 9:08am MT",
    "news": [
+    {
+     "title": "92-year-old burger chain thanks Bitcoin for its strongest 2026 quarter",
+     "link": "https://www.thestreet.com/crypto/markets/92-year-old-burger-chain-thanks-bitcoin-for-its-strongest-2026-quarter?.tsrc=rss",
+     "when": "Fri Jan 1, 9:00am MT"
+    },
     {
      "title": "\u2018I Buy Bitcoin on Every Floor,\u2019 Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin\u2019s Slide Weighed on MSTR",
      "link": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
@@ -440,11 +445,6 @@
      "title": "Inflation didn't stop cash beating Bitcoin",
      "link": "https://www.thestreet.com/crypto/markets/inflation-didnt-stop-cash-beating-bitcoin?.tsrc=rss",
      "when": "Fri Jan 1, 7:06am MT"
-    },
-    {
-     "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-     "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback?.tsrc=rss",
-     "when": "Fri Jan 1, 7:01am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -641,16 +641,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.59,
-   "oracle": 680.53,
-   "prev": 685.09,
+   "mark": 680.58,
+   "oracle": 680.58,
+   "prev": 682.87,
    "funding": 6.25e-06,
-   "oi": 109446.216,
-   "oi_usd": 74488000.14744,
-   "vol": 12795198.042800011,
-   "rsi14": 41.79241085818674,
-   "ema20": 682.3169050221732,
-   "ema50": 690.2366059592991,
+   "oi": 109455.206,
+   "oi_usd": 74493024.09948,
+   "vol": 12198763.153810019,
+   "rsi14": 41.3650976926244,
+   "ema20": 682.3035716888398,
+   "ema50": 690.2311157632207,
    "hi24": 684.62,
    "lo24": 675.16
   },
@@ -659,13 +659,13 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.36,
-   "oracle": 153.3,
-   "prev": 149.99,
-   "funding": 9.792e-06,
-   "oi": 1053446.7999999993,
-   "oi_usd": 161556601.2479999,
-   "vol": 33785981.116100036,
+   "mark": 153.38,
+   "oracle": 153.32,
+   "prev": 149.08,
+   "funding": 1.58123e-05,
+   "oi": 1052874.8199999996,
+   "oi_usd": 161489939.89159992,
+   "vol": 33363581.86639999,
    "rsi14": 56.02968837166296,
    "ema20": 153.17163794431477,
    "ema50": 152.88416128651383,
@@ -680,16 +680,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.22,
-   "oracle": 393.94,
-   "prev": 385.02,
-   "funding": 3.43957e-05,
-   "oi": 129703.666,
-   "oi_usd": 51131779.21052,
-   "vol": 13797546.961910004,
-   "rsi14": 70.16301539045462,
-   "ema20": 392.36655418711666,
-   "ema50": 389.9239603930935,
+   "mark": 394.21,
+   "oracle": 394.0,
+   "prev": 384.23,
+   "funding": 2.8407e-05,
+   "oi": 129705.272,
+   "oi_usd": 51131115.27512,
+   "vol": 13640411.561930005,
+   "rsi14": 69.99313803389786,
+   "ema20": 392.3627446633071,
+   "ema50": 389.92239176564254,
    "hi24": 394.61,
    "lo24": 384.47
   },
@@ -715,20 +715,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49063.0,
-   "oracle": 49084.6,
-   "prev": 49649.0,
-   "funding": 5.7612e-06,
-   "oi": 55252.00708,
-   "oi_usd": 2710829223.36604,
-   "vol": 2342230129.256947,
-   "rsi14": 41.27710134691399,
-   "ema20": 49369.319578632996,
-   "ema50": 49451.40530896605,
+   "mark": 49089.0,
+   "oracle": 49110.4,
+   "prev": 49567.0,
+   "funding": 7.9038e-06,
+   "oi": 55323.10418,
+   "oi_usd": 2715755861.09202,
+   "vol": 2161610804.736691,
+   "rsi14": 42.04370456983398,
+   "ema20": 49372.65291196633,
+   "ema50": 49452.77785798566,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798819294
+  "_at": 1798819690
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
