@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T08:41:12.019138-07:00",
- "generated_mt": "Fri Jan 1 2027, 8:41am MT",
+ "generated_at": "2027-01-01T08:55:20.435682-07:00",
+ "generated_mt": "Fri Jan 1 2027, 8:55am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,24 +34,24 @@
    "as_of": "Thu Dec 31, 2:00pm MT",
    "news": [
     {
+     "title": "The \u201cMemory Chip Oligopoly\u201d Was 2026\u2019s Biggest Winner, per Chamath Palihapitiya. Can Micron Keep It?",
+     "link": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2&.tsrc=rss",
+     "when": "Fri Jan 1, 8:06am MT"
+    },
+    {
      "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
      "link": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss",
      "when": "Fri Jan 1, 7:51am MT"
     },
     {
+     "title": "Micron Dropped \u201cOn Track\u201d for Its Second Idaho Fab, per SemiAnalysis. That\u2019s Good News for Micron\u2019s Margins",
+     "link": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6&.tsrc=rss",
+     "when": "Fri Jan 1, 7:50am MT"
+    },
+    {
      "title": "Opinion: Nvidia and Micron Are \u201cGrossly Under Appreciated\u201d While Carrying Half of 2027 Profit Growth, per Daniel Newman",
      "link": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
      "when": "Fri Jan 1, 7:42am MT"
-    },
-    {
-     "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
-     "link": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01?.tsrc=rss",
-     "when": "Fri Jan 1, 6:31am MT"
-    },
-    {
-     "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
-     "link": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
-     "when": "Fri Jan 1, 6:28am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -90,14 +90,14 @@
      "when": "Fri Jan 1, 5:00am MT"
     },
     {
+     "title": "Grok 5 \u201cFeels Underappreciated by the Market,\u201d per Gavin Baker. That\u2019s Great News for Nvidia",
+     "link": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-234c7v8m&.tsrc=rss",
+     "when": "Fri Jan 1, 8:20am MT"
+    },
+    {
      "title": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
      "link": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/?.tsrc=rss",
      "when": "Fri Jan 1, 6:18am MT"
-    },
-    {
-     "title": "Why SpaceX Investors Could Make Sense of ETFs",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-investors-could-sense-120724105.html?.tsrc=rss",
-     "when": "Fri Jan 1, 5:07am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/SPCX"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48918.8,
-   "chg_pct": -1.3355674,
-   "chg": -662.1875,
+   "price": 48958.01,
+   "chg_pct": -1.2564827,
+   "chg": -622.97656,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 984355438592,
+   "mcap": 985568378880,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,12 +424,17 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 8:41am MT",
+   "as_of": "Fri Jan 1, 8:55am MT",
    "news": [
     {
      "title": "\u2018I Buy Bitcoin on Every Floor,\u2019 Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin\u2019s Slide Weighed on MSTR",
      "link": "https://247wallst.com/investing/2027/01/01/i-buy-bitcoin-on-every-floor-says-michael-saylor-strategy-stock-plunged-58-in-2026-as-bitcoins-slide-weighed-on-mstr/?.tsrc=rss",
      "when": "Fri Jan 1, 8:09am MT"
+    },
+    {
+     "title": "Opinion: Bitcoin Won\u2019t \u201cEver Hit an All-Time High Again,\u201d per Jason Calacanis. Strategy Holders Have the Most at Stake",
+     "link": "https://www.tikr.com/blog/opinion-bitcoin-wont-ever-hit-an-all-time-high-again-per-jason-calacanis-strategy-holders-have-the-most-at-stake?ref=yahoofinance&tlnk=yf-270101-fcjpv297&.tsrc=rss",
+     "when": "Fri Jan 1, 7:21am MT"
     },
     {
      "title": "Inflation didn't stop cash beating Bitcoin",
@@ -440,11 +445,6 @@
      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback?.tsrc=rss",
      "when": "Fri Jan 1, 7:01am MT"
-    },
-    {
-     "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
-     "link": "https://247wallst.com/investing/2027/01/01/coinbase-fell-by-nearly-60-in-12-months-this-wainwright-analyst-predicts-190-gains-in-the-next-12-months/?.tsrc=rss",
-     "when": "Fri Jan 1, 5:27am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -641,16 +641,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.43,
-   "oracle": 680.68,
-   "prev": 687.17,
+   "mark": 680.35,
+   "oracle": 680.54,
+   "prev": 685.09,
    "funding": 6.25e-06,
-   "oi": 109449.594,
-   "oi_usd": 74472787.24542,
-   "vol": 14961722.685010005,
-   "rsi14": 40.275404597400616,
-   "ema20": 682.4554830477651,
-   "ema50": 690.6217644317189,
+   "oi": 109445.016,
+   "oi_usd": 74460916.6356,
+   "vol": 12794034.425450006,
+   "rsi14": 40.57016800294298,
+   "ema20": 682.4650068572889,
+   "ema50": 690.6256860003464,
    "hi24": 686.25,
    "lo24": 675.16
   },
@@ -659,16 +659,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.21,
-   "oracle": 153.3,
-   "prev": 149.97,
-   "funding": -5.63465e-05,
-   "oi": 1053404.9,
-   "oi_usd": 161392164.729,
-   "vol": 34122762.34690001,
-   "rsi14": 53.62065888010194,
-   "ema20": 153.13266315895999,
-   "ema50": 152.85778484739828,
+   "mark": 153.29,
+   "oracle": 153.29,
+   "prev": 149.99,
+   "funding": -4.06415e-05,
+   "oi": 1052962.46,
+   "oi_usd": 161408615.49339998,
+   "vol": 33719279.239000015,
+   "rsi14": 54.96973340609036,
+   "ema20": 153.14123458753141,
+   "ema50": 152.86131425916298,
    "hi24": 153.87,
    "lo24": 148.65
   },
@@ -680,16 +680,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.02,
-   "oracle": 393.78,
-   "prev": 386.01,
+   "mark": 394.09,
+   "oracle": 393.89,
+   "prev": 385.02,
    "funding": 6.25e-06,
-   "oi": 129709.656,
-   "oi_usd": 51108198.65712,
-   "vol": 13838575.820670001,
-   "rsi14": 69.16020185035528,
-   "ema20": 392.15496431224335,
-   "ema50": 389.74313082390006,
+   "oi": 129739.002,
+   "oi_usd": 51128843.29817999,
+   "vol": 13780025.178740002,
+   "rsi14": 69.4917619352776,
+   "ema20": 392.16258335986237,
+   "ema50": 389.746268078802,
    "hi24": 394.61,
    "lo24": 383.51
   },
@@ -715,20 +715,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48965.0,
-   "oracle": 48983.0,
-   "prev": 50282.0,
-   "funding": 8.0397e-06,
-   "oi": 55302.80376,
-   "oi_usd": 2707901786.1084003,
-   "vol": 2467887636.976629,
-   "rsi14": 38.61625278965449,
-   "ema20": 49390.3258442223,
-   "ema50": 49462.89431927649,
+   "mark": 49004.0,
+   "oracle": 49023.6,
+   "prev": 49649.0,
+   "funding": 9.6403e-06,
+   "oi": 55359.76052,
+   "oi_usd": 2712849704.52208,
+   "vol": 2333192469.68597,
+   "rsi14": 39.67170618298512,
+   "ema20": 49394.13536803183,
+   "ema50": 49464.46294672747,
    "hi24": 49787.0,
    "lo24": 48631.0
   },
-  "_at": 1798818075
+  "_at": 1798818923
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
