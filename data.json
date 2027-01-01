@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T14:17:22.955213-07:00",
- "generated_mt": "Fri Jan 1 2027, 2:17pm MT",
+ "generated_at": "2027-01-01T15:28:01.090508-07:00",
+ "generated_mt": "Fri Jan 1 2027, 3:28pm MT",
  "market_open": false,
  "watchlist": [
   {
@@ -415,41 +415,41 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 48284.6,
-   "chg_pct": -2.1614563,
-   "chg": -1066.707,
+   "price": 47826.88,
+   "chg_pct": -3.428816,
+   "chg": -1698.1211,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 972631900160,
+   "mcap": 961976139776,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 48309.605,
+   "day_lo": 47546.836,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 2:17pm MT",
+   "as_of": "Fri Jan 1, 3:27pm MT",
    "news": [
     {
-     "title": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-bitcoin-reclaim-its-2-trillion-valuation-in-2027/?.tsrc=rss",
-     "when": "Fri Jan 1, 1:41pm MT"
+     "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+     "link": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
+     "when": "Fri Jan 1, 3:05pm MT"
     },
     {
-     "title": "Prediction: Could Cardano Return to 20 Cents Before February?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-cardano-return-to-20-cents-before-february/?.tsrc=rss",
-     "when": "Fri Jan 1, 1:13pm MT"
+     "title": "Elon Musk\u2019s Grok Predicts Dogecoin\u2019s Price if Bitcoin Hits $100,000",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
+     "when": "Fri Jan 1, 3:02pm MT"
     },
     {
-     "title": "Gemini Predicts Where Solana Could Be by the End of January",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss",
-     "when": "Fri Jan 1, 12:46pm MT"
+     "title": "Can Stellar Stay Above 10 Cents After Another Losing Year?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/can-stellar-stay-above-10-cents-after-another-losing-year/?.tsrc=rss",
+     "when": "Fri Jan 1, 2:36pm MT"
     },
     {
-     "title": "Shiba Inu\u2019s RSI Is Below 35: Here\u2019s What History Suggests Happens Next",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/shiba-inus-rsi-is-below-35-heres-what-history-suggests-happens-next/?.tsrc=rss",
-     "when": "Fri Jan 1, 12:18pm MT"
+     "title": "Binance Wallet suspends crucial service after third-party security incident",
+     "link": "https://www.thestreet.com/crypto/markets/binance-wallet-suspends-crucial-service-after-third-party-security-incident?.tsrc=rss",
+     "when": "Fri Jan 1, 2:18pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -646,36 +646,36 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 676.9,
-   "oracle": 678.38,
-   "prev": 680.3,
-   "funding": -9.97436e-05,
-   "oi": 109048.176,
-   "oi_usd": 73814710.3344,
-   "vol": 5610384.441060002,
-   "rsi14": 32.06032012332575,
-   "ema20": 680.9391438569168,
-   "ema50": 688.2190782970746,
+   "mark": 673.9,
+   "oracle": 673.79,
+   "prev": 677.66,
+   "funding": 6.25e-06,
+   "oi": 109472.166,
+   "oi_usd": 73773292.6674,
+   "vol": 6392474.455990003,
+   "rsi14": 28.142972806457692,
+   "ema20": 680.080152236983,
+   "ema50": 687.6034938024419,
    "hi24": 684.62,
-   "lo24": 675.2
+   "lo24": 669.1
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.28,
-   "oracle": 153.61,
-   "prev": 152.3,
-   "funding": -8.79603e-05,
-   "oi": 1059946.9799999995,
-   "oi_usd": 162468673.09439993,
-   "vol": 22760705.622399986,
-   "rsi14": 49.87368867461712,
-   "ema20": 153.33474642053503,
-   "ema50": 153.01733537303932,
+   "mark": 152.36,
+   "oracle": 152.73,
+   "prev": 152.63,
+   "funding": -0.0001147671,
+   "oi": 1036224.0799999998,
+   "oi_usd": 157879100.8288,
+   "vol": 22862368.7121,
+   "rsi14": 38.46226435771018,
+   "ema20": 153.20585955669972,
+   "ema50": 152.97677677619586,
    "hi24": 154.37,
-   "lo24": 152.47
+   "lo24": 152.26
   },
   "TSLA": {
    "stale": [
@@ -685,16 +685,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 392.94,
-   "oracle": 393.54,
-   "prev": 390.2,
-   "funding": -7.80138e-05,
-   "oi": 128332.876,
-   "oi_usd": 50427120.29544,
-   "vol": 5304597.923060001,
-   "rsi14": 55.605130638763455,
-   "ema20": 392.84734514006027,
-   "ema50": 390.59460527648685,
+   "mark": 393.06,
+   "oracle": 393.06,
+   "prev": 389.87,
+   "funding": 6.25e-06,
+   "oi": 127970.252,
+   "oi_usd": 50299987.25112,
+   "vol": 5260572.704980001,
+   "rsi14": 55.729555179326326,
+   "ema20": 392.9122721576507,
+   "ema50": 390.7153545533659,
    "hi24": 394.61,
    "lo24": 389.45
   },
@@ -720,23 +720,23 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 48302.0,
-   "oracle": 48327.0,
-   "prev": 49278.0,
-   "funding": -4.9043e-06,
-   "oi": 55814.97548,
-   "oi_usd": 2695974945.63496,
-   "vol": 1886963382.986289,
-   "rsi14": 30.25910448295049,
-   "ema20": 49163.827361705575,
-   "ema50": 49344.637846601996,
-   "hi24": 49720.0,
-   "lo24": 48292.0
+   "mark": 47852.0,
+   "oracle": 47880.0,
+   "prev": 49576.0,
+   "funding": -2.722e-06,
+   "oi": 53609.42958,
+   "oi_usd": 2565318424.2621603,
+   "vol": 2494274723.4795613,
+   "rsi14": 26.41983911898471,
+   "ema20": 48998.038297442385,
+   "ema50": 49267.49942285964,
+   "hi24": 49634.0,
+   "lo24": 47431.0
   },
-  "_at": 1798838246
+  "_at": 1798842484
  },
  "xdrivers": {
-  "generated_mt": "Fri, Jan 1, 7:35am MT",
+  "generated_mt": "Fri, Jan 1, 2:58pm MT",
   "window": "Dec 28, 2026 \u2013 Jan 1, 2027",
   "method": "X search (relevancy, last ~3\u20135 days plus Dec 31\u2013Jan 1 targeted queries) + X posts; explanations are likely, inferred, not confirmed. New Year's Day holiday refresh: U.S. equity markets are closed Jan 1, so equity moves remain the last completed session (Thursday Dec 31 closes vs Wednesday Dec 30 closes), with 5-day changes vs Wednesday Dec 23 closes, from Yahoo. Bitcoin trades 24/7 and is live Jan 1 vs the Dec 31 UTC daily close and 5-day vs the Dec 27 UTC close.",
   "tickers": {
@@ -983,34 +983,34 @@
    "BTC": {
     "move": {
      "last_date": "Jan 1",
-     "last_pct": -0.14,
-     "d5_pct": 0.03
+     "last_pct": -3.38,
+     "d5_pct": -3.21
     },
-    "explanation": "No clear X driver. Likely: Bitcoin is roughly flat (-0.14% vs the Dec 31 UTC close at ~$49,250; +0.03% over 5 days) in thin New Year's Day trading; X posts mostly mark BTC entering 2027 just under $50K after a ~44% 2026 decline, with traders watching $47K\u2013$49K as near-term support (likely, inferred).",
+    "explanation": "Likely: Bitcoin fell -3.38% to about $47,660 vs the Dec 31 UTC close (-3.21% over 5 days), slipping below $48,000 on New Year's Day afternoon; X posts tie the leg down to renewed U.S.\u2013Iran tensions and a burst of over $100M in leveraged long liquidations within 15 minutes. The backdrop on X is weak: U.S. spot Bitcoin ETFs posted their first annual net outflows (~$7.3B) and a record ~75% of supply sits below its acquisition price (likely, inferred).",
     "sources": [
      {
-      "handle": "0xDoran_NFT",
-      "mt": "Dec 31, 5:44pm",
-      "url": "https://x.com/0xDoran_NFT/status/2138798547915133019",
-      "likes": 4,
-      "views": 504,
-      "gist": "BTC starts 2027 near $49.4K after the yearly candle closed down ~44%; $47K\u2013$49K forming near-term support"
+      "handle": "InternativeT",
+      "mt": "Jan 1, 2:40pm",
+      "url": "https://x.com/InternativeT/status/2139114642685432027",
+      "likes": 1,
+      "views": 147,
+      "gist": "Bitcoin falls below $48,000 amid renewed U.S.\u2013Iran tensions; over $100M in crypto longs reportedly liquidated in 15 minutes"
      },
      {
-      "handle": "MarcincBTC",
-      "mt": "Jan 1, 3:34am",
-      "url": "https://x.com/MarcincBTC/status/2138946845191622884",
+      "handle": "sergei000",
+      "mt": "Jan 1, 2:27pm",
+      "url": "https://x.com/sergei000/status/2139111364996309288",
       "likes": 2,
-      "views": 409,
-      "gist": "Market entered 2027 with Bitcoin below $50,000 and Ethereum above $1,600"
+      "views": 3001,
+      "gist": "BTC at ~$47,824, down 3.2% in 24h; U.S. Bitcoin ETFs posted first annual net outflows of $7.3B as capital rotated to Solana products and AI-tied miners"
      },
      {
-      "handle": "Whalemetaa",
-      "mt": "Jan 1, 12:01am",
-      "url": "https://x.com/Whalemetaa/status/2138893299385766171",
-      "likes": 28,
-      "views": 12514,
-      "gist": "Bitcoin's New Year's Day price history chart, year by year"
+      "handle": "coinbureau",
+      "mt": "Jan 1, 1:51am",
+      "url": "https://x.com/coinbureau/status/2138921030160670755",
+      "likes": 349,
+      "views": 33890,
+      "gist": "Record 75% of Bitcoin supply now at a loss after a 43% drop in 2026; $291B realized losses vs $152B profits"
      }
     ]
    }
