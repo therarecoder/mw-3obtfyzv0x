@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T11:02:53.178332-07:00",
- "generated_mt": "Fri Jan 1 2027, 11:02am MT",
+ "generated_at": "2027-01-01T11:08:10.753463-07:00",
+ "generated_mt": "Fri Jan 1 2027, 11:08am MT",
  "market_open": true,
  "watchlist": [
   {
@@ -34,6 +34,11 @@
    "as_of": "Thu Dec 31, 2:00pm MT",
    "news": [
     {
+     "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave",
+     "link": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7&.tsrc=rss",
+     "when": "Fri Jan 1, 10:56am MT"
+    },
+    {
      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
      "link": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/?.tsrc=rss",
      "when": "Fri Jan 1, 9:07am MT"
@@ -47,11 +52,6 @@
      "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
      "link": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/?.tsrc=rss",
      "when": "Fri Jan 1, 7:51am MT"
-    },
-    {
-     "title": "Micron Dropped \u201cOn Track\u201d for Its Second Idaho Fab, per SemiAnalysis. That\u2019s Good News for Micron\u2019s Margins",
-     "link": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6&.tsrc=rss",
-     "when": "Fri Jan 1, 7:50am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/MU"
@@ -410,12 +410,12 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 49129.75,
-   "chg_pct": 0.14774664,
-   "chg": 72.48047,
+   "price": 49114.48,
+   "chg_pct": 0.11662071,
+   "chg": 57.210938,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 989420650496,
+   "mcap": 988885745664,
    "pe": null,
    "fpe": null,
    "post": null,
@@ -424,8 +424,13 @@
    "pre_pct": null,
    "day_lo": 48735.49,
    "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 11:02am MT",
+   "as_of": "Fri Jan 1, 11:08am MT",
    "news": [
+    {
+     "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+     "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026?.tsrc=rss",
+     "when": "Fri Jan 1, 11:01am MT"
+    },
     {
      "title": "Prediction: Could XRP Fall Below 70 Cents in January?",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-xrp-fall-below-70-cents-in-january/?.tsrc=rss",
@@ -440,11 +445,6 @@
      "title": "Has Buying Bitcoin on New Year\u2019s Day Historically Paid Off?",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/has-buying-bitcoin-on-new-years-day-historically-paid-off/?.tsrc=rss",
      "when": "Fri Jan 1, 10:29am MT"
-    },
-    {
-     "title": "Is Strategy (MSTR) A Bargain After Bitcoin\u2019s 45% Slide?",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html?.tsrc=rss",
-     "when": "Fri Jan 1, 10:08am MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -641,16 +641,16 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 680.78,
-   "oracle": 680.91,
-   "prev": 681.47,
-   "funding": -1.49897e-05,
-   "oi": 109230.066,
-   "oi_usd": 74361644.33148,
-   "vol": 9863642.314280001,
-   "rsi14": 42.081012265346004,
-   "ema20": 682.0087956892811,
-   "ema50": 689.4832786641163,
+   "mark": 680.6,
+   "oracle": 680.84,
+   "prev": 678.78,
+   "funding": -1.60997e-05,
+   "oi": 109226.95,
+   "oi_usd": 74339862.17,
+   "vol": 9687988.397670005,
+   "rsi14": 41.30479438123114,
+   "ema20": 681.9849861654716,
+   "ema50": 689.4734747425475,
    "hi24": 684.62,
    "lo24": 675.16
   },
@@ -659,16 +659,16 @@
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 153.65,
+   "mark": 153.63,
    "oracle": 153.57,
-   "prev": 150.07,
-   "funding": 1.48019e-05,
-   "oi": 1055910.5799999994,
-   "oi_usd": 162240660.61699992,
-   "vol": 27871355.065100033,
-   "rsi14": 60.12318838219639,
-   "ema20": 153.26561236796044,
-   "ema50": 152.94460585609235,
+   "prev": 150.38,
+   "funding": 7.2336e-06,
+   "oi": 1055935.9399999997,
+   "oi_usd": 162223438.46219996,
+   "vol": 27366859.364900034,
+   "rsi14": 59.59040917171759,
+   "ema20": 153.2618028441509,
+   "ema50": 152.94303722864137,
    "hi24": 153.87,
    "lo24": 150.63
   },
@@ -680,16 +680,16 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 394.16,
-   "oracle": 394.16,
-   "prev": 386.04,
+   "mark": 394.1,
+   "oracle": 394.15,
+   "prev": 384.8,
    "funding": 6.25e-06,
-   "oi": 128780.444,
-   "oi_usd": 50760099.807040006,
-   "vol": 9754342.25462,
-   "rsi14": 69.22354894901608,
-   "ema20": 392.67173617054107,
-   "ema50": 390.24374555037383,
+   "oi": 128767.234,
+   "oi_usd": 50747166.9194,
+   "vol": 9695610.070099998,
+   "rsi14": 68.9276206227012,
+   "ema20": 392.66602188482676,
+   "ema50": 390.24139260919736,
    "hi24": 394.61,
    "lo24": 386.55
   },
@@ -715,20 +715,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 49171.0,
-   "oracle": 49193.0,
-   "prev": 49151.0,
-   "funding": 6.9246e-06,
-   "oi": 55521.7637,
-   "oi_usd": 2730060642.8927,
-   "vol": 1766386704.184719,
-   "rsi14": 43.96092281149787,
-   "ema20": 49340.37359790915,
-   "ema50": 49435.408621004266,
+   "mark": 49152.0,
+   "oracle": 49175.3,
+   "prev": 49145.0,
+   "funding": 6.0136e-06,
+   "oi": 55523.87392,
+   "oi_usd": 2729109450.91584,
+   "vol": 1741495046.2988296,
+   "rsi14": 43.55229718896901,
+   "ema20": 49338.564074099624,
+   "ema50": 49434.66352296505,
    "hi24": 49720.0,
    "lo24": 48631.0
   },
-  "_at": 1798826576
+  "_at": 1798826894
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 7:35am MT",
