@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T15:28:01.090508-07:00",
- "generated_mt": "Fri Jan 1 2027, 3:28pm MT",
+ "generated_at": "2027-01-01T17:12:35.727085-07:00",
+ "generated_mt": "Fri Jan 1 2027, 5:12pm MT",
  "market_open": false,
  "watchlist": [
   {
@@ -415,22 +415,32 @@
     "Watch: ETF flows, Fed path (FOMC Oct 27-28)"
    ],
    "watch": "Price, DXY & yields",
-   "price": 47826.88,
-   "chg_pct": -3.428816,
-   "chg": -1698.1211,
+   "price": 47067.7,
+   "chg_pct": -4.3439546,
+   "chg": -2137.4492,
    "lo52": 40863.93,
    "hi52": 97860.6,
-   "mcap": 961976139776,
+   "mcap": 948183629824,
    "pe": null,
    "fpe": null,
    "post": null,
    "post_pct": null,
    "pre": null,
    "pre_pct": null,
-   "day_lo": 47546.836,
-   "day_hi": 49581.598,
-   "as_of": "Fri Jan 1, 3:27pm MT",
+   "day_lo": 47095.16,
+   "day_hi": 47337.44,
+   "as_of": "Fri Jan 1, 5:12pm MT",
    "news": [
+    {
+     "title": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/prediction-could-hyperliquid-reach-a-new-all-time-high-in-2027/?.tsrc=rss",
+     "when": "Fri Jan 1, 3:57pm MT"
+    },
+    {
+     "title": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse",
+     "link": "https://beincrypto.com/usdt-dominance-signal-bitcoin-altcoins/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+     "when": "Fri Jan 1, 3:19pm MT"
+    },
     {
      "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
      "link": "https://www.fool.com/coverage/stock-market-today/2027/01/01/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a-brutal-year-can-crypto-stage-a-comeback/?.tsrc=rss",
@@ -440,16 +450,6 @@
      "title": "Elon Musk\u2019s Grok Predicts Dogecoin\u2019s Price if Bitcoin Hits $100,000",
      "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/elon-musks-grok-predicts-dogecoins-price-if-bitcoin-hits-100000/?.tsrc=rss",
      "when": "Fri Jan 1, 3:02pm MT"
-    },
-    {
-     "title": "Can Stellar Stay Above 10 Cents After Another Losing Year?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2027/01/01/can-stellar-stay-above-10-cents-after-another-losing-year/?.tsrc=rss",
-     "when": "Fri Jan 1, 2:36pm MT"
-    },
-    {
-     "title": "Binance Wallet suspends crucial service after third-party security incident",
-     "link": "https://www.thestreet.com/crypto/markets/binance-wallet-suspends-crucial-service-after-third-party-security-incident?.tsrc=rss",
-     "when": "Fri Jan 1, 2:18pm MT"
     }
    ],
    "yahoo": "https://finance.yahoo.com/quote/BTC-USD"
@@ -646,36 +646,36 @@
     "mkts:MU"
    ],
    "market": "xyz:MU",
-   "mark": 673.9,
-   "oracle": 673.79,
-   "prev": 677.66,
-   "funding": 6.25e-06,
-   "oi": 109472.166,
-   "oi_usd": 73773292.6674,
-   "vol": 6392474.455990003,
-   "rsi14": 28.142972806457692,
-   "ema20": 680.080152236983,
-   "ema50": 687.6034938024419,
+   "mark": 668.02,
+   "oracle": 669.35,
+   "prev": 677.12,
+   "funding": -3.89629e-05,
+   "oi": 110166.672,
+   "oi_usd": 73593540.22944,
+   "vol": 8531947.636560012,
+   "rsi14": 24.910391710039377,
+   "ema20": 677.7051616206127,
+   "ema50": 685.9284395617663,
    "hi24": 684.62,
-   "lo24": 669.1
+   "lo24": 665.48
   },
   "SPCX": {
    "stale": [
     "vntl:SPACEX"
    ],
    "market": "xyz:SPCX",
-   "mark": 152.36,
-   "oracle": 152.73,
-   "prev": 152.63,
-   "funding": -0.0001147671,
-   "oi": 1036224.0799999998,
-   "oi_usd": 157879100.8288,
-   "vol": 22862368.7121,
-   "rsi14": 38.46226435771018,
-   "ema20": 153.20585955669972,
-   "ema50": 152.97677677619586,
+   "mark": 151.15,
+   "oracle": 151.54,
+   "prev": 153.11,
+   "funding": -7.27763e-05,
+   "oi": 1034001.4800000002,
+   "oi_usd": 156289323.70200005,
+   "vol": 25302995.3642,
+   "rsi14": 30.718706395186473,
+   "ema20": 152.81809581619976,
+   "ema50": 152.82245388032538,
    "hi24": 154.37,
-   "lo24": 152.26
+   "lo24": 150.91
   },
   "TSLA": {
    "stale": [
@@ -685,18 +685,13 @@
     "mkts:TSLA"
    ],
    "market": "xyz:TSLA",
-   "mark": 393.06,
-   "oracle": 393.06,
-   "prev": 389.87,
-   "funding": 6.25e-06,
-   "oi": 127970.252,
-   "oi_usd": 50299987.25112,
-   "vol": 5260572.704980001,
-   "rsi14": 55.729555179326326,
-   "ema20": 392.9122721576507,
-   "ema50": 390.7153545533659,
-   "hi24": 394.61,
-   "lo24": 389.45
+   "mark": 388.49,
+   "oracle": 389.73,
+   "prev": 390.59,
+   "funding": -0.0001089739,
+   "oi": 128573.794,
+   "oi_usd": 49949633.23106,
+   "vol": 6030809.380720002
   },
   "LMND": {
    "stale": []
@@ -720,20 +715,20 @@
     "cash:BTC"
    ],
    "market": "BTC",
-   "mark": 47852.0,
-   "oracle": 47880.0,
-   "prev": 49576.0,
-   "funding": -2.722e-06,
-   "oi": 53609.42958,
-   "oi_usd": 2565318424.2621603,
-   "vol": 2494274723.4795613,
-   "rsi14": 26.41983911898471,
-   "ema20": 48998.038297442385,
-   "ema50": 49267.49942285964,
+   "mark": 47096.0,
+   "oracle": 47122.0,
+   "prev": 49426.0,
+   "funding": -3.2024e-06,
+   "oi": 53449.25866,
+   "oi_usd": 2517246285.85136,
+   "vol": 2937248186.5687103,
+   "rsi14": 16.922490714855414,
+   "ema20": 48595.78462043319,
+   "ema50": 49073.579756945226,
    "hi24": 49634.0,
-   "lo24": 47431.0
+   "lo24": 46435.0
   },
-  "_at": 1798842484
+  "_at": 1798849509
  },
  "xdrivers": {
   "generated_mt": "Fri, Jan 1, 2:58pm MT",
